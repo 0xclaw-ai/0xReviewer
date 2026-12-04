@@ -1,0 +1,9 @@
+benchmark,label,reason_code,count
+appworld,cem,complete_structured_trajectory_missing_required_api,22
+appworld,sup,structured_trajectory_contains_required_api,26
+deveval,cem,complete_candidate_missing_direct_call,25
+deveval,inc,candidate_function_unrecoverable,10
+deveval,sup,candidate_direct_call,13
+repoexec,cem,complete_candidate_missing_direct_call,25
+repoexec,inc,candidate_function_unrecoverable,2
+repoexec,sup,candidate_direct_call,21

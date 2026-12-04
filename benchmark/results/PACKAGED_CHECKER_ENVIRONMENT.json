@@ -1,0 +1,41 @@
+{
+  "auditor_sha256": "32693164974c5f9006d5ee895cc12b42826c503d7aa1eb70b668407cef404e21",
+  "docker": {
+    "dockerfile_sha256": "9a7c331815301b784cc2ee71cca2e0257f3a43b2df2ea2d56eb604c455f112c4",
+    "r2e_repoexec_image": "0xreviewer-r2e-repoexec@sha256:d35e5d68bd0362dd50ce4fbfab3060f1896d10b1294571451bd0a8276cc3cffa"
+  },
+  "environments": {
+    "hexreviewer-dynapyt": {
+      "executable": "<conda-envs>/hexreviewer\\python.exe",
+      "packages": {
+        "DynaPyt": "4.1.0"
+      },
+      "python": "3.13.14"
+    },
+    "r2e-baseline": {
+      "executable": "<conda-envs>/r2e-baseline\\python.exe",
+      "packages": {
+        "openai": "2.48.0",
+        "r2e": "0.1.0",
+        "r2e_test_server": "0.1.8"
+      },
+      "python": "3.11.15"
+    },
+    "scalpel-baseline": {
+      "executable": "<conda-envs>/scalpel-baseline\\python.exe",
+      "packages": {
+        "PyCG": "0.0.8",
+        "Scalpel": "0.0.1",
+        "typed-ast": "1.5.5",
+        "typeshed-client": "2.2.0"
+      },
+      "python": "3.10.20"
+    }
+  },
+  "receipt_sha256": "89469ece6e857127cb1be76bcc453399ecb510b3edb8eb8e689396f2e1448c08",
+  "schema_version": "0xreviewer-packaged-checker-environment-v1",
+  "source_revisions": {
+    "r2e": "bcbed156711bb939de14aa46b27eee15073f5272",
+    "scalpel": "dd48ba0cb1d4b252439849856caee8d878b6206e"
+  }
+}

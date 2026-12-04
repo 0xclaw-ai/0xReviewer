@@ -1,0 +1,78 @@
+{
+  "schema_version": "0xreviewer-packaged-checker-protocol-v1",
+  "protocol_id": "packaged-checkers-posthoc-20260724-v1",
+  "status": "frozen_before_prediction",
+  "frozen_at_utc": "2026-07-24T01:40:00Z",
+  "disclosure": {
+    "type": "post_hoc_checker_extension",
+    "gold_already_revealed_to_implementer": true,
+    "no_outcome_conditioned_tuning": true,
+    "external_run_id": "external-cem-3bench-v3-packaged-checkers",
+    "internal_run_id": "final-151-packaged-checkers-20260724-v1",
+    "internal_gold_status": "single-human-code-audited-cutoff-corrected; not formal double-blind gold"
+  },
+  "parent_external": {
+    "protocol_id": "repoexec-deveval-appworld-atomic-48-v1",
+    "private_inputs_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+    "gold_commitment_sha256": "fe729f6bad53622275a6df794143c4d49916c664cda180d746bdf0f95eac4b87",
+    "row_count": 144
+  },
+  "methods": {
+    "official_native_control": {
+      "role": "oracle-aligned mechanism/consistency control; excluded from independent ranking",
+      "repoexec": "RepoExec DIR dependency-identifier presence plus released native passed field",
+      "deveval": "official Recall dependency parser when Source_Code and Dependency_Data are available",
+      "appworld": "official structured API-call consistency mapping",
+      "failure_policy": "N/A when official native artifacts are unavailable"
+    },
+    "scalpel_callgraph": {
+      "upstream": "https://github.com/SMAT-Lab/Scalpel",
+      "commit": "dd48ba0cb1d4b252439849856caee8d878b6206e",
+      "license": "Apache-2.0",
+      "environment": "scalpel-baseline (Python 3.10)",
+      "mapping": "SUP when the upstream call graph contains a target-function edge matching the atomic dependency; CEM only for complete external candidate functions when a usable graph binds the target and contains no match; otherwise INC/N/A"
+    },
+    "dynapyt_callgraph": {
+      "upstream": "https://github.com/sola-st/DynaPyt",
+      "version": "4.1.0",
+      "license": "MIT",
+      "environment": "hexreviewer",
+      "mapping": "SUP only for an observed runtime call. CEM requires a complete successful demonstrated execution that covers the target; setup/entry/coverage failures remain INC"
+    },
+    "r2e_equivalence": {
+      "upstream": "https://github.com/r2e-project/r2e",
+      "commit": "bcbed156711bb939de14aa46b27eee15073f5272",
+      "license": "MIT",
+      "environment": "r2e-baseline (Python 3.11)",
+      "role": "secondary functional-equivalence axis only",
+      "mapping": "Equivalent/non-equivalent is never converted to a CEM verdict. Cases without a reference implementation and executable test environment are N/A"
+    }
+  },
+  "applicability": {
+    "external": {
+      "official_native_control": ["repoexec", "deveval", "appworld"],
+      "scalpel_callgraph": ["repoexec", "deveval", "appworld"],
+      "dynapyt_callgraph": ["repoexec", "deveval", "appworld"],
+      "r2e_equivalence": ["repoexec", "deveval"]
+    },
+    "final_151": {
+      "official_native_control": [],
+      "scalpel_callgraph": ["python repositories with an exact pinned snapshot"],
+      "dynapyt_callgraph": ["repositories with a reproducible demonstrated Python entry path"],
+      "r2e_equivalence": []
+    }
+  },
+  "input_policy": {
+    "prediction_phase_must_not_read_gold": true,
+    "ground_truth_is_never_sent_to_a_provider": true,
+    "third_party_code_is_not_vendored_into_tracked_results": true,
+    "tool_errors_and_path_conflicts_are_not_negative_predictions": true
+  },
+  "scoring": {
+    "cem_metrics": ["unconditional exact accuracy", "macro F1", "coverage", "CEM precision", "CEM recall", "CEM F1", "false-CEM rate"],
+    "functional_metrics_are_separate": true,
+    "official_native_excluded_from_sota_claims": true,
+    "internal_results_are_diagnostic_not_formal_gold": true
+  },
+  "stop_rule": "One frozen adapter configuration, no gold-conditioned retries, no project-specific verdict rules."
+}

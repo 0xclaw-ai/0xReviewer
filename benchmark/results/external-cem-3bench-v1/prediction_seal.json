@@ -1,0 +1,30 @@
+{
+  "gold_loaded_during_prediction": false,
+  "methods": {
+    "0xreviewer_atomic": {
+      "predictions_sha256": "562bedfe2433be8f33211d1a00ebda4ecb2ccf62e7a17edc3208f49b5c9afb8e",
+      "receipt_sha256": "c6be43eea5f2a4629002a99dce149ad78e33df2ef428db52d6a54515f6c3c4fe",
+      "row_count": 144
+    },
+    "deepseek_metadata": {
+      "predictions_sha256": "362118ce33f2a1025231105adec70139c2d1816b03318b1a0f0db3ffb4e5c4a9",
+      "receipt_sha256": "6e271e4f6ae7f98613b0d441d7d67c650242d16e120e4445c2866a2d09adfb48",
+      "row_count": 144
+    },
+    "deepseek_readonly_agent": {
+      "predictions_sha256": "2cda76503354ddfcdaa2ef8b47d5a1007b7c2458f1293f3604b8369111755f16",
+      "receipt_sha256": "7a06b56febe6d192a219520b44ece6825f6443df53afd51e010a0a42aabdcbc9",
+      "row_count": 144
+    },
+    "deepseek_text_only": {
+      "predictions_sha256": "42a7d31cf3841f02360df248e2add2a6c19c12398335cd81192ccf8efc1cd1a8",
+      "receipt_sha256": "1b6ed245c3d62e3883ce1f0295ba2c9b7f386c210c1469f9c50a9397fc53ac6b",
+      "row_count": 144
+    }
+  },
+  "protocol_id": "repoexec-deveval-appworld-atomic-48-v1",
+  "run_id": "external-cem-3bench-v1",
+  "schema_version": "0xreviewer-external-prediction-seal-v1",
+  "seal_sha256": "380d71a0d307ae29351912140e95e396ab569ad799a1b16ffec119e678429367",
+  "sealed_at_utc": "2026-07-23T20:17:24.746372+00:00"
+}

@@ -1,0 +1,116 @@
+{
+  "accuracy_design": "all_remaining_eligible_project_reuse_groups",
+  "accuracy_project_count": 101,
+  "artifacts": {
+    "accuracy-human-rater-a.blank.md": {
+      "path": "data/frozen/final-eval-v2/accuracy-human-rater-a.blank.md",
+      "sha256": "aa9897e56e22d058fb3da715820e391191e6cfd9019d9a06e73bb53e6e26ea18",
+      "size_bytes": 31996
+    },
+    "accuracy-human-rater-b.blank.md": {
+      "path": "data/frozen/final-eval-v2/accuracy-human-rater-b.blank.md",
+      "sha256": "3c86eb257afb73bd166c755ca0535d333a387d67042382b5a9b10c03820dcacf",
+      "size_bytes": 31996
+    },
+    "cohort_assignments.jsonl": {
+      "path": "data/frozen/final-eval-v2/cohort_assignments.jsonl",
+      "sha256": "9a360d19fed2eb07a6e27b707cf63405edf2e6b5d44b492a6fa6e10df15b70f9",
+      "size_bytes": 68854
+    },
+    "final_186.md": {
+      "path": "data/frozen/final-eval-v2/final_186.md",
+      "sha256": "61921e2b15f2b3ab05d62acc89fa5284652d024d9eb267b375442cd439349908",
+      "size_bytes": 72531
+    },
+    "method_config.json": {
+      "path": "data/frozen/final-eval-v2/method_config.json",
+      "sha256": "0aecead6bc18e7547f80509deb5181416cb4f1c9239e4e2a87da9ab45696e614",
+      "size_bytes": 2188
+    },
+    "prevalence-human-rater-a.blank.md": {
+      "path": "data/frozen/final-eval-v2/prevalence-human-rater-a.blank.md",
+      "sha256": "b5122d89991f433bbb42104dc51821c2a0524d06cafc24b91e97a5acb05f63e3",
+      "size_bytes": 15984
+    },
+    "prevalence-human-rater-b.blank.md": {
+      "path": "data/frozen/final-eval-v2/prevalence-human-rater-b.blank.md",
+      "sha256": "6ed27512f39fd973013f69de29fac5f1efe300afd94a3966d43417caab9fd6e1",
+      "size_bytes": 15984
+    },
+    "project_manifest.jsonl": {
+      "path": "data/frozen/final-eval-v2/project_manifest.jsonl",
+      "sha256": "3824a01b2ceefb3d3fbd52efb144c6017d0494bd6755c0bc9bee48120199f133",
+      "size_bytes": 82586
+    },
+    "repo_pin_requests.jsonl": {
+      "path": "data/frozen/final-eval-v2/repo_pin_requests.jsonl",
+      "sha256": "b63dfbdd064c8b18d7ca151fa5bccdfe97ad7f0aa6d7050498c45e7f69286f00",
+      "size_bytes": 82605
+    },
+    "repository_relationships.json": {
+      "path": "data/frozen/final-eval-v2/repository_relationships.json",
+      "sha256": "09170aead9e666c333d7db9b611f51299195dc9e8b6f75628b02c7c132dbe6e8",
+      "size_bytes": 99438
+    }
+  },
+  "cohorts_disjoint": true,
+  "created_at_utc": "2026-07-22T17:06:28.462243+00:00",
+  "development_reuse_groups_excluded": true,
+  "development_submission_ids": [
+    "real-labeled-001",
+    "real-labeled-007",
+    "real-labeled-008",
+    "real-labeled-016",
+    "real-labeled-028",
+    "real-labeled-031",
+    "real-labeled-036",
+    "real-labeled-039",
+    "real-labeled-041",
+    "real-labeled-042",
+    "real-labeled-045",
+    "real-labeled-047",
+    "real-labeled-056",
+    "real-labeled-057",
+    "real-labeled-070",
+    "real-labeled-071",
+    "real-labeled-076",
+    "real-labeled-080",
+    "real-labeled-087",
+    "real-labeled-101",
+    "real-labeled-102",
+    "real-labeled-108",
+    "real-labeled-122",
+    "real-labeled-135",
+    "real-labeled-137",
+    "real-labeled-138",
+    "real-labeled-144",
+    "real-labeled-149",
+    "real-labeled-154",
+    "real-labeled-160",
+    "real-labeled-167",
+    "real-labeled-168",
+    "real-labeled-171",
+    "real-labeled-175",
+    "real-labeled-181"
+  ],
+  "eligible_project_count": 151,
+  "excluded_project_count": 35,
+  "formal_blockers": [
+    "repo_pin_requests are not verified latest-at-submission-deadline pins",
+    "predictions have not been sealed on the frozen cohorts",
+    "two blind human annotations and independent adjudication are incomplete"
+  ],
+  "formal_labels_complete": false,
+  "legacy_verdict_fields_used_for_selection": false,
+  "manifest_sha256": "844da58670e85a06abb88f59c1059141858db36aed78c087edc8391dadef179a",
+  "predictions_sealed": false,
+  "prevalence_design": "simple_random_sample_of_eligible_project_reuse_groups",
+  "prevalence_project_count": 50,
+  "project_count": 186,
+  "publication_ready": false,
+  "reuse_group_count": 186,
+  "schema_version": "final-cohort-freeze-v1",
+  "seed": 20260722,
+  "selection_method": "sha256_ordered_simple_random_reuse_group_sample_v1",
+  "verified_submission_time_repo_pin_count": 0
+}

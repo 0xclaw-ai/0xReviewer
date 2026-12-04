@@ -1,0 +1,32 @@
+{
+  "adjudicated_labels_sha256": "be2965831f61e08b642a3aa8ebedf6c5898aaa03b81dcc3a83e539545a139038",
+  "adjudicator_id": "human-third-adjudicator",
+  "agreement_rows": 110,
+  "conflict_resolution_counts": {
+    "rater_a": 7,
+    "rater_b": 34
+  },
+  "conflict_rows": 41,
+  "final_verdict_counts": {
+    "cem": 4,
+    "inc": 5,
+    "part": 57,
+    "sup": 85
+  },
+  "formal_gold_ready_for_source_audit": true,
+  "human_provenance_confirmed": true,
+  "input_adjudication_sha256": "6801e32bc6ffa352463518241e0be0bb841c0ec4366c469939e66ab0aa2e0cf3",
+  "normalized_adjudication_sha256": "6801e32bc6ffa352463518241e0be0bb841c0ec4366c469939e66ab0aa2e0cf3",
+  "passed": true,
+  "rater_a_sha256": "a8b2e5515fa1015b0bd19d4e7d579636e37abcd9aa9c7b4c68c3054287789642",
+  "rater_b_sha256": "c17e6289c24fb6f28245d2ea4296eea912a0ff856be45d2439ad6afbd05c3935",
+  "receipt_sha256": "662424b117a17c24f70d686c252f17141f8042a4b2133dd54f0ced22cf86fcd0",
+  "row_count": 151,
+  "schema_version": "final-151-human-adjudication-v1",
+  "source_annotator_ids": [
+    "human-rater-a",
+    "human-rater-b"
+  ],
+  "verdict_cohen_kappa": 0.48923356158732767,
+  "verdict_percent_agreement": 0.7284768211920529
+}

@@ -1,0 +1,189 @@
+{
+  "annotator_ids": [
+    "human-rater-b"
+  ],
+  "archive_member_pointer_count": 4,
+  "assignments_sha256": "9a360d19fed2eb07a6e27b707cf63405edf2e6b5d44b492a6fa6e10df15b70f9",
+  "availability_sha256": "722ae562fb5d850a2371bdd30760d81fb54e7465379d5c3183b502db7a1732b4",
+  "available_project_count": 147,
+  "cohort_counts": {
+    "accuracy": 101,
+    "prevalence": 50
+  },
+  "direct_pointer_count": 349,
+  "documentation_only_inc_without_implementation": [
+    "real-labeled-086"
+  ],
+  "evidence_ledger_sha256": "2840dedc4132613031bdf628292fd395266612a95cc092200f3accf5f311a17d",
+  "evidence_pointer_count": 353,
+  "formal_gold": false,
+  "frozen_unavailable_submission_ids": [
+    "real-labeled-012",
+    "real-labeled-037",
+    "real-labeled-158",
+    "real-labeled-176"
+  ],
+  "issues": [],
+  "labels_sha256": "c17e6289c24fb6f28245d2ea4296eea912a0ff856be45d2439ad6afbd05c3935",
+  "legacy_label_columns_empty": true,
+  "limitations": [
+    "one human annotator; no independent second-human agreement or adjudication",
+    "pointer validation proves source provenance and line coverage, not semantic correctness"
+  ],
+  "passed": true,
+  "pointer_category_counts": {
+    "build_source": 1,
+    "configuration": 4,
+    "documentation": 10,
+    "executable_workflow": 6,
+    "native_package": 1,
+    "other": 1,
+    "source_code": 330
+  },
+  "prediction_manifest_sha256": "0b0457a11c5a286293bff263975a0354bbcd5a9ec7f999779b4e86a315a3e0f6",
+  "projects_with_implementation_evidence": 146,
+  "publication_eligible": false,
+  "receipt_sha256": "0f39b951ed3bc6fa54ec56db952768d057e110080eafb84f41fba8ab7be86d96",
+  "repo_pins_sha256": "4afea7b894c30571b42c2b545d92bd6ac5e63ba9ec06410f0f27d2f8819291bd",
+  "row_count": 151,
+  "schema_version": "final-151-code-evidence-audit-v1",
+  "scoring_reference_status": "single_human_code_audited",
+  "verdict_counts": {
+    "cem": 4,
+    "inc": 5,
+    "part": 64,
+    "sup": 78
+  },
+  "warnings": [
+    {
+      "field": "evidence_line_end",
+      "message": "clipped pages/content-youtube/src/services/Summarizer.ts:81 to pinned EOF 80",
+      "submission_id": "real-labeled-013"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped ignition/modules/CREDTI_celo.ts:21 to pinned EOF 20",
+      "submission_id": "real-labeled-046"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped src/hooks/useGraphQLQuery.ts:27 to pinned EOF 26",
+      "submission_id": "real-labeled-048"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped src/graphql/queries/blocks.ts:34 to pinned EOF 33",
+      "submission_id": "real-labeled-048"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped src/app/files/files.component.ts:102 to pinned EOF 101",
+      "submission_id": "real-labeled-059"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped packages/agent-adapters/src/suite-cli.ts:35 to pinned EOF 34",
+      "submission_id": "real-labeled-078"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped README.md:3 to pinned EOF 2",
+      "submission_id": "real-labeled-088"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped src/app/clear-signing/engine/resolver.ts:113 to pinned EOF 112",
+      "submission_id": "real-labeled-097"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped src/PORST.sol:139 to pinned EOF 138",
+      "submission_id": "real-labeled-098"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped server/services/hederaService.ts:77 to pinned EOF 76",
+      "submission_id": "real-labeled-120"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped contracts/InvestorPassport.sol:54 to pinned EOF 53",
+      "submission_id": "real-labeled-121"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped server.js:254 to pinned EOF 253",
+      "submission_id": "real-labeled-123"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped backend/src/integrations/chainlink-automation.ts:105 to pinned EOF 104",
+      "submission_id": "real-labeled-125"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped api/index.ts:148 to pinned EOF 147",
+      "submission_id": "real-labeled-126"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped relayer/src/index.ts:135 to pinned EOF 109",
+      "submission_id": "real-labeled-127"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped app/checks/oracle.ts:71 to pinned EOF 70",
+      "submission_id": "real-labeled-128"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped src/App.tsx:99 to pinned EOF 95",
+      "submission_id": "real-labeled-140"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped backend/src/agent.ts:110 to pinned EOF 109",
+      "submission_id": "real-labeled-143"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped backend/src/lifi.ts:67 to pinned EOF 66",
+      "submission_id": "real-labeled-143"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped contracts/src/PayPilotVault.sol:160 to pinned EOF 159",
+      "submission_id": "real-labeled-143"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped mira-chat/app/api/voice/transcribe/route.ts:51 to pinned EOF 50",
+      "submission_id": "real-labeled-150"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped apps/server/src/services/smart-account.ts:75 to pinned EOF 68",
+      "submission_id": "real-labeled-161"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped contracts-foundry/script/DeployCrashGame.s.sol:22 to pinned EOF 21",
+      "submission_id": "real-labeled-166"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped contracts/src/NpmGuardAuditRequest.sol:74 to pinned EOF 73",
+      "submission_id": "real-labeled-178"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped pages/index.js:99 to pinned EOF 98",
+      "submission_id": "real-labeled-180"
+    },
+    {
+      "field": "evidence_line_end",
+      "message": "clipped backend/chainlink-functions/flight-delay-status.js:44 to pinned EOF 43",
+      "submission_id": "real-labeled-184"
+    }
+  ]
+}

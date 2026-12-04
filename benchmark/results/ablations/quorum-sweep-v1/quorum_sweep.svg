@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="460" y="24" text-anchor="middle" font-family="sans-serif" font-size="18">External atomic quorum sensitivity</text>
+<line x1="80" y1="490.00" x2="890" y2="490.00" stroke="#e5e5e5"/>
+<text x="70" y="494.00" text-anchor="end" font-family="sans-serif" font-size="11">0.0</text>
+<line x1="80" y1="445.00" x2="890" y2="445.00" stroke="#e5e5e5"/>
+<text x="70" y="449.00" text-anchor="end" font-family="sans-serif" font-size="11">0.1</text>
+<line x1="80" y1="400.00" x2="890" y2="400.00" stroke="#e5e5e5"/>
+<text x="70" y="404.00" text-anchor="end" font-family="sans-serif" font-size="11">0.2</text>
+<line x1="80" y1="355.00" x2="890" y2="355.00" stroke="#e5e5e5"/>
+<text x="70" y="359.00" text-anchor="end" font-family="sans-serif" font-size="11">0.3</text>
+<line x1="80" y1="310.00" x2="890" y2="310.00" stroke="#e5e5e5"/>
+<text x="70" y="314.00" text-anchor="end" font-family="sans-serif" font-size="11">0.4</text>
+<line x1="80" y1="265.00" x2="890" y2="265.00" stroke="#e5e5e5"/>
+<text x="70" y="269.00" text-anchor="end" font-family="sans-serif" font-size="11">0.5</text>
+<line x1="80" y1="220.00" x2="890" y2="220.00" stroke="#e5e5e5"/>
+<text x="70" y="224.00" text-anchor="end" font-family="sans-serif" font-size="11">0.6</text>
+<line x1="80" y1="175.00" x2="890" y2="175.00" stroke="#e5e5e5"/>
+<text x="70" y="179.00" text-anchor="end" font-family="sans-serif" font-size="11">0.7</text>
+<line x1="80" y1="130.00" x2="890" y2="130.00" stroke="#e5e5e5"/>
+<text x="70" y="134.00" text-anchor="end" font-family="sans-serif" font-size="11">0.8</text>
+<line x1="80" y1="85.00" x2="890" y2="85.00" stroke="#e5e5e5"/>
+<text x="70" y="89.00" text-anchor="end" font-family="sans-serif" font-size="11">0.9</text>
+<line x1="80" y1="40.00" x2="890" y2="40.00" stroke="#e5e5e5"/>
+<text x="70" y="44.00" text-anchor="end" font-family="sans-serif" font-size="11">1.0</text>
+<line x1="80.00" y1="40" x2="80.00" y2="490" stroke="#f0f0f0"/>
+<text x="80.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="11">0.5</text>
+<line x1="242.00" y1="40" x2="242.00" y2="490" stroke="#f0f0f0"/>
+<text x="242.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="11">0.6</text>
+<line x1="404.00" y1="40" x2="404.00" y2="490" stroke="#f0f0f0"/>
+<text x="404.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="11">0.7</text>
+<line x1="566.00" y1="40" x2="566.00" y2="490" stroke="#f0f0f0"/>
+<text x="566.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="11">0.8</text>
+<line x1="728.00" y1="40" x2="728.00" y2="490" stroke="#f0f0f0"/>
+<text x="728.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="11">0.9</text>
+<line x1="890.00" y1="40" x2="890.00" y2="490" stroke="#f0f0f0"/>
+<text x="890.00" y="512" text-anchor="middle" font-family="sans-serif" font-size="11">1.0</text>
+<line x1="80" y1="40" x2="80" y2="490" stroke="black"/>
+<line x1="80" y1="490" x2="890" y2="490" stroke="black"/>
+<text x="485.00" y="542" text-anchor="middle" font-family="sans-serif" font-size="13">support quorum</text>
+<text x="18" y="265.00" text-anchor="middle" font-family="sans-serif" font-size="13" transform="rotate(-90 18 265.00)">metric</text>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2.5" points="80.00,58.75 161.00,58.75 242.00,58.75 323.00,58.75 350.00,58.75 404.00,58.75 485.00,58.75 566.00,58.75 647.00,58.75 728.00,58.75 809.00,58.75 890.00,58.75"/>
+<circle cx="80.00" cy="58.75" r="2.5" fill="#1f77b4"/>
+<circle cx="161.00" cy="58.75" r="2.5" fill="#1f77b4"/>
+<circle cx="242.00" cy="58.75" r="2.5" fill="#1f77b4"/>
+<circle cx="323.00" cy="58.75" r="2.5" fill="#1f77b4"/>
+<circle cx="350.00" cy="58.75" r="2.5" fill="#1f77b4"/>
+<circle cx="404.00" cy="58.75" r="2.5" fill="#1f77b4"/>
+<circle cx="485.00" cy="58.75" r="2.5" fill="#1f77b4"/>
+<circle cx="566.00" cy="58.75" r="2.5" fill="#1f77b4"/>
+<circle cx="647.00" cy="58.75" r="2.5" fill="#1f77b4"/>
+<circle cx="728.00" cy="58.75" r="2.5" fill="#1f77b4"/>
+<circle cx="809.00" cy="58.75" r="2.5" fill="#1f77b4"/>
+<circle cx="890.00" cy="58.75" r="2.5" fill="#1f77b4"/>
+<line x1="90" y1="58" x2="114" y2="58" stroke="#1f77b4" stroke-width="3"/>
+<text x="120" y="62" font-family="sans-serif" font-size="12">exact_accuracy</text>
+<polyline fill="none" stroke="#d62728" stroke-width="2.5" points="80.00,53.66 161.00,53.66 242.00,53.66 323.00,53.66 350.00,53.66 404.00,53.66 485.00,53.66 566.00,53.66 647.00,53.66 728.00,53.66 809.00,53.66 890.00,53.66"/>
+<circle cx="80.00" cy="53.66" r="2.5" fill="#d62728"/>
+<circle cx="161.00" cy="53.66" r="2.5" fill="#d62728"/>
+<circle cx="242.00" cy="53.66" r="2.5" fill="#d62728"/>
+<circle cx="323.00" cy="53.66" r="2.5" fill="#d62728"/>
+<circle cx="350.00" cy="53.66" r="2.5" fill="#d62728"/>
+<circle cx="404.00" cy="53.66" r="2.5" fill="#d62728"/>
+<circle cx="485.00" cy="53.66" r="2.5" fill="#d62728"/>
+<circle cx="566.00" cy="53.66" r="2.5" fill="#d62728"/>
+<circle cx="647.00" cy="53.66" r="2.5" fill="#d62728"/>
+<circle cx="728.00" cy="53.66" r="2.5" fill="#d62728"/>
+<circle cx="809.00" cy="53.66" r="2.5" fill="#d62728"/>
+<circle cx="890.00" cy="53.66" r="2.5" fill="#d62728"/>
+<line x1="340" y1="58" x2="364" y2="58" stroke="#d62728" stroke-width="3"/>
+<text x="370" y="62" font-family="sans-serif" font-size="12">macro_f1</text>
+<polyline fill="none" stroke="#2ca02c" stroke-width="2.5" points="80.00,77.50 161.00,77.50 242.00,77.50 323.00,77.50 350.00,77.50 404.00,77.50 485.00,77.50 566.00,77.50 647.00,77.50 728.00,77.50 809.00,77.50 890.00,77.50"/>
+<circle cx="80.00" cy="77.50" r="2.5" fill="#2ca02c"/>
+<circle cx="161.00" cy="77.50" r="2.5" fill="#2ca02c"/>
+<circle cx="242.00" cy="77.50" r="2.5" fill="#2ca02c"/>
+<circle cx="323.00" cy="77.50" r="2.5" fill="#2ca02c"/>
+<circle cx="350.00" cy="77.50" r="2.5" fill="#2ca02c"/>
+<circle cx="404.00" cy="77.50" r="2.5" fill="#2ca02c"/>
+<circle cx="485.00" cy="77.50" r="2.5" fill="#2ca02c"/>
+<circle cx="566.00" cy="77.50" r="2.5" fill="#2ca02c"/>
+<circle cx="647.00" cy="77.50" r="2.5" fill="#2ca02c"/>
+<circle cx="728.00" cy="77.50" r="2.5" fill="#2ca02c"/>
+<circle cx="809.00" cy="77.50" r="2.5" fill="#2ca02c"/>
+<circle cx="890.00" cy="77.50" r="2.5" fill="#2ca02c"/>
+<line x1="590" y1="58" x2="614" y2="58" stroke="#2ca02c" stroke-width="3"/>
+<text x="620" y="62" font-family="sans-serif" font-size="12">coverage</text>
+<polyline fill="none" stroke="#9467bd" stroke-width="2.5" points="80.00,59.57 161.00,59.57 242.00,59.57 323.00,59.57 350.00,59.57 404.00,59.57 485.00,59.57 566.00,59.57 647.00,59.57 728.00,59.57 809.00,59.57 890.00,59.57"/>
+<circle cx="80.00" cy="59.57" r="2.5" fill="#9467bd"/>
+<circle cx="161.00" cy="59.57" r="2.5" fill="#9467bd"/>
+<circle cx="242.00" cy="59.57" r="2.5" fill="#9467bd"/>
+<circle cx="323.00" cy="59.57" r="2.5" fill="#9467bd"/>
+<circle cx="350.00" cy="59.57" r="2.5" fill="#9467bd"/>
+<circle cx="404.00" cy="59.57" r="2.5" fill="#9467bd"/>
+<circle cx="485.00" cy="59.57" r="2.5" fill="#9467bd"/>
+<circle cx="566.00" cy="59.57" r="2.5" fill="#9467bd"/>
+<circle cx="647.00" cy="59.57" r="2.5" fill="#9467bd"/>
+<circle cx="728.00" cy="59.57" r="2.5" fill="#9467bd"/>
+<circle cx="809.00" cy="59.57" r="2.5" fill="#9467bd"/>
+<circle cx="890.00" cy="59.57" r="2.5" fill="#9467bd"/>
+<line x1="90" y1="80" x2="114" y2="80" stroke="#9467bd" stroke-width="3"/>
+<text x="120" y="84" font-family="sans-serif" font-size="12">cem_f1</text>
+<polyline fill="none" stroke="#7f7f7f" stroke-width="2.5" points="80.00,490.00 161.00,490.00 242.00,490.00 323.00,490.00 350.00,490.00 404.00,490.00 485.00,490.00 566.00,490.00 647.00,490.00 728.00,490.00 809.00,490.00 890.00,490.00"/>
+<circle cx="80.00" cy="490.00" r="2.5" fill="#7f7f7f"/>
+<circle cx="161.00" cy="490.00" r="2.5" fill="#7f7f7f"/>
+<circle cx="242.00" cy="490.00" r="2.5" fill="#7f7f7f"/>
+<circle cx="323.00" cy="490.00" r="2.5" fill="#7f7f7f"/>
+<circle cx="350.00" cy="490.00" r="2.5" fill="#7f7f7f"/>
+<circle cx="404.00" cy="490.00" r="2.5" fill="#7f7f7f"/>
+<circle cx="485.00" cy="490.00" r="2.5" fill="#7f7f7f"/>
+<circle cx="566.00" cy="490.00" r="2.5" fill="#7f7f7f"/>
+<circle cx="647.00" cy="490.00" r="2.5" fill="#7f7f7f"/>
+<circle cx="728.00" cy="490.00" r="2.5" fill="#7f7f7f"/>
+<circle cx="809.00" cy="490.00" r="2.5" fill="#7f7f7f"/>
+<circle cx="890.00" cy="490.00" r="2.5" fill="#7f7f7f"/>
+<line x1="340" y1="80" x2="364" y2="80" stroke="#7f7f7f" stroke-width="3"/>
+<text x="370" y="84" font-family="sans-serif" font-size="12">false_cem_rate</text>
+<line x1="350.00" y1="40" x2="350.00" y2="490" stroke="#111" stroke-dasharray="5,4"/>
+<text x="355.00" y="482" font-family="sans-serif" font-size="11">frozen 2/3</text>
+</svg>

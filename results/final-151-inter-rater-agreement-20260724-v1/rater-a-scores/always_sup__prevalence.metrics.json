@@ -1,0 +1,125 @@
+{
+  "confusion": {
+    "cem": {
+      "cem": 0,
+      "inc": 0,
+      "part": 0,
+      "sup": 0
+    },
+    "inc": {
+      "cem": 0,
+      "inc": 0,
+      "part": 0,
+      "sup": 4
+    },
+    "part": {
+      "cem": 0,
+      "inc": 0,
+      "part": 0,
+      "sup": 9
+    },
+    "sup": {
+      "cem": 0,
+      "inc": 0,
+      "part": 0,
+      "sup": 37
+    }
+  },
+  "exact_accuracy": {
+    "denominator": 50,
+    "numerator": 37,
+    "value": 0.74,
+    "wilson95": {
+      "high": 0.8412847250644762,
+      "low": 0.6044684273515117
+    }
+  },
+  "exact_correct": 37,
+  "gold_counts": {
+    "inc": 4,
+    "part": 9,
+    "sup": 37
+  },
+  "inclusive_cem_or_part": {
+    "f1": 0.0,
+    "false_positive_rate": {
+      "denominator": 41,
+      "numerator": 0,
+      "value": 0.0,
+      "wilson95": {
+        "high": 0.08566757018443184,
+        "low": 0.0
+      }
+    },
+    "fn": 9,
+    "fp": 0,
+    "precision": {
+      "denominator": 0,
+      "numerator": 0,
+      "value": null,
+      "wilson95": null
+    },
+    "recall": {
+      "denominator": 9,
+      "numerator": 0,
+      "value": 0.0,
+      "wilson95": {
+        "high": 0.299145048419544,
+        "low": 0.0
+      }
+    },
+    "tn": 41,
+    "tp": 0
+  },
+  "macro_f1": 0.21264367816091953,
+  "non_inc_coverage": {
+    "denominator": 50,
+    "numerator": 50,
+    "value": 1.0,
+    "wilson95": {
+      "high": 1.0,
+      "low": 0.9286524008666414
+    }
+  },
+  "prediction_counts": {
+    "sup": 50
+  },
+  "selective_exact_accuracy": {
+    "denominator": 50,
+    "numerator": 37,
+    "value": 0.74,
+    "wilson95": {
+      "high": 0.8412847250644762,
+      "low": 0.6044684273515117
+    }
+  },
+  "strict_cem": {
+    "f1": 0.0,
+    "false_positive_rate": {
+      "denominator": 50,
+      "numerator": 0,
+      "value": 0.0,
+      "wilson95": {
+        "high": 0.07134759913335868,
+        "low": 0.0
+      }
+    },
+    "fn": 0,
+    "fp": 0,
+    "precision": {
+      "denominator": 0,
+      "numerator": 0,
+      "value": null,
+      "wilson95": null
+    },
+    "recall": {
+      "denominator": 0,
+      "numerator": 0,
+      "value": null,
+      "wilson95": null
+    },
+    "tn": 50,
+    "tp": 0
+  },
+  "total": 50
+}

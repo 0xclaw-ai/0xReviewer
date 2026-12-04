@@ -1,0 +1,319 @@
+{
+  "assignments_sha256": "9a360d19fed2eb07a6e27b707cf63405edf2e6b5d44b492a6fa6e10df15b70f9",
+  "combination_policy": "method-disjoint sealed artifacts; no row-level selection",
+  "method_config_sha256": "e6bc225b4520f22cde0e0c093a2997af5e76427b661ec59560dd2cdee275164e",
+  "methods": [
+    {
+      "backbone_id": "eg:evidence-survey-v3+policy:evidence-survey-dev35-frozen-v1+planner:recorded-query-plan:offline",
+      "cohort": "accuracy",
+      "judge_id": "eg_evidence_survey",
+      "method_id": "0xreviewer_evidence_survey",
+      "path": "predictions/0xreviewer_evidence_survey__accuracy.jsonl",
+      "prompt_hash": "eea3021b7ecf",
+      "provider_response_models": [],
+      "row_count": 101,
+      "runtime_error_counts": {},
+      "sha256": "bb38d1adb412130950fafe3ab0bb947002adc38f6a4d193fcd87209e6623c0b3",
+      "source_prediction_receipt_sha256": "a5ab31f30040308c921f3e6cd108fd3e9228325bf17ba79c4156112a3f1106d8",
+      "verdict_counts": {
+        "cem": 7,
+        "inc": 9,
+        "part": 33,
+        "sup": 52
+      }
+    },
+    {
+      "backbone_id": "eg:evidence-survey-v3+policy:evidence-survey-dev35-frozen-v1+planner:recorded-query-plan:offline",
+      "cohort": "prevalence",
+      "judge_id": "eg_evidence_survey",
+      "method_id": "0xreviewer_evidence_survey",
+      "path": "predictions/0xreviewer_evidence_survey__prevalence.jsonl",
+      "prompt_hash": "eea3021b7ecf",
+      "provider_response_models": [],
+      "row_count": 50,
+      "runtime_error_counts": {},
+      "sha256": "6b252c70c51337371624389ee7c8ca926bf44868d78bbcbc5f8b44700b30b9af",
+      "source_prediction_receipt_sha256": "a5ab31f30040308c921f3e6cd108fd3e9228325bf17ba79c4156112a3f1106d8",
+      "verdict_counts": {
+        "cem": 3,
+        "inc": 12,
+        "part": 12,
+        "sup": 23
+      }
+    },
+    {
+      "backbone_id": "deepseek:deepseek-v4-flash",
+      "cohort": "accuracy",
+      "judge_id": "agent_as_judge_full_repository",
+      "method_id": "agent_as_a_judge_full_repository",
+      "path": "predictions/agent_as_a_judge_full_repository__accuracy.jsonl",
+      "prompt_hash": "0d27855b42d2",
+      "provider_response_models": [
+        "deepseek-v4-flash"
+      ],
+      "row_count": 101,
+      "runtime_error_counts": {
+        "APITimeoutError": 7
+      },
+      "sha256": "8de1357b36270e55afe7fb1138679cca779adf3a071a611a0dff0c4ede7fbccc",
+      "source_prediction_receipt_sha256": "4226240c92638c24579189d4e73b59e68a89833285e5f9baa58ec8694380e0aa",
+      "verdict_counts": {
+        "cem": 43,
+        "inc": 18,
+        "part": 8,
+        "sup": 32
+      }
+    },
+    {
+      "backbone_id": "deepseek:deepseek-v4-flash",
+      "cohort": "prevalence",
+      "judge_id": "agent_as_judge_full_repository",
+      "method_id": "agent_as_a_judge_full_repository",
+      "path": "predictions/agent_as_a_judge_full_repository__prevalence.jsonl",
+      "prompt_hash": "0d27855b42d2",
+      "provider_response_models": [
+        "deepseek-v4-flash"
+      ],
+      "row_count": 50,
+      "runtime_error_counts": {
+        "APITimeoutError": 1
+      },
+      "sha256": "3779e1d1273eec120a9405209382d735fda41753e23f73f2d2c33cd1896d5a5e",
+      "source_prediction_receipt_sha256": "4226240c92638c24579189d4e73b59e68a89833285e5f9baa58ec8694380e0aa",
+      "verdict_counts": {
+        "cem": 20,
+        "inc": 9,
+        "part": 6,
+        "sup": 15
+      }
+    },
+    {
+      "backbone_id": "constant:always-sup",
+      "cohort": "accuracy",
+      "judge_id": "always_sup",
+      "method_id": "always_sup",
+      "path": "predictions/always_sup__accuracy.jsonl",
+      "prompt_hash": "961d8dac8c03",
+      "provider_response_models": [],
+      "row_count": 101,
+      "runtime_error_counts": {},
+      "sha256": "41ec8f349812f80141cf8223134288d31a9092a17b934584ea95e63cbce76258",
+      "source_prediction_receipt_sha256": "4226240c92638c24579189d4e73b59e68a89833285e5f9baa58ec8694380e0aa",
+      "verdict_counts": {
+        "sup": 101
+      }
+    },
+    {
+      "backbone_id": "constant:always-sup",
+      "cohort": "prevalence",
+      "judge_id": "always_sup",
+      "method_id": "always_sup",
+      "path": "predictions/always_sup__prevalence.jsonl",
+      "prompt_hash": "961d8dac8c03",
+      "provider_response_models": [],
+      "row_count": 50,
+      "runtime_error_counts": {},
+      "sha256": "529e81734f2121d92f01c5a170ee0dce1c11d69e6dcc280649738bc9e85b25bb",
+      "source_prediction_receipt_sha256": "4226240c92638c24579189d4e73b59e68a89833285e5f9baa58ec8694380e0aa",
+      "verdict_counts": {
+        "sup": 50
+      }
+    },
+    {
+      "backbone_id": "deepseek:deepseek-v4-flash",
+      "cohort": "accuracy",
+      "judge_id": "codevisionary_full_repository",
+      "method_id": "codevisionary_full_repository",
+      "path": "predictions/codevisionary_full_repository__accuracy.jsonl",
+      "prompt_hash": "4e0a546d363a",
+      "provider_response_models": [
+        "deepseek-v4-flash"
+      ],
+      "row_count": 101,
+      "runtime_error_counts": {
+        "APITimeoutError": 11
+      },
+      "sha256": "22805453f76e1801b24ba5010cfb2281c6e99665de3c3d8b01c97a83f1b16a90",
+      "source_prediction_receipt_sha256": "1ebf7ccb3e57c45fdd8bc391adf57aae8c291081cff1b0b5635a52394fdb83c8",
+      "verdict_counts": {
+        "inc": 51,
+        "part": 9,
+        "sup": 41
+      }
+    },
+    {
+      "backbone_id": "deepseek:deepseek-v4-flash",
+      "cohort": "prevalence",
+      "judge_id": "codevisionary_full_repository",
+      "method_id": "codevisionary_full_repository",
+      "path": "predictions/codevisionary_full_repository__prevalence.jsonl",
+      "prompt_hash": "4e0a546d363a",
+      "provider_response_models": [
+        "deepseek-v4-flash"
+      ],
+      "row_count": 50,
+      "runtime_error_counts": {
+        "APITimeoutError": 7
+      },
+      "sha256": "9a6d0e48501583ffec55cb0c4db33e4ebfafa0357e5dcfe5d4d0fe90a8ec67d1",
+      "source_prediction_receipt_sha256": "1ebf7ccb3e57c45fdd8bc391adf57aae8c291081cff1b0b5635a52394fdb83c8",
+      "verdict_counts": {
+        "inc": 25,
+        "part": 6,
+        "sup": 19
+      }
+    },
+    {
+      "backbone_id": "deepseek:deepseek-v4-flash",
+      "cohort": "accuracy",
+      "judge_id": "t3_readonly_agent",
+      "method_id": "deepseek_readonly_agent",
+      "path": "predictions/deepseek_readonly_agent__accuracy.jsonl",
+      "prompt_hash": "aa3ac896a183",
+      "provider_response_models": [
+        "deepseek-v4-flash"
+      ],
+      "row_count": 101,
+      "runtime_error_counts": {},
+      "sha256": "8fca178afbba8bf601783efb8f0b12b69e8b5042232a41f643b3662685015483",
+      "source_prediction_receipt_sha256": "4226240c92638c24579189d4e73b59e68a89833285e5f9baa58ec8694380e0aa",
+      "verdict_counts": {
+        "cem": 63,
+        "inc": 1,
+        "sup": 37
+      }
+    },
+    {
+      "backbone_id": "deepseek:deepseek-v4-flash",
+      "cohort": "prevalence",
+      "judge_id": "t3_readonly_agent",
+      "method_id": "deepseek_readonly_agent",
+      "path": "predictions/deepseek_readonly_agent__prevalence.jsonl",
+      "prompt_hash": "aa3ac896a183",
+      "provider_response_models": [
+        "deepseek-v4-flash"
+      ],
+      "row_count": 50,
+      "runtime_error_counts": {},
+      "sha256": "1df318234a43f5a8580721da2112f25717d3fae3aa85e300f90bacf458b69131",
+      "source_prediction_receipt_sha256": "4226240c92638c24579189d4e73b59e68a89833285e5f9baa58ec8694380e0aa",
+      "verdict_counts": {
+        "cem": 22,
+        "inc": 3,
+        "sup": 25
+      }
+    },
+    {
+      "backbone_id": "deepseek:deepseek-v4-flash",
+      "cohort": "accuracy",
+      "judge_id": "t1_text_llm",
+      "method_id": "deepseek_text_only",
+      "path": "predictions/deepseek_text_only__accuracy.jsonl",
+      "prompt_hash": "be88b45ba3de",
+      "provider_response_models": [
+        "deepseek-v4-flash"
+      ],
+      "row_count": 101,
+      "runtime_error_counts": {},
+      "sha256": "d4bad6975aee0dcc72a6ab7de894dd99e60214e0bb388446c5c7846691393f6a",
+      "source_prediction_receipt_sha256": "4226240c92638c24579189d4e73b59e68a89833285e5f9baa58ec8694380e0aa",
+      "verdict_counts": {
+        "cem": 40,
+        "inc": 22,
+        "sup": 39
+      }
+    },
+    {
+      "backbone_id": "deepseek:deepseek-v4-flash",
+      "cohort": "prevalence",
+      "judge_id": "t1_text_llm",
+      "method_id": "deepseek_text_only",
+      "path": "predictions/deepseek_text_only__prevalence.jsonl",
+      "prompt_hash": "be88b45ba3de",
+      "provider_response_models": [
+        "deepseek-v4-flash"
+      ],
+      "row_count": 50,
+      "runtime_error_counts": {},
+      "sha256": "5831ef0874d3e4b443be5f96232a938ce389fd444116b469b3805c02f7f672bd",
+      "source_prediction_receipt_sha256": "4226240c92638c24579189d4e73b59e68a89833285e5f9baa58ec8694380e0aa",
+      "verdict_counts": {
+        "cem": 16,
+        "inc": 13,
+        "sup": 21
+      }
+    },
+    {
+      "backbone_id": "eg:cross-stack-atomic-router-v2+static-fallback",
+      "cohort": "accuracy",
+      "judge_id": "eg_router",
+      "method_id": "pure_eg_router",
+      "path": "predictions/pure_eg_router__accuracy.jsonl",
+      "prompt_hash": "d116b54a46a9",
+      "provider_response_models": [],
+      "row_count": 101,
+      "runtime_error_counts": {},
+      "sha256": "5e0fe86ccc67690a7b80ebd61da2b3882ab68a23be9d2414cbd28496ba335e5e",
+      "source_prediction_receipt_sha256": "4226240c92638c24579189d4e73b59e68a89833285e5f9baa58ec8694380e0aa",
+      "verdict_counts": {
+        "inc": 76,
+        "part": 6,
+        "sup": 19
+      }
+    },
+    {
+      "backbone_id": "eg:cross-stack-atomic-router-v2+static-fallback",
+      "cohort": "prevalence",
+      "judge_id": "eg_router",
+      "method_id": "pure_eg_router",
+      "path": "predictions/pure_eg_router__prevalence.jsonl",
+      "prompt_hash": "d116b54a46a9",
+      "provider_response_models": [],
+      "row_count": 50,
+      "runtime_error_counts": {},
+      "sha256": "41528e0d73462cb35c3e16d3b8bfe8dc34cdc63e665d5d3f7273dcaf58a3dcf7",
+      "source_prediction_receipt_sha256": "4226240c92638c24579189d4e73b59e68a89833285e5f9baa58ec8694380e0aa",
+      "verdict_counts": {
+        "inc": 39,
+        "part": 3,
+        "sup": 8
+      }
+    }
+  ],
+  "parent_prediction_receipts": [
+    {
+      "file_sha256": "4c4dcb9e2daedb365dae83fab694b008d92e74d00b815f575c57e5aea3d285f9",
+      "path": "provenance/0xreviewer-completeness-v2/prediction_receipt.json",
+      "receipt_sha256": "a5ab31f30040308c921f3e6cd108fd3e9228325bf17ba79c4156112a3f1106d8",
+      "selected_methods": [
+        "0xreviewer_evidence_survey"
+      ]
+    },
+    {
+      "file_sha256": "213ac14e5b64158454c5c9e57038050b69c808b3f62ab66b5a1d4d9e9707f9c9",
+      "path": "provenance/baselines-v3/prediction_receipt.json",
+      "receipt_sha256": "4226240c92638c24579189d4e73b59e68a89833285e5f9baa58ec8694380e0aa",
+      "selected_methods": [
+        "agent_as_a_judge_full_repository",
+        "always_sup",
+        "deepseek_readonly_agent",
+        "deepseek_text_only",
+        "pure_eg_router"
+      ]
+    },
+    {
+      "file_sha256": "33364c02a3d60cca9912b167b52d1895e49e98eb261e1bf556a373a4df2a0a01",
+      "path": "provenance/codevisionary-v4/prediction_receipt.json",
+      "receipt_sha256": "1ebf7ccb3e57c45fdd8bc391adf57aae8c291081cff1b0b5635a52394fdb83c8",
+      "selected_methods": [
+        "codevisionary_full_repository"
+      ]
+    }
+  ],
+  "prediction_content_modified": false,
+  "prediction_manifest_sha256": "0b0457a11c5a286293bff263975a0354bbcd5a9ec7f999779b4e86a315a3e0f6",
+  "receipt_sha256": "d72d0ee2721e2c0da1b9a2081a686922368d741a43a8c666e3edaa31f22a5cfd",
+  "repo_pins_sha256": "4afea7b894c30571b42c2b545d92bd6ac5e63ba9ec06410f0f27d2f8819291bd",
+  "repository_availability_manifest_sha256": "6f053fc4c8fedb4892be8efc52bf9ff81c9ec0a7685bf7b0c63eb579d06652dd",
+  "schema_version": "final-151-combined-prediction-receipt-v1"
+}

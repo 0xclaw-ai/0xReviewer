@@ -1,0 +1,62 @@
+[project]
+name = "0xreviewer"
+version = "1.0.0"
+description = "0xReviewer: invocation-grounded review of claim execution mismatch (AAAI 2027)"
+readme = "README.md"
+requires-python = ">=3.13"
+license = {text = "MIT"}
+authors = [
+    {name = "0xClaw Team"}
+]
+keywords = ["claim verification", "code review", "static analysis", "hackathon", "llm judges"]
+
+dependencies = [
+    "pydantic>=2.12,<3",
+    "openai>=1.30",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "ruff>=0.5",
+]
+# Rebuilding the controlled suite and rerunning the packaged checkers.
+benchmark = [
+    "datasets>=2.19",
+    "python-dotenv>=1.0",
+    "scipy>=1.11",
+]
+# The bounded agentic reviewer in an E2B sandbox.
+agentic-e2b = [
+    "openai-agents[e2b]>=0.17,<0.18",
+    "openai>=2.36,<2.45",
+]
+
+[project.urls]
+Repository = "https://github.com/0xclaw-ai/0xReviewer"
+Issues = "https://github.com/0xclaw-ai/0xReviewer/issues"
+Predecessor = "https://github.com/0xclaw-ai/0xClaw"
+
+[project.scripts]
+0xreviewer = "launcher.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["0xreviewer", "launcher"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+extend-exclude = [
+    "tests/fixtures",     # intentionally flawed sample repositories for the grounders
+    "results",            # sealed fixtures, some with deliberate defects
+    "benchmark/results",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "benchmark/tests"]
+pythonpath = ["."]
+addopts = "-p no:cacheprovider"

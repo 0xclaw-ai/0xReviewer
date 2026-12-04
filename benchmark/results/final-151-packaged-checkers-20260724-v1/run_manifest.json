@@ -1,0 +1,26 @@
+{
+  "cache_roots": [
+    "c8214c4c6ef95ac176db152ab77089b42e591015d1b3f609373d77e88de2145e",
+    "0a1ea620ab28fe65a8c63bd1a95a2357daf27563257b003643f55f50b0d77481"
+  ],
+  "drivers": {
+    "dynapyt": "74f6f95560102552aaef55450c622d6f99ea4dc40c560420aff507da73ac3ea6",
+    "scalpel": "24f0008e52073a20ec4bf39fa277d94a039e174b9388a73a228a55336a509988"
+  },
+  "dynapyt_canary_sha256": "855a7d602dd456c269385a34aad2ef0091af8002e320162848ce06c29203ee1c",
+  "gold_loaded": false,
+  "label_free_inputs_sha256": "0b0457a11c5a286293bff263975a0354bbcd5a9ec7f999779b4e86a315a3e0f6",
+  "prediction_files": {
+    "dynapyt_callgraph": "f93bfa9db1524d93f8640d4fc7676ee8cf9dd6e5e07e08007d5e38997ae33b73",
+    "official_native_control": "7389d7951ce43b0fe77fdebdeacf1a52073087710ee4b8d4cc3d1fe56eead070",
+    "r2e_equivalence": "b1a48be1d255b9068a7b9a20fe5c65dfaed60ca0a735117399b39c34426c9abb",
+    "scalpel_callgraph": "e135571939b82f291c9baf7813044ad12084cfd01086608ca87aa2431ff0dc9d"
+  },
+  "protocol_sha256": "1e138e1fe1c5b6e369ab074cdb131fb19afb22da938f872fc3b1db68d47890fe",
+  "repo_pins_sha256": "4afea7b894c30571b42c2b545d92bd6ac5e63ba9ec06410f0f27d2f8819291bd",
+  "row_count_per_method": 151,
+  "run_id": "final-151-packaged-checkers-20260724-v1",
+  "runner_sha256": "2e2ed57418d791d6bada29ff79aaa768b56d57765323a6aa5050565afa54435e",
+  "schema_version": "0xreviewer-final151-checker-run-manifest-v1",
+  "seal_sha256": "53d4fea2d04f960a3df625474cbed3be1e17e7cb626ef1f87638737a782b610d"
+}

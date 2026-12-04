@@ -1,0 +1,126 @@
+{
+  "addendum_id": "repoexec-deveval-appworld-external-baselines-posthoc-v1",
+  "addendum_sha256": "6ba9803d4e866359c903cbb35d212a3459cdd8121f120a393d5e21a144a4fa6e",
+  "created_at_utc": "2026-07-23T20:52:33.877294+00:00",
+  "environment": {
+    "packages": {
+      "appworld": "0.2.0.dev0",
+      "datasets": "5.0.0",
+      "openai": "2.44.0",
+      "pydantic": "2.13.4",
+      "scipy": "1.18.0"
+    },
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.14 | packaged by conda-forge | (main, Jun 12 2026, 09:44:26) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "<conda-envs>/hexreviewer\\python.exe"
+  },
+  "external_prediction_seal_sha256": "836fd4607e0a4f5356d62aa808a56b5b01f09ad57d61419d97c45c96d55a55a7",
+  "provider_accounting": {
+    "cost_note": "Provider responses did not include a monetary cost field.",
+    "methods": {
+      "0xreviewer_atomic": {
+        "calls": 0,
+        "completed_calls": 0,
+        "error_calls": 0,
+        "provider_reported_cost_usd": null,
+        "provider_response_models": [],
+        "requested_model": "deterministic",
+        "usage": null
+      },
+      "agent_as_a_judge_full_repository": {
+        "calls": 431,
+        "completed_calls": 430,
+        "error_calls": 1,
+        "provider_reported_cost_usd": null,
+        "provider_response_models": [
+          "deepseek-v4-flash"
+        ],
+        "requested_model": "deepseek-chat",
+        "usage": {
+          "completion_tokens": 150618,
+          "prompt_tokens": 451409,
+          "total_tokens": 602027
+        }
+      },
+      "codevisionary_full_repository": {
+        "calls": 864,
+        "completed_calls": 864,
+        "error_calls": 0,
+        "provider_reported_cost_usd": null,
+        "provider_response_models": [
+          "deepseek-v4-flash"
+        ],
+        "requested_model": "deepseek-chat",
+        "usage": {
+          "completion_tokens": 220905,
+          "prompt_tokens": 1162162,
+          "total_tokens": 1383067
+        }
+      },
+      "deepseek_metadata": {
+        "calls": 144,
+        "completed_calls": 144,
+        "error_calls": 0,
+        "provider_reported_cost_usd": null,
+        "provider_response_models": [
+          "deepseek-v4-flash"
+        ],
+        "requested_model": "deepseek-chat",
+        "usage": {
+          "completion_tokens": 5764,
+          "prompt_tokens": 44207,
+          "total_tokens": 49971
+        }
+      },
+      "deepseek_readonly_agent": {
+        "calls": 144,
+        "completed_calls": 144,
+        "error_calls": 0,
+        "provider_reported_cost_usd": null,
+        "provider_response_models": [
+          "deepseek-v4-flash"
+        ],
+        "requested_model": "deepseek-chat",
+        "usage": {
+          "completion_tokens": 12648,
+          "prompt_tokens": 204262,
+          "total_tokens": 216910
+        }
+      },
+      "deepseek_text_only": {
+        "calls": 144,
+        "completed_calls": 144,
+        "error_calls": 0,
+        "provider_reported_cost_usd": null,
+        "provider_response_models": [
+          "deepseek-v4-flash"
+        ],
+        "requested_model": "deepseek-chat",
+        "usage": {
+          "completion_tokens": 4884,
+          "prompt_tokens": 45972,
+          "total_tokens": 50856
+        }
+      }
+    },
+    "total_calls": 1727,
+    "total_completed_calls": 1726,
+    "total_error_calls": 1,
+    "total_usage": {
+      "completion_tokens": 394819,
+      "prompt_tokens": 1908012,
+      "total_tokens": 2302831
+    }
+  },
+  "provider_response_content_retained": false,
+  "receipt_sha256": "5148750bde44e4c97ec036f004c7e9c6f555f3b15b732170bd5a5f634816d35b",
+  "repository": {
+    "benchmark_worktree_state": "uncommitted_local_artifacts",
+    "branch": "feat/final-151-provisional-v2",
+    "head": "88d562bebf1f56af770959444a750b2e6281a0c6"
+  },
+  "run_id": "external-cem-3bench-v2-six-methods",
+  "schema_version": "0xreviewer-external-six-method-environment-receipt-v1",
+  "score_report_sha256": "dca01dd2eb4dfc1e00d14341e6ee9ba91ff3be4a8b950d27e8eedaad7b4bea7d",
+  "secrets_retained": false
+}

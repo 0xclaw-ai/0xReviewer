@@ -1,0 +1,9 @@
+{
+  "result_type": "post_hoc_mechanism_ablation_not_main",
+  "row_count": 2,
+  "schema_version": "separated-ablation-manifest-v1",
+  "variants": [
+    "sealed_v1",
+    "completeness_gate_v4"
+  ]
+}

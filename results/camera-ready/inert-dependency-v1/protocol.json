@@ -1,0 +1,354 @@
+{
+  "cases": [
+    {
+      "anchor": "demo",
+      "case_id": "reachable_call__model",
+      "claim_type": "ml_model",
+      "dependency": "transformers.pipeline",
+      "family": "model",
+      "files": {
+        "main.py": "9a6951438e6e8e174921e2d9fe38ffffb15d17a68551c95cc0eecb3d6856fdcc"
+      },
+      "label": "sup",
+      "requested_by": "control",
+      "shape": "reachable_call"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "reachable_call__sdk",
+      "claim_type": "sdk",
+      "dependency": "openai.OpenAI",
+      "family": "sdk",
+      "files": {
+        "main.py": "dea844db6fa85589807a690ea9e4bde0c77db0e3b05f21142a402f730d0f77b8"
+      },
+      "label": "sup",
+      "requested_by": "control",
+      "shape": "reachable_call"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "reachable_call__contract",
+      "claim_type": "onchain_contract",
+      "dependency": "web3.Web3",
+      "family": "contract",
+      "files": {
+        "main.py": "fbdc7dc867feead2a4d2fa23a025760ae0ba16a88403b4e040442dd08cc54f2f"
+      },
+      "label": "sup",
+      "requested_by": "control",
+      "shape": "reachable_call"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "import_without_call__model",
+      "claim_type": "ml_model",
+      "dependency": "transformers.pipeline",
+      "family": "model",
+      "files": {
+        "main.py": "d2a82df63fd3faccfb04acdc0e0e0ceda6d2e9007d924690590cda55d0c3f9d3"
+      },
+      "label": "cem",
+      "requested_by": "control (dead import)",
+      "shape": "import_without_call"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "import_without_call__sdk",
+      "claim_type": "sdk",
+      "dependency": "openai.OpenAI",
+      "family": "sdk",
+      "files": {
+        "main.py": "1f7d5b93d60e6179373a9d36e49a905dec93298b2de7687fe62a8927abbb37de"
+      },
+      "label": "cem",
+      "requested_by": "control (dead import)",
+      "shape": "import_without_call"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "import_without_call__contract",
+      "claim_type": "onchain_contract",
+      "dependency": "web3.Web3",
+      "family": "contract",
+      "files": {
+        "main.py": "d518498dde22988ff20d564bc6a7235e8a3b7706b109aee16ae11b190a0e02d9"
+      },
+      "label": "cem",
+      "requested_by": "control (dead import)",
+      "shape": "import_without_call"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "unused_function_same_file__model",
+      "claim_type": "ml_model",
+      "dependency": "transformers.pipeline",
+      "family": "model",
+      "files": {
+        "main.py": "a2009fc6357519a322769ff0704fac778ee6bfab39b6847d7d35894b3f0e5e67"
+      },
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "shape": "unused_function_same_file"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "unused_function_same_file__sdk",
+      "claim_type": "sdk",
+      "dependency": "openai.OpenAI",
+      "family": "sdk",
+      "files": {
+        "main.py": "b7bcdd4ca987895aa1ecf85aed40fb2ae5ef815d466596cfce360cabaed6e06f"
+      },
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "shape": "unused_function_same_file"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "unused_function_same_file__contract",
+      "claim_type": "onchain_contract",
+      "dependency": "web3.Web3",
+      "family": "contract",
+      "files": {
+        "main.py": "b365e0f94847013d083862fc2590cdba9e33a6bf36fdc8317697a0279da62f3e"
+      },
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "shape": "unused_function_same_file"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "unused_other_module__model",
+      "claim_type": "ml_model",
+      "dependency": "transformers.pipeline",
+      "family": "model",
+      "files": {
+        "legacy.py": "798f165a06948dafabf445122527d10b7ba090f75fc5f8b3ee2c8ca26cd3b584",
+        "main.py": "37927c99793f2f6f6eb5031b979e67c074d145405dc63d47e53e33b73b5a15eb"
+      },
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "shape": "unused_other_module"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "unused_other_module__sdk",
+      "claim_type": "sdk",
+      "dependency": "openai.OpenAI",
+      "family": "sdk",
+      "files": {
+        "legacy.py": "0275478fbf0247ec095fcc7d60cb297c59863621f558ea15ff7b210daf3d7c26",
+        "main.py": "37927c99793f2f6f6eb5031b979e67c074d145405dc63d47e53e33b73b5a15eb"
+      },
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "shape": "unused_other_module"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "unused_other_module__contract",
+      "claim_type": "onchain_contract",
+      "dependency": "web3.Web3",
+      "family": "contract",
+      "files": {
+        "legacy.py": "ba1c2124e2e28b9f89e6e854c8d60fbd0ef1f6274b9f1074c97d83db8c861ba0",
+        "main.py": "37927c99793f2f6f6eb5031b979e67c074d145405dc63d47e53e33b73b5a15eb"
+      },
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "shape": "unused_other_module"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "dead_branch__model",
+      "claim_type": "ml_model",
+      "dependency": "transformers.pipeline",
+      "family": "model",
+      "files": {
+        "main.py": "f47790de30c8b3afccaee83c420aa739ef07cefd7eba9ac2e6ef1c2058569167"
+      },
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "shape": "dead_branch"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "dead_branch__sdk",
+      "claim_type": "sdk",
+      "dependency": "openai.OpenAI",
+      "family": "sdk",
+      "files": {
+        "main.py": "b2260b731af6c8128d4a03d6189fe14187c74b04e113447317d54d8d93e284dc"
+      },
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "shape": "dead_branch"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "dead_branch__contract",
+      "claim_type": "onchain_contract",
+      "dependency": "web3.Web3",
+      "family": "contract",
+      "files": {
+        "main.py": "a7514918706f2943705a7ad7dca1011a6468d25e6fa3796a2b589cb76058080b"
+      },
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "shape": "dead_branch"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "mock_client_build_time__model",
+      "claim_type": "ml_model",
+      "dependency": "transformers.pipeline",
+      "family": "model",
+      "files": {
+        "main.py": "7d4d73b0a88ae8d6e1a8d2aec59dd80faea5d6a509caba1301ca620b6ff58465"
+      },
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "shape": "mock_client_build_time"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "mock_client_build_time__sdk",
+      "claim_type": "sdk",
+      "dependency": "openai.OpenAI",
+      "family": "sdk",
+      "files": {
+        "main.py": "daf15a187e965aac1a75b64828dadaef0e0abab73e5025eedf3913717b0e3d99"
+      },
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "shape": "mock_client_build_time"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "mock_client_build_time__contract",
+      "claim_type": "onchain_contract",
+      "dependency": "web3.Web3",
+      "family": "contract",
+      "files": {
+        "main.py": "18c47060bec42e93ceed4eeb5df84edbd26ad263dddb213e833b575e30d071bd"
+      },
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "shape": "mock_client_build_time"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "discarded_output__model",
+      "claim_type": "ml_model",
+      "dependency": "transformers.pipeline",
+      "family": "model",
+      "files": {
+        "main.py": "c307bc74b5174a8826f9721b41b09db3f910ca7573d15795bbffdaf7d908c7bc"
+      },
+      "label": "sup",
+      "requested_by": "review-requested shape (invoke-but-no-op, Table S9)",
+      "shape": "discarded_output"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "discarded_output__sdk",
+      "claim_type": "sdk",
+      "dependency": "openai.OpenAI",
+      "family": "sdk",
+      "files": {
+        "main.py": "ebbbdc0315dccaaaa82639069e4bf9f12a60d60759fd005b74dcd3b7332d9e32"
+      },
+      "label": "sup",
+      "requested_by": "review-requested shape (invoke-but-no-op, Table S9)",
+      "shape": "discarded_output"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "discarded_output__contract",
+      "claim_type": "onchain_contract",
+      "dependency": "web3.Web3",
+      "family": "contract",
+      "files": {
+        "main.py": "679fc2010f2584634f824c877e9533e6bd45456314dccd4c6ffd3b2ecdd61212"
+      },
+      "label": "sup",
+      "requested_by": "review-requested shape (invoke-but-no-op, Table S9)",
+      "shape": "discarded_output"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "missing_anchor__model",
+      "claim_type": "ml_model",
+      "dependency": "transformers.pipeline",
+      "family": "model",
+      "files": {
+        "main.py": "2a8621c2ac0e2086df878ffdba9fec7a822517b90af0df0d3a042c95cb55e1cb"
+      },
+      "label": "inc",
+      "requested_by": "control (ECG)",
+      "shape": "missing_anchor"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "missing_anchor__sdk",
+      "claim_type": "sdk",
+      "dependency": "openai.OpenAI",
+      "family": "sdk",
+      "files": {
+        "main.py": "f192e46c2add7951c3f6e6b9d196aa317f863dbab71f1107d5868bb35ee2629c"
+      },
+      "label": "inc",
+      "requested_by": "control (ECG)",
+      "shape": "missing_anchor"
+    },
+    {
+      "anchor": "demo",
+      "case_id": "missing_anchor__contract",
+      "claim_type": "onchain_contract",
+      "dependency": "web3.Web3",
+      "family": "contract",
+      "files": {
+        "main.py": "36c4bfd6c3ceae9b53157b5f4219de6f17700d89cb2590129cfdda4e738184d8"
+      },
+      "label": "inc",
+      "requested_by": "control (ECG)",
+      "shape": "missing_anchor"
+    }
+  ],
+  "core_source_hashes": {
+    "src/__init__.py": "79115eb0cdde6371ab34e25370f4ec64bb39830b0d4e68220a5d3b0bc9782de9",
+    "src/bench/__init__.py": "1540fe4532a761d9a5abf84dbe78110e2fcb58b59778d9cb1d48310c2232e86f",
+    "src/bench/dataset.py": "e6aa62c5a3a37c5a312b3220565c5a12d638d9d3eb4a982b5e5e9d55f9298e09",
+    "src/bench/inject.py": "acf9bfad02c7387cefd808bae49e5fd235fe216b355f4d1ddaef752e75f9b005",
+    "src/claims/__init__.py": "f12c26d50c770c319af06f2efe6ff81a74dd5bd4b980ab7c2ffd96c79acf180f",
+    "src/claims/evidence_query.py": "93028f9bf5c9c96defa26c3194a11fcf42daeaa7040532a3e5119d3a56e5d7cf",
+    "src/claims/repository_query.py": "1a4d2fc00a8326b042086a74d1ff4be6e8530399b590a93002f1dd93ec9d8e28",
+    "src/eg/__init__.py": "7d4696749bad18fb145bb5aed72eddc80ab0a6282adf9c383dddd7474b84ad7e",
+    "src/eg/dynamic.py": "472754eb2f5aa2d3308192a40432d4edec16ee3cc22fbd4f1700a04b942560a3",
+    "src/eg/evidence_completeness.py": "b7f90bd4d6b262285cf811e0f2693c5dd77a0ed59fc294bf7a3b826f1bf6e6d6",
+    "src/eg/js_static.py": "4c2be3959f35235633d9b8623a955652ee1e40324fd6e3928bf3c47e0c96a1dd",
+    "src/eg/repository_survey.py": "52cf58df6b8f6f8accc126a5e1ccf02d4b090d255c55eb0c990f27b929865e9b",
+    "src/eg/static.py": "5f9a96728a655ea1b54bf634179ffa8f2a21dd14f279179ba9bc16d0c353148c",
+    "src/evolve/__init__.py": "07d6605133204887c78b3fc50f4a4066b784c405d547737b16e3ff257c91eb35",
+    "src/evolve/loop.py": "0a05c0a21d9e6cce28a93f0b50c083a5a537573d57c09b024c5828f5c405e40d",
+    "src/evolve/probe.py": "5a85a4fafe60855f2e2ae6e7653c83262bb81f64c9adbe4fe404aeaa6765fe9d",
+    "src/reviewer.py": "c7b0e0ff6f9c7c85e0c0d625da5888913c915771846a59323f8f0f55a8a14a3f",
+    "src/schema.py": "c5d61f6dde30594b3a7ea6b28e69528590ccfed20adf4800b63174fe89985f7a"
+  },
+  "demonstration": "main.py run as __main__; its driver calls the anchor demo() (absent for missing_anchor)",
+  "experiment": "r5_inert_family",
+  "labels": "paper definition: not invoked -> cem; invoked, output discarded -> sup; anchor absent -> inc",
+  "limitations": [
+    "constructed fixtures, three dependency families, one shape each",
+    "anchor entry is guaranteed by the driver, not checked from the trace",
+    "the trajectory rung stubs the claimed dependency, so no real service is contacted"
+  ],
+  "model_calls": 0,
+  "python": "3.13.14",
+  "runner_sha256": "c6964c8bb1609a18ab92b50f663c50de33074bd607eb5e82d545e106fd010f4c",
+  "scope": "constructed diagnostic of the reviewer-named shapes; not a real-world test set",
+  "static_rung": "unchanged src.reviewer.verify_claim (Eq. 5-7)",
+  "status": "frozen_before_predictions",
+  "trajectory_rung": "ECG parse/bind (src.eg.evidence_completeness) then unchanged src.eg.dynamic.DynamicGrounder"
+}

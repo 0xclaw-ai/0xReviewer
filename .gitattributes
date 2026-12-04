@@ -1,0 +1,6 @@
+# Seals and receipts hash files byte for byte, so every text file keeps LF line endings on
+# every platform; see docs/REPRODUCE.md.
+* text=auto eol=lf
+
+*.png binary
+*.pdf binary

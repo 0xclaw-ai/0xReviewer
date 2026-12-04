@@ -1,0 +1,31 @@
+{
+  "artifacts": {
+    "availability": {
+      "path": "cohort_repository_availability.jsonl",
+      "sha256": "722ae562fb5d850a2371bdd30760d81fb54e7465379d5c3183b502db7a1732b4"
+    },
+    "coverage": {
+      "path": "cohort_repository_coverage.json",
+      "sha256": "c4735f41c4c8f6fd800e4363b500bd2ee795880a1123ef10f2a434b55f883b52"
+    }
+  },
+  "cohort_assignment_changed": false,
+  "final_cohort_project_count": 151,
+  "inputs": {
+    "cohort_assignments_sha256": "9a360d19fed2eb07a6e27b707cf63405edf2e6b5d44b492a6fa6e10df15b70f9",
+    "method_config_sha256": "0aecead6bc18e7547f80509deb5181416cb4f1c9239e4e2a87da9ab45696e614",
+    "pin_manifest_sha256": "0cb6c90b16a084c90bb08f42181267389528b846268108e03a5886aa9193b2a6",
+    "project_manifest_sha256": "3824a01b2ceefb3d3fbd52efb144c6017d0494bd6755c0bc9bee48120199f133"
+  },
+  "manifest_sha256": "6f053fc4c8fedb4892be8efc52bf9ff81c9ec0a7685bf7b0c63eb579d06652dd",
+  "missing_projects_removed": false,
+  "repository_dependent_method_ids": [
+    "0xreviewer_evidence_survey",
+    "agent_as_a_judge_full_repository",
+    "codevisionary_full_repository",
+    "deepseek_readonly_agent",
+    "deepseek_text_only",
+    "pure_eg_router"
+  ],
+  "schema_version": "cohort-repository-availability-manifest-v1"
+}

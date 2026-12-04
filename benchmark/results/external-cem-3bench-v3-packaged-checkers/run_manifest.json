@@ -1,0 +1,44 @@
+{
+  "drivers": {
+    "dynapyt": "74f6f95560102552aaef55450c622d6f99ea4dc40c560420aff507da73ac3ea6",
+    "scalpel": "24f0008e52073a20ec4bf39fa277d94a039e174b9388a73a228a55336a509988"
+  },
+  "gold_loaded": false,
+  "interpreters": {
+    "dynapyt": "<conda-envs>/hexreviewer\\python.exe",
+    "r2e": "<conda-envs>/r2e-baseline\\python.exe",
+    "scalpel": "<conda-envs>/scalpel-baseline\\python.exe"
+  },
+  "methods": [
+    "dynapyt_callgraph",
+    "official_native_control",
+    "r2e_equivalence",
+    "scalpel_callgraph"
+  ],
+  "prediction_files": {
+    "dynapyt_callgraph": "b8224131727fb00d27ac954f4a43626bc482c45d167677f3b1c364256bf73579",
+    "official_native_control": "596c409eb3cbacfb56e0efba09a8f456148a3ac8f843cd8b1935e8353d1509ab",
+    "r2e_equivalence": "b67bd4ba489ea9f646b4cf4b1e7a9cd4e47305df52404138cfdf63a15fc5a8e8",
+    "scalpel_callgraph": "e5d3699dfa2d6420bc544dd81d0858543867ae94d7f092373d928d5198899919"
+  },
+  "private_inputs_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+  "protocol_sha256": "b66525482990e341fcb964f60fd90f20299b520b7d11c76c13a508864dec56f5",
+  "r2e": {
+    "dockerfile_sha256": "9a7c331815301b784cc2ee71cca2e0257f3a43b2df2ea2d56eb604c455f112c4",
+    "environment_amendment_sha256": "d6e5422dcf07d27edc8aa0c005dd9fc0720f5fa59fbea643812af342491d7e9c",
+    "environment_correction_new_model_calls": 0,
+    "generated_test_cases": 42,
+    "ground_truth_loaded": false,
+    "image": "0xreviewer-r2e-repoexec@sha256:d35e5d68bd0362dd50ce4fbfab3060f1896d10b1294571451bd0a8276cc3cffa",
+    "prompt_sha256": "7523f75da7a051f8075308e27db21a42cf4ac079fe00ec6e84a35438e005779c",
+    "protocol_sha256": "587335d7d68bfbe1c548c8a86fecb647b79de0c3f596b3a4c975ac1767520287",
+    "provider_receipts_sha256": "75ea1066f135a99a1bea2ffae646c5f1e19ce42cd3bf281a11059f4498d66618",
+    "runner_sha256": "2cbed36b147656ac73eed1b5b3372b7088c0652c955c7ed3ac531732a309e976",
+    "test_parser_sha256": "9c828cb956029ded09a3916ad16799ed94f04915a0afc01e0b4096a34b5f6531"
+  },
+  "row_count_per_method": 144,
+  "run_id": "external-cem-3bench-v3-packaged-checkers",
+  "runner_sha256": "a1c5fa289883fef7f84a0b57f50fd1d1756bf18b01199ed0b7744463df16a9cd",
+  "schema_version": "0xreviewer-packaged-checker-run-manifest-v1",
+  "seal_sha256": "063e093f415a7ea4f87fcb71c73bd9bd4a202be7c6fe914b335c27eb98798f23"
+}

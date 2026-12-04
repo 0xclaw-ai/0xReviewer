@@ -1,0 +1,77 @@
+{
+  "schema_version": "formal-method-config-v1",
+  "configuration_id": "deepseek-flat-curve-and-deterministic-eg-v1",
+  "label_access_during_inference": "forbidden",
+  "llm_backbone": {
+    "provider": "DeepSeek official API",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-chat",
+    "temperature": 0.0,
+    "provider_response_model_must_be_recorded": true
+  },
+  "methods": [
+    {
+      "method_id": "always_sup",
+      "judge_id": "always_sup",
+      "source_access": "none",
+      "role": "constant reference"
+    },
+    {
+      "method_id": "deepseek_text_only",
+      "judge_id": "t1_text_llm",
+      "source_access": "pitch and README",
+      "max_chars": 20000
+    },
+    {
+      "method_id": "deepseek_readonly_agent",
+      "judge_id": "t3_readonly_agent",
+      "source_access": "bounded repository excerpt",
+      "max_files": 24,
+      "max_chars": 50000
+    },
+    {
+      "method_id": "agent_as_a_judge_full_repository",
+      "judge_id": "agent_as_judge_full_repository",
+      "source_access": "bounded repository excerpt",
+      "max_files": 64,
+      "max_chars": 120000
+    },
+    {
+      "method_id": "codevisionary_full_repository",
+      "judge_id": "codevisionary_full_repository",
+      "source_access": "bounded repository excerpt",
+      "max_files": 64,
+      "max_chars": 120000
+    },
+    {
+      "method_id": "pure_eg_router",
+      "judge_id": "eg_router",
+      "source_access": "deterministic supported routes",
+      "llm_verdict": false
+    },
+    {
+      "method_id": "0xreviewer_evidence_survey",
+      "judge_id": "eg_evidence_survey",
+      "source_access": "supported full repository",
+      "per_file_byte_cap": 2097152,
+      "llm_verdict": false
+    }
+  ],
+  "dynamic_evaluation": {
+    "reported_separately": true,
+    "required_coverage_counts": [
+      "attempted",
+      "prepared",
+      "traced",
+      "decisive"
+    ]
+  },
+  "primary_metrics": [
+    "exact_accuracy",
+    "cem_recall",
+    "false_cem_rate"
+  ],
+  "intervals": "two-sided 95% Wilson intervals for binomial rates",
+  "paired_test": "two-sided exact McNemar on sealed formal predictions only",
+  "formal_inference_requires_verified_repo_pins": true
+}

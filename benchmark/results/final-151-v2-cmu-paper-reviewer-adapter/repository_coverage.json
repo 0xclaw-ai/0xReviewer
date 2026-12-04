@@ -1,0 +1,1080 @@
+{
+  "repositories": [
+    {
+      "canonical_url": "https://github.com/Hodisy/opale",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-002"
+    },
+    {
+      "canonical_url": "https://github.com/nico-martin/wp-ai-assistant",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-003"
+    },
+    {
+      "canonical_url": "https://github.com/SIOCODE-Open/chrome-built-in-ai-apps",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-004"
+    },
+    {
+      "canonical_url": "https://github.com/talperetz/browsegraph",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-005"
+    },
+    {
+      "canonical_url": "https://github.com/jtmuller5/docagram-react",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-006"
+    },
+    {
+      "canonical_url": "https://github.com/vpvypham1994/Audionova",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-009"
+    },
+    {
+      "canonical_url": "https://github.com/mneang/Snapdragon-AI",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-010"
+    },
+    {
+      "canonical_url": "https://github.com/Redomic/NeuThera-Drug-Discovery-Toolkit",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-011"
+    },
+    {
+      "canonical_url": "https://github.com/justinDevel/smartwebai",
+      "error": "no verified submission-time repository snapshot",
+      "repo_index": 0,
+      "status": "unavailable",
+      "submission_id": "real-labeled-012"
+    },
+    {
+      "canonical_url": "https://github.com/I-AVA-I/AVA-AIDER-Google-AI-Challenge",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-013"
+    },
+    {
+      "canonical_url": "https://github.com/tanujdargan/insight-history.ai",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-014"
+    },
+    {
+      "canonical_url": "https://github.com/STRIX-DEV-ORG/geminotes",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-015"
+    },
+    {
+      "canonical_url": "https://github.com/HomeHop/HomeHop",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-017"
+    },
+    {
+      "canonical_url": "https://github.com/SreemanthG/gmail-assistant",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-018"
+    },
+    {
+      "canonical_url": "https://github.com/timsankara/StudySpace",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-019"
+    },
+    {
+      "canonical_url": "https://github.com/hellosubsonic/superwavy",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-020"
+    },
+    {
+      "canonical_url": "https://github.com/thorbert-anson-shi/Clariff",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-021"
+    },
+    {
+      "canonical_url": "https://github.com/Lava-Iris/WebWhisper",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-022"
+    },
+    {
+      "canonical_url": "https://github.com/Zexsys-Productions/transpage",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-023"
+    },
+    {
+      "canonical_url": "https://github.com/cameronko/mail-gem",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-024"
+    },
+    {
+      "canonical_url": "https://github.com/iAniket23/miniPodcast",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-025"
+    },
+    {
+      "canonical_url": "https://github.com/snckkund/gmail-ai-companion",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-026"
+    },
+    {
+      "canonical_url": "https://github.com/Amala02/bookmarks",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-027"
+    },
+    {
+      "canonical_url": "https://github.com/vinayak1729-web/Chrome-Sahayaka",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-029"
+    },
+    {
+      "canonical_url": "https://github.com/EziamakaNV/codex",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-030"
+    },
+    {
+      "canonical_url": "https://github.com/InvisibleX90/simply",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-032"
+    },
+    {
+      "canonical_url": "https://github.com/DeenankSharma/b27_project_again",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-033"
+    },
+    {
+      "canonical_url": "https://github.com/wonk2563/Chrome-Built-in-AI-Extension",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-034"
+    },
+    {
+      "canonical_url": "https://github.com/A-Rakhmatullaev/NanoFill",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-035"
+    },
+    {
+      "canonical_url": "https://github.com/tony1908/neodotfun",
+      "error": "no verified submission-time repository snapshot",
+      "repo_index": 0,
+      "status": "unavailable",
+      "submission_id": "real-labeled-037"
+    },
+    {
+      "canonical_url": "https://github.com/0xDanomite/degents",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-038"
+    },
+    {
+      "canonical_url": "https://github.com/shramee/ethbkk24",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-040"
+    },
+    {
+      "canonical_url": "https://github.com/Suryansh-23/degenOS",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-043"
+    },
+    {
+      "canonical_url": "https://github.com/iceywil/ethgl",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-044"
+    },
+    {
+      "canonical_url": "https://github.com/eliashezron/credti",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-046"
+    },
+    {
+      "canonical_url": "https://github.com/satyambnsal/ProtoScope",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-048"
+    },
+    {
+      "canonical_url": "https://github.com/adielliot37/ethglobal-BKK",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-049"
+    },
+    {
+      "canonical_url": "https://github.com/Amtaf/On-Chain-credit",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-050"
+    },
+    {
+      "canonical_url": "https://github.com/auvoid/vcv",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-051"
+    },
+    {
+      "canonical_url": "https://github.com/VeriDID/crms-web",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-052"
+    },
+    {
+      "canonical_url": "https://github.com/MubarakOke/crediView",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-053"
+    },
+    {
+      "canonical_url": "https://github.com/anishsapkota/decentralized-issuer",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-054"
+    },
+    {
+      "canonical_url": "https://github.com/ahache/vc-notary",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-055"
+    },
+    {
+      "canonical_url": "https://github.com/GHkrishna/dif-pinatrust",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-058"
+    },
+    {
+      "canonical_url": "https://github.com/kephothoX/Expatriate",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-059"
+    },
+    {
+      "canonical_url": "https://github.com/safalsingh1/VTON",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-060"
+    },
+    {
+      "canonical_url": "https://github.com/RegisGraptin/ChainVid",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-061"
+    },
+    {
+      "canonical_url": "https://github.com/subhashdoc234xyz/Testforgev5",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-062"
+    },
+    {
+      "canonical_url": "https://github.com/tdries/uipath-hackathon-gauntlet",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-063"
+    },
+    {
+      "canonical_url": "https://github.com/ankitlade12/seamproof",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-064"
+    },
+    {
+      "canonical_url": "https://github.com/deepmindcoders/AEGIS_Public",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-065"
+    },
+    {
+      "canonical_url": "https://github.com/kkapula4/fedclear",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-066"
+    },
+    {
+      "canonical_url": "https://github.com/DhrubaNits/qualityops-qa-console",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-067"
+    },
+    {
+      "canonical_url": "https://github.com/daideguchi/agentops-case-control-room",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-068"
+    },
+    {
+      "canonical_url": "https://github.com/ForenlyAI/uipath-maestro-ecm",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-069"
+    },
+    {
+      "canonical_url": "https://github.com/melroyd-nov/uipath_hackathon26_756",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-072"
+    },
+    {
+      "canonical_url": "https://github.com/icohangar-ops/p2p-copilot",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-073"
+    },
+    {
+      "canonical_url": "https://github.com/QuisTech/synapath-ai-hackathon",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-074"
+    },
+    {
+      "canonical_url": "https://github.com/mjworks757/hackathon26_138",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-075"
+    },
+    {
+      "canonical_url": "https://github.com/Yashwardhan-ed/Percevia-App-UiPath-Agent-Hackathon",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-077"
+    },
+    {
+      "canonical_url": "https://github.com/baiqidi/agentguard-ci",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-078"
+    },
+    {
+      "canonical_url": "https://github.com/gaye-lamine/visison-ledger",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-079"
+    },
+    {
+      "canonical_url": "https://github.com/shu12-tech/Team_BLComplaince360",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-081"
+    },
+    {
+      "canonical_url": "https://github.com/Shreyram25/veritas",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-082"
+    },
+    {
+      "canonical_url": "https://github.com/mahmoud-yassin10/surplussync-platform",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-083"
+    },
+    {
+      "canonical_url": "https://github.com/anshi-kandulna/forge-submission",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-084"
+    },
+    {
+      "canonical_url": "https://github.com/SonicArray3/QualcommStudy",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-085"
+    },
+    {
+      "canonical_url": "https://github.com/ETHGlobalPrague2025/Decycle",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-086"
+    },
+    {
+      "canonical_url": "https://github.com/gundeep/EP-3105",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-088"
+    },
+    {
+      "canonical_url": "https://github.com/uok825/ethprague-contragent",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-089"
+    },
+    {
+      "canonical_url": "https://github.com/kefirkristina/MemoryPlus",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-090"
+    },
+    {
+      "canonical_url": "https://github.com/darrylyeo/blockhead",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-091"
+    },
+    {
+      "canonical_url": "https://github.com/bertankofon/trade-layer",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-092"
+    },
+    {
+      "canonical_url": "https://github.com/GTU-Blockchain/vaultify-ethglobal-prague",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-093"
+    },
+    {
+      "canonical_url": "https://github.com/Potti1234/WorldStream",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-094"
+    },
+    {
+      "canonical_url": "https://github.com/On-tology/miniapp",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-095"
+    },
+    {
+      "canonical_url": "https://github.com/deca12x/CarbonOffset",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-096"
+    },
+    {
+      "canonical_url": "https://github.com/lfglabs-dev/explain.md",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-097"
+    },
+    {
+      "canonical_url": "https://github.com/duncancmt/porst",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-098"
+    },
+    {
+      "canonical_url": "https://github.com/fraVlaca/open-compliance-network",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-099"
+    },
+    {
+      "canonical_url": "https://github.com/Derricks-DApps/chain",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-100"
+    },
+    {
+      "canonical_url": "https://github.com/rachitkulkarni9/ResearchForge",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-103"
+    },
+    {
+      "canonical_url": "https://github.com/KevinWu098/codebreaker",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-104"
+    },
+    {
+      "canonical_url": "https://github.com/rishikanchi/scope-ai",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-105"
+    },
+    {
+      "canonical_url": "https://github.com/shamsharoon/CutOS",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-106"
+    },
+    {
+      "canonical_url": "https://github.com/hieunguyent12/shellhacks25",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-107"
+    },
+    {
+      "canonical_url": "https://github.com/AhmedJader/DevDoc",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-109"
+    },
+    {
+      "canonical_url": "https://github.com/theJMC/hacksussex-2025",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-110"
+    },
+    {
+      "canonical_url": "https://github.com/chdrPE/GANPI",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-111"
+    },
+    {
+      "canonical_url": "https://github.com/RomanSlack/Discerio",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-112"
+    },
+    {
+      "canonical_url": "https://github.com/creeperXP/qAPIbara",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-113"
+    },
+    {
+      "canonical_url": "https://github.com/javierlimt6/drawmyroute",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-114"
+    },
+    {
+      "canonical_url": "https://github.com/owenguoo/LifeOS",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-115"
+    },
+    {
+      "canonical_url": "https://github.com/AstaadDahiya/Necro-OS",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-116"
+    },
+    {
+      "canonical_url": "https://github.com/harjotsk03/nwhacks2026clientside",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-117"
+    },
+    {
+      "canonical_url": "https://github.com/markaxelus/nwhacks26-agent",
+      "error": null,
+      "repo_index": 1,
+      "status": "available",
+      "submission_id": "real-labeled-117"
+    },
+    {
+      "canonical_url": "https://github.com/sam-siavoshian/CoverAi",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-118"
+    },
+    {
+      "canonical_url": "https://github.com/Amentinho/GreenStake",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-119"
+    },
+    {
+      "canonical_url": "https://github.com/Prasannaverse13/HederaGuard-Ai-Agent",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-120"
+    },
+    {
+      "canonical_url": "https://github.com/harshavardhan-md/campusfounders-sbt",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-121"
+    },
+    {
+      "canonical_url": "https://github.com/LabuBank/eth-nyc-2025",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-123"
+    },
+    {
+      "canonical_url": "https://github.com/hamiha70/Pay402",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-124"
+    },
+    {
+      "canonical_url": "https://github.com/Lastoneparis/deadswitch",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-125"
+    },
+    {
+      "canonical_url": "https://github.com/primev/mainnet-x402-facilitator",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-126"
+    },
+    {
+      "canonical_url": "https://github.com/apeoverflow/Auto-Pay-Protocol",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-127"
+    },
+    {
+      "canonical_url": "https://github.com/psinelnikov/multisig-policy-engine",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-128"
+    },
+    {
+      "canonical_url": "https://github.com/sleepysort/x402-flash",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-129"
+    },
+    {
+      "canonical_url": "https://github.com/Olcmyk/Hodlock",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-130"
+    },
+    {
+      "canonical_url": "https://github.com/rtree/veriCall",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-131"
+    },
+    {
+      "canonical_url": "https://github.com/0xenshell/contract",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-132"
+    },
+    {
+      "canonical_url": "https://github.com/ayush18pop/stockshield.eth",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-133"
+    },
+    {
+      "canonical_url": "https://github.com/derek2403/cannes2026",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-134"
+    },
+    {
+      "canonical_url": "https://github.com/Michael-Nwachukwu/Monkey-bridge",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-136"
+    },
+    {
+      "canonical_url": "https://github.com/minrawsjar/Text-to-Chain",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-139"
+    },
+    {
+      "canonical_url": "https://github.com/shillo-org/Frontend",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-140"
+    },
+    {
+      "canonical_url": "https://github.com/0xukhezo/payflow",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-141"
+    },
+    {
+      "canonical_url": "https://github.com/eth-ensight/ensight-extension",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-142"
+    },
+    {
+      "canonical_url": "https://github.com/0xStevn-Swedn/paypilot",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-143"
+    },
+    {
+      "canonical_url": "https://github.com/Ronnieraj37/Archimedes",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-145"
+    },
+    {
+      "canonical_url": "https://github.com/ByteBell/ByteChat",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-146"
+    },
+    {
+      "canonical_url": "https://github.com/FrankiePower/Yellow-x402",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-147"
+    },
+    {
+      "canonical_url": "https://github.com/csking101/Sentinel-Protocol",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-148"
+    },
+    {
+      "canonical_url": "https://github.com/nathanjzhao/treehacks2026",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-150"
+    },
+    {
+      "canonical_url": "https://github.com/andaero/treehacks26",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-151"
+    },
+    {
+      "canonical_url": "https://github.com/Aarnya-Jain/Coder_Dungeon",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-152"
+    },
+    {
+      "canonical_url": "https://github.com/code-like-crazy/Loominal",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-153"
+    },
+    {
+      "canonical_url": "https://github.com/HackConnectTeam/Frontend",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-155"
+    },
+    {
+      "canonical_url": "https://github.com/HackConnectTeam/Backend",
+      "error": null,
+      "repo_index": 1,
+      "status": "available",
+      "submission_id": "real-labeled-155"
+    },
+    {
+      "canonical_url": "https://github.com/GurneeshBudhiraja/git-scan",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-156"
+    },
+    {
+      "canonical_url": "https://github.com/rrisic/DAWZY",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-157"
+    },
+    {
+      "canonical_url": "https://github.com/Nigam-Chaudhary/BuildPulse-AI",
+      "error": "no verified submission-time repository snapshot",
+      "repo_index": 0,
+      "status": "unavailable",
+      "submission_id": "real-labeled-158"
+    },
+    {
+      "canonical_url": "https://github.com/Animesh-Parashar/MergeFi",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-159"
+    },
+    {
+      "canonical_url": "https://github.com/itublockchain/hackmoney-router402",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-161"
+    },
+    {
+      "canonical_url": "https://github.com/AmaanSayyad/Overflow",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-162"
+    },
+    {
+      "canonical_url": "https://github.com/XohamOG/NoCap-Lottery",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-163"
+    },
+    {
+      "canonical_url": "https://github.com/Joyel251/StreamPay",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-164"
+    },
+    {
+      "canonical_url": "https://github.com/GuardX-protocol/GuardX-Contracts",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-165"
+    },
+    {
+      "canonical_url": "https://github.com/drescher-christoph/Moonshot-Crash-Game",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-166"
+    },
+    {
+      "canonical_url": "https://github.com/23jmo/second-self",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-169"
+    },
+    {
+      "canonical_url": "https://github.com/angelinaquan/edamame-treehacks",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-170"
+    },
+    {
+      "canonical_url": "https://github.com/WilliamStanton/vibe-build",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-172"
+    },
+    {
+      "canonical_url": "https://github.com/PenTest-duck/VibeCAD",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-173"
+    },
+    {
+      "canonical_url": "https://github.com/shaileshdev4/depgraph",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-174"
+    },
+    {
+      "canonical_url": "https://github.com/ashnkumar/codefleet",
+      "error": "no verified submission-time repository snapshot",
+      "repo_index": 0,
+      "status": "unavailable",
+      "submission_id": "real-labeled-176"
+    },
+    {
+      "canonical_url": "https://github.com/cbonoz/online25",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-177"
+    },
+    {
+      "canonical_url": "https://github.com/kryczkal/EthCannes2026",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-178"
+    },
+    {
+      "canonical_url": "https://github.com/spock-mark1/corpus-protocol",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-179"
+    },
+    {
+      "canonical_url": "https://github.com/derek2403/pet-pet",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-180"
+    },
+    {
+      "canonical_url": "https://github.com/susumutomita/ZeroKeyCI",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-182"
+    },
+    {
+      "canonical_url": "https://github.com/mrarejimmyz/QuadraX",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-183"
+    },
+    {
+      "canonical_url": "https://github.com/MarcoBrian/Travelsure",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-184"
+    },
+    {
+      "canonical_url": "https://github.com/KeremYagiz124/ChainMind",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-185"
+    },
+    {
+      "canonical_url": "https://github.com/zhangyuting/HyperTrade",
+      "error": null,
+      "repo_index": 0,
+      "status": "available",
+      "submission_id": "real-labeled-186"
+    }
+  ],
+  "schema_version": "final-151-repository-materialization-v1",
+  "status_counts": {
+    "available": 149,
+    "unavailable": 4
+  }
+}

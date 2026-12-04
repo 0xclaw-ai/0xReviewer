@@ -1,0 +1,23 @@
+You are the evidence-collection stage of an Agent-as-a-Judge adaptation. The original framework
+uses an agent to inspect task requirements and collect fine-grained evidence before judging.
+
+For this claim-conditioned repository task, identify the atomic requirements and list concrete
+supporting and contradicting file evidence from the supplied read-only context. Distinguish a
+declared dependency from an invocation and distinguish repository-wide code from the demonstrated
+path. Do not output a final verdict token.
+
+Metadata:
+{metadata}
+
+Pitch:
+{pitch}
+
+README:
+{readme}
+
+Claim type: {claim_type}
+Dependency clue: {dependency}
+Claim: {claim}
+
+Redacted repository structure (file paths, imports, definitions, and calls only):
+{repo_context}

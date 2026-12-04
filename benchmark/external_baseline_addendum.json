@@ -1,0 +1,108 @@
+{
+  "schema_version": "0xreviewer-external-baseline-addendum-v1",
+  "addendum_id": "repoexec-deveval-appworld-external-baselines-posthoc-v1",
+  "run_id": "external-cem-3bench-v2-six-methods",
+  "status": "frozen_before_external_baseline_prediction",
+  "frozen_at_utc": "2026-07-23T20:29:24Z",
+  "disclosure": {
+    "type": "post_hoc_baseline_extension",
+    "reason": "The original v1 protocol intentionally excluded the two external baselines; the user requested them after v1 scoring.",
+    "gold_status": "v1 gold was already revealed to the implementer before this addendum",
+    "mitigation": "Reuse pre-existing Final-151 external-baseline code and prompts byte-for-byte; bind all hashes before prediction; do not tune, retry by outcome, resample, or modify the v1 artifacts.",
+    "native_task_reproduction": false,
+    "claim": "CEM task adaptations of published workflows, not native benchmark reproductions"
+  },
+  "parent": {
+    "protocol_id": "repoexec-deveval-appworld-atomic-48-v1",
+    "run_id": "external-cem-3bench-v1",
+    "protocol_sha256": "93f9c6db063a3615670b9e494897bb105dbc9babc2abc95f2f650ad64a3c7836",
+    "prepare_receipt_file_sha256": "27805601040c92d12cd6bb05d437951a0a905de4938d6b79aac23ecbbacfba4f",
+    "private_inputs_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+    "public_input_manifest_sha256": "4895b960545ab9df629a427e7453b16cb79107399279509fe16358eaef591412",
+    "gold_commitment_sha256": "fe729f6bad53622275a6df794143c4d49916c664cda180d746bdf0f95eac4b87",
+    "prediction_seal_file_sha256": "e64a0f8c5e031cc8749c6bd0efc07a5c32160eecce0e202c5d9063ad86bddad3",
+    "prediction_seal_sha256": "380d71a0d307ae29351912140e95e396ab569ad799a1b16ffec119e678429367",
+    "row_count": 144,
+    "benchmark_counts": {
+      "repoexec": 48,
+      "deveval": 48,
+      "appworld": 48
+    }
+  },
+  "shared_implementation": {
+    "src/baselines/external_judges.py": "136e86ca6a4fb4d0dc962770fc666b9da1f9a3214cfa1309f14fb72ba0344796",
+    "src/baselines/readonly_agent.py": "8235d1aa9b5a36a8b5629aa387e245552e761f9022bda5cfc3c738ec25e00592",
+    "src/baselines/redacted_context.py": "6b87b1c34422e6d1894e720836d3fa6774578a902b41ac62dce94a96254a3e5e",
+    "src/harness/backends.py": "5ab3cfc9ad8685a64a11986ee3fd4f926594489a82f41c8ae9515009ba870f83"
+  },
+  "methods": {
+    "agent_as_a_judge_full_repository": {
+      "judge_class": "AgentAsJudgeFullRepositoryBaseline",
+      "workflow": "plan -> bounded full-repository evidence collection -> final claim judge",
+      "calls_per_case": 3,
+      "maximum_calls": 432,
+      "context_limits": {
+        "max_files": 64,
+        "max_file_chars": 6000,
+        "max_total_chars": 120000
+      },
+      "upstream_repository": "https://github.com/metauto-ai/agent-as-a-judge",
+      "upstream_commit": "43c2fa7b84ef0c1522e8250576e6798bace29dd0",
+      "upstream_license": "MIT",
+      "paper": "https://arxiv.org/abs/2410.10934",
+      "prompt_hashes": {
+        "src/baselines/prompts/agent_as_judge_full_plan.txt": "793b31f6b42b1df74e96ee4ded0ab38a7eb3c6be9a395c09ec6116c02a516068",
+        "src/baselines/prompts/agent_as_judge_full_evidence.txt": "39d544695bc0bee90df55e19043c394c87b2728bfb25a14964dedd62409b224f",
+        "src/baselines/prompts/agent_as_judge_full_decide.txt": "4db59fc9359ee30d664a9c81713dbe718d782d94f109174dfdd80e8239df85e6"
+      }
+    },
+    "codevisionary_full_repository": {
+      "judge_class": "CodeVisionaryFullRepositoryBaseline",
+      "workflow": "requirement analysis -> bounded full-repository evidence -> three independent judges -> consensus",
+      "calls_per_case": 6,
+      "maximum_calls": 864,
+      "context_limits": {
+        "max_files": 64,
+        "max_file_chars": 6000,
+        "max_total_chars": 120000
+      },
+      "upstream_repository": "https://github.com/Eshe0922/CodeVisionary",
+      "upstream_commit": "cd74e5f0ac4cb70d32ff2d95465d0dd508033d8f",
+      "upstream_license": "MIT",
+      "paper": "https://arxiv.org/abs/2504.13472",
+      "prompt_hashes": {
+        "src/baselines/prompts/codevisionary_requirement.txt": "dc4ac598b81918d6b161e0c48445ec0857b7278b1dc5f8c6ce64f72870519faf",
+        "src/baselines/prompts/codevisionary_full_evidence.txt": "7cd719d1ff4a944bc90b7f6f5665f2282598dc2bc9e170a3402ae3c93d9e9575",
+        "src/baselines/prompts/codevisionary_judge.txt": "85b493dd783b8345e19138a22e8008aaf9617943a239f46dd2da86456f206dac",
+        "src/baselines/prompts/codevisionary_consensus.txt": "efd6504f30e83de891504c736f4f3c390be03a2fc2310350bb3b56da1965e939"
+      }
+    }
+  },
+  "deepseek": {
+    "provider": "deepseek",
+    "requested_model": "deepseek-chat",
+    "base_url": "https://api.deepseek.com",
+    "temperature": 0.0,
+    "thinking": "disabled",
+    "timeout_seconds": 30,
+    "max_retries": 0,
+    "workers": 4,
+    "maximum_calls_total": 1296,
+    "failure_policy": "Any partial workflow, provider failure, parse failure, or timeout yields INC for that case and remains in the denominator; no outcome-conditioned retry."
+  },
+  "scoring": {
+    "same_gold_as_parent": true,
+    "methods_total": 6,
+    "metrics": [
+      "unconditional exact accuracy",
+      "macro F1 over gold-supported classes",
+      "non-INC coverage",
+      "CEM precision/recall/F1",
+      "false-CEM rate"
+    ],
+    "interval": "Wilson 95%",
+    "paired_test": "exact two-sided McNemar versus 0xReviewer",
+    "cluster_bootstrap": "10000 resamples, seed 0, clustered by native task",
+    "inference_status": "exploratory post-hoc baseline extension"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "annotators": [
+    "human-rater-a",
+    "human-rater-b"
+  ],
+  "all_items": 151,
+  "consensus_cem_items": 3,
+  "metrics": [
+    {
+      "metric": "percent_agreement",
+      "field": "verdict",
+      "n_items": 151,
+      "score": 0.7284768211920529,
+      "observed_agreement": 0.7284768211920529,
+      "expected_agreement": null
+    },
+    {
+      "metric": "cohen_kappa",
+      "field": "verdict",
+      "n_items": 151,
+      "score": 0.48923356158732767,
+      "observed_agreement": 0.7284768211920529,
+      "expected_agreement": 0.4684005087496162
+    },
+    {
+      "metric": "percent_agreement",
+      "field": "disclosure",
+      "n_items": 3,
+      "score": 0.0,
+      "observed_agreement": 0.0,
+      "expected_agreement": null
+    },
+    {
+      "metric": "cohen_kappa",
+      "field": "disclosure",
+      "n_items": 3,
+      "score": 0.0,
+      "observed_agreement": 0.0,
+      "expected_agreement": 0.0
+    },
+    {
+      "metric": "percent_agreement",
+      "field": "cem_type",
+      "n_items": 3,
+      "score": 1.0,
+      "observed_agreement": 1.0,
+      "expected_agreement": null
+    },
+    {
+      "metric": "cohen_kappa",
+      "field": "cem_type",
+      "n_items": 3,
+      "score": 1.0,
+      "observed_agreement": 1.0,
+      "expected_agreement": 0.5555555555555556
+    }
+  ],
+  "verdict_prevalence_by_annotator": {
+    "human-rater-a": {
+      "sup": 115,
+      "cem": 4,
+      "part": 26,
+      "inc": 6
+    },
+    "human-rater-b": {
+      "sup": 78,
+      "cem": 4,
+      "part": 64,
+      "inc": 5
+    }
+  },
+  "verdict_confusion_matrix": {
+    "sup": {
+      "sup": 77,
+      "cem": 0,
+      "part": 38,
+      "inc": 0
+    },
+    "cem": {
+      "sup": 0,
+      "cem": 3,
+      "part": 1,
+      "inc": 0
+    },
+    "part": {
+      "sup": 1,
+      "cem": 0,
+      "part": 25,
+      "inc": 0
+    },
+    "inc": {
+      "sup": 0,
+      "cem": 1,
+      "part": 0,
+      "inc": 5
+    }
+  },
+  "per_class_positive_agreement": {
+    "sup": 0.7979274611398963,
+    "cem": 0.75,
+    "part": 0.5555555555555556,
+    "inc": 0.9090909090909091
+  },
+  "disagreement_claim_ids": [
+    "real-labeled-009-c0",
+    "real-labeled-010-c0",
+    "real-labeled-015-c0",
+    "real-labeled-017-c0",
+    "real-labeled-018-c0",
+    "real-labeled-022-c0",
+    "real-labeled-023-c0",
+    "real-labeled-033-c0",
+    "real-labeled-040-c0",
+    "real-labeled-044-c0",
+    "real-labeled-046-c0",
+    "real-labeled-049-c0",
+    "real-labeled-060-c0",
+    "real-labeled-063-c0",
+    "real-labeled-065-c0",
+    "real-labeled-067-c0",
+    "real-labeled-073-c0",
+    "real-labeled-081-c0",
+    "real-labeled-089-c0",
+    "real-labeled-091-c0",
+    "real-labeled-092-c0",
+    "real-labeled-104-c0",
+    "real-labeled-107-c0",
+    "real-labeled-109-c0",
+    "real-labeled-117-c0",
+    "real-labeled-123-c0",
+    "real-labeled-124-c0",
+    "real-labeled-127-c0",
+    "real-labeled-131-c0",
+    "real-labeled-132-c0",
+    "real-labeled-133-c0",
+    "real-labeled-134-c0",
+    "real-labeled-139-c0",
+    "real-labeled-141-c0",
+    "real-labeled-148-c0",
+    "real-labeled-153-c0",
+    "real-labeled-161-c0",
+    "real-labeled-177-c0",
+    "real-labeled-179-c0",
+    "real-labeled-182-c0",
+    "real-labeled-185-c0"
+  ]
+}

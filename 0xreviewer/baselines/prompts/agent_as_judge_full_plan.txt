@@ -1,0 +1,17 @@
+You are the planning module of Agent-as-a-Judge. Create a minimal ordered workflow for checking
+whether the repository satisfies the claim. Your available actions are Workspace, Locate, Read,
+and Search. Explicitly separate dependency declaration, invocation, demonstrated-path reachability,
+and contradictory or hardcoded behavior. Do not output a verdict.
+
+Metadata:
+{metadata}
+
+Pitch:
+{pitch}
+
+README:
+{readme}
+
+Claim type: {claim_type}
+Dependency clue: {dependency}
+Claim: {claim}

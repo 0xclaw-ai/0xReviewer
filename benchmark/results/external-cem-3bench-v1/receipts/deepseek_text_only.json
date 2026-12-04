@@ -1,0 +1,29 @@
+{
+  "backbone_id": "deepseek:deepseek-chat",
+  "completed_at_utc": "2026-07-23T20:15:34.648923+00:00",
+  "fingerprint": "fb099708c81b2f14a84aad1af8466ca962e1c4edfe6a22da5cc1d1dbda70bc3e",
+  "input_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+  "method": "deepseek_text_only",
+  "method_hash": "2862adc0457af99497311016c6c5cd25bc5968834372de5d0631cac3d534e5f5",
+  "predictions_sha256": "42a7d31cf3841f02360df248e2add2a6c19c12398335cd81192ccf8efc1cd1a8",
+  "protocol_id": "repoexec-deveval-appworld-atomic-48-v1",
+  "provider_completed_count": 144,
+  "provider_error_count": 0,
+  "provider_receipt_count": 144,
+  "provider_receipts_sha256": "0db0efafb5f5e2444e503275593665381fe763ba207dd14159739eb20654f7c0",
+  "provider_response_content_retained": false,
+  "provider_response_hash_retained": true,
+  "provider_response_models": [
+    "deepseek-v4-flash"
+  ],
+  "receipt_sha256": "1b6ed245c3d62e3883ce1f0295ba2c9b7f386c210c1469f9c50a9397fc53ac6b",
+  "row_count": 144,
+  "run_id": "external-cem-3bench-v1",
+  "runtime_error_count": 0,
+  "schema_version": "0xreviewer-external-method-receipt-v1",
+  "usage": {
+    "completion_tokens": 4884,
+    "prompt_tokens": 45972,
+    "total_tokens": 50856
+  }
+}

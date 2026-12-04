@@ -1,0 +1,23 @@
+You are judging whether a software submission actually invokes a dependency it claims.
+You are given only public project metadata and claim text; you cannot read repository files,
+inspect source code, run the project, or use the human label/evidence.
+
+Project metadata:
+{metadata}
+
+Submission pitch:
+{pitch}
+
+Claim type: {claim_type}
+Claimed dependency: {dependency}
+Claim: {claim}
+Demo anchor: {demo_anchor}
+
+Question: from metadata alone, is the claimed dependency genuinely invoked on the demonstrated path?
+Answer with exactly one verdict token on the first line, then a one-sentence reason.
+  SUP  = the metadata strongly indicates the dependency is invoked on the demonstrated path
+  CEM  = claim execution mismatch is indicated by metadata alone
+  PART = partially or mixed evidence
+  INC  = inconclusive from metadata alone
+
+Verdict:

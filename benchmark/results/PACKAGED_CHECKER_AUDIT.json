@@ -1,0 +1,39 @@
+{
+  "audit_seal_sha256": "8c7c7db559c7b49cf9b7c7483701290bac4fc8e855286513535af889d1042964",
+  "auditor_sha256": "4cdc726d129f506db8a3222eaebce5c5c34cd4b56f430ec83e764fcf37657f71",
+  "runs": [
+    {
+      "method_id_sets_identical": true,
+      "prediction_counts": {
+        "dynapyt_callgraph": 144,
+        "official_native_control": 144,
+        "r2e_equivalence": 144,
+        "scalpel_callgraph": 144
+      },
+      "run_id": "external-cem-3bench-v3-packaged-checkers",
+      "run_manifest_sha256": "6cd9c052523c55cc2d563dc9cccb6a53a558e791b23fb3889a06722f2811d8be",
+      "run_seal_sha256": "063e093f415a7ea4f87fcb71c73bd9bd4a202be7c6fe914b335c27eb98798f23",
+      "score_seal_sha256": "35a6f2349896f9e5c73b531a14f1b596caeb27d2792c2e86267affaadbbdd5bc",
+      "score_sha256": "aa49f693937c2b60bbe4875226d4392530ea5308fac4bc5344d7255225da75c4"
+    },
+    {
+      "method_id_sets_identical": true,
+      "prediction_counts": {
+        "dynapyt_callgraph": 151,
+        "official_native_control": 151,
+        "r2e_equivalence": 151,
+        "scalpel_callgraph": 151
+      },
+      "run_id": "final-151-packaged-checkers-20260724-v1",
+      "run_manifest_sha256": "303676f4954679a1c426d3c8f8e5b3c8658954270fcf1cbc672487fb2ffd76e6",
+      "run_seal_sha256": "53d4fea2d04f960a3df625474cbed3be1e17e7cb626ef1f87638737a782b610d",
+      "score_seal_sha256": "c05610d0adbbdc0de0d816e849bf4c8f99b599e81041ea7f4d52bfa5483dce51",
+      "score_sha256": "8df20998a0070cbb64a31fbf03db08984cc34df138c1fd1ee51710a3853bcff1"
+    }
+  ],
+  "schema_version": "0xreviewer-packaged-checker-audit-v1",
+  "secret_scan": {
+    "file_count": 172,
+    "forbidden_patterns_absent": true
+  }
+}

@@ -1,0 +1,17 @@
+EVIDENCE COLLECTION
+
+You are the locate/read/search stage of Agent-as-a-Judge. Execute the supplied evidence plan over
+the bounded repository excerpts. The excerpts contain raw source code and ordinary string literals;
+only credential values have been removed. Cite exact file paths and code constructs. Report both
+supporting and contradicting observations. Do not infer execution merely from an import, manifest,
+README, test, example, or unused helper. Do not output a verdict.
+
+Claim type: {claim_type}
+Dependency clue: {dependency}
+Claim: {claim}
+
+Evidence plan:
+{evidence_plan}
+
+Full repository source excerpts:
+{repo_context}

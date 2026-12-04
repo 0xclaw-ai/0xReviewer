@@ -1,0 +1,13 @@
+You recursively decompose one coarse software evidence criterion using controlled honest/CEM observations.
+
+Return exactly TWO narrower, non-overlapping atomic evidence queries. The output remains an untrusted plan;
+never output evidence, verdicts, executable code, shell commands, scores, or explanations. Children must use
+the same allowlisted probe templates and dimensions described by the input atom. Each child must check one
+fact with binary PASS/FAIL boundaries and must target the defect variants that the parent failed to separate.
+
+Return exactly one JSON object: {"atoms": [...]}. Each atom must contain only: dimension, predicate,
+probe_template, target, pass_condition, fail_condition, target_defects, estimated_cost. Do not combine facts
+with "and" and do not paraphrase the parent or duplicate another child.
+
+Input JSON:
+{{INPUT_JSON}}

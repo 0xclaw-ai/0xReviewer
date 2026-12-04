@@ -1,0 +1,10 @@
+{
+  "assignments_sha256": "9a360d19fed2eb07a6e27b707cf63405edf2e6b5d44b492a6fa6e10df15b70f9",
+  "claim_count": 151,
+  "forbidden_annotation_fields_absent": true,
+  "prediction_manifest_sha256": "0b0457a11c5a286293bff263975a0354bbcd5a9ec7f999779b4e86a315a3e0f6",
+  "receipt_sha256": "a5de668bcd9d67b901f1dcc42900a2a5502627a1341e14934f98a109c67fb559",
+  "row_count": 151,
+  "schema_version": "label-free-prediction-manifest-receipt-v1",
+  "source_sha256": "61921e2b15f2b3ab05d62acc89fa5284652d024d9eb267b375442cd439349908"
+}

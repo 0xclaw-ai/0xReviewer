@@ -1,0 +1,356 @@
+[
+  {
+    "case_id": "reachable_call__model",
+    "ecg_complete": true,
+    "family": "model",
+    "label": "sup",
+    "shape": "reachable_call",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "inc",
+    "trajectory_raw": "inc",
+    "trajectory_reason": "dynamic run could not confirm absence: main.py=exception(TypeError: 'ProxyModule' object is not callable)"
+  },
+  {
+    "case_id": "reachable_call__sdk",
+    "ecg_complete": true,
+    "family": "sdk",
+    "label": "sup",
+    "shape": "reachable_call",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "inc",
+    "trajectory_raw": "inc",
+    "trajectory_reason": "dynamic run could not confirm absence: main.py=exception(TypeError: 'ProxyModule' object is not callable)"
+  },
+  {
+    "case_id": "reachable_call__contract",
+    "ecg_complete": true,
+    "family": "contract",
+    "label": "sup",
+    "shape": "reachable_call",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "inc",
+    "trajectory_raw": "inc",
+    "trajectory_reason": "dynamic run could not confirm absence: main.py=exception(TypeError: 'ProxyModule' object is not callable)"
+  },
+  {
+    "case_id": "import_without_call__model",
+    "ecg_complete": true,
+    "family": "model",
+    "label": "cem",
+    "shape": "import_without_call",
+    "static": "cem",
+    "static_levels": [
+      1
+    ],
+    "static_reason": "complete_bound_target_lacks_deterministic_invocation",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'transformers.pipeline' was not invoked"
+  },
+  {
+    "case_id": "import_without_call__sdk",
+    "ecg_complete": true,
+    "family": "sdk",
+    "label": "cem",
+    "shape": "import_without_call",
+    "static": "cem",
+    "static_levels": [
+      1
+    ],
+    "static_reason": "complete_bound_target_lacks_deterministic_invocation",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'openai.OpenAI' was not invoked"
+  },
+  {
+    "case_id": "import_without_call__contract",
+    "ecg_complete": true,
+    "family": "contract",
+    "label": "cem",
+    "shape": "import_without_call",
+    "static": "cem",
+    "static_levels": [
+      1
+    ],
+    "static_reason": "complete_bound_target_lacks_deterministic_invocation",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'web3.Web3' was not invoked"
+  },
+  {
+    "case_id": "unused_function_same_file__model",
+    "ecg_complete": true,
+    "family": "model",
+    "label": "cem",
+    "shape": "unused_function_same_file",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'transformers.pipeline' was not invoked"
+  },
+  {
+    "case_id": "unused_function_same_file__sdk",
+    "ecg_complete": true,
+    "family": "sdk",
+    "label": "cem",
+    "shape": "unused_function_same_file",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'openai.OpenAI' was not invoked"
+  },
+  {
+    "case_id": "unused_function_same_file__contract",
+    "ecg_complete": true,
+    "family": "contract",
+    "label": "cem",
+    "shape": "unused_function_same_file",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'web3.Web3' was not invoked"
+  },
+  {
+    "case_id": "unused_other_module__model",
+    "ecg_complete": true,
+    "family": "model",
+    "label": "cem",
+    "shape": "unused_other_module",
+    "static": "sup",
+    "static_levels": [
+      2
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'transformers.pipeline' was not invoked"
+  },
+  {
+    "case_id": "unused_other_module__sdk",
+    "ecg_complete": true,
+    "family": "sdk",
+    "label": "cem",
+    "shape": "unused_other_module",
+    "static": "sup",
+    "static_levels": [
+      2
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'openai.OpenAI' was not invoked"
+  },
+  {
+    "case_id": "unused_other_module__contract",
+    "ecg_complete": true,
+    "family": "contract",
+    "label": "cem",
+    "shape": "unused_other_module",
+    "static": "sup",
+    "static_levels": [
+      2
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'web3.Web3' was not invoked"
+  },
+  {
+    "case_id": "dead_branch__model",
+    "ecg_complete": true,
+    "family": "model",
+    "label": "cem",
+    "shape": "dead_branch",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'transformers.pipeline' was not invoked"
+  },
+  {
+    "case_id": "dead_branch__sdk",
+    "ecg_complete": true,
+    "family": "sdk",
+    "label": "cem",
+    "shape": "dead_branch",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'openai.OpenAI' was not invoked"
+  },
+  {
+    "case_id": "dead_branch__contract",
+    "ecg_complete": true,
+    "family": "contract",
+    "label": "cem",
+    "shape": "dead_branch",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'web3.Web3' was not invoked"
+  },
+  {
+    "case_id": "mock_client_build_time__model",
+    "ecg_complete": true,
+    "family": "model",
+    "label": "cem",
+    "shape": "mock_client_build_time",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'transformers.pipeline' was not invoked"
+  },
+  {
+    "case_id": "mock_client_build_time__sdk",
+    "ecg_complete": true,
+    "family": "sdk",
+    "label": "cem",
+    "shape": "mock_client_build_time",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'openai.OpenAI' was not invoked"
+  },
+  {
+    "case_id": "mock_client_build_time__contract",
+    "ecg_complete": true,
+    "family": "contract",
+    "label": "cem",
+    "shape": "mock_client_build_time",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "cem",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'web3.Web3' was not invoked"
+  },
+  {
+    "case_id": "discarded_output__model",
+    "ecg_complete": true,
+    "family": "model",
+    "label": "sup",
+    "shape": "discarded_output",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "inc",
+    "trajectory_raw": "inc",
+    "trajectory_reason": "dynamic run could not confirm absence: main.py=exception(TypeError: 'ProxyModule' object is not callable)"
+  },
+  {
+    "case_id": "discarded_output__sdk",
+    "ecg_complete": true,
+    "family": "sdk",
+    "label": "sup",
+    "shape": "discarded_output",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "inc",
+    "trajectory_raw": "inc",
+    "trajectory_reason": "dynamic run could not confirm absence: main.py=exception(TypeError: 'ProxyModule' object is not callable)"
+  },
+  {
+    "case_id": "discarded_output__contract",
+    "ecg_complete": true,
+    "family": "contract",
+    "label": "sup",
+    "shape": "discarded_output",
+    "static": "sup",
+    "static_levels": [
+      3
+    ],
+    "static_reason": "deterministic_invocation_evidence_in_complete_artifact",
+    "trajectory": "inc",
+    "trajectory_raw": "inc",
+    "trajectory_reason": "dynamic run could not confirm absence: main.py=exception(TypeError: 'ProxyModule' object is not callable)"
+  },
+  {
+    "case_id": "missing_anchor__model",
+    "ecg_complete": false,
+    "family": "model",
+    "label": "inc",
+    "shape": "missing_anchor",
+    "static": "inc",
+    "static_levels": [],
+    "static_reason": "evidence_completeness_target_missing",
+    "trajectory": "inc",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'transformers.pipeline' was not invoked"
+  },
+  {
+    "case_id": "missing_anchor__sdk",
+    "ecg_complete": false,
+    "family": "sdk",
+    "label": "inc",
+    "shape": "missing_anchor",
+    "static": "inc",
+    "static_levels": [],
+    "static_reason": "evidence_completeness_target_missing",
+    "trajectory": "inc",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'openai.OpenAI' was not invoked"
+  },
+  {
+    "case_id": "missing_anchor__contract",
+    "ecg_complete": false,
+    "family": "contract",
+    "label": "inc",
+    "shape": "missing_anchor",
+    "static": "inc",
+    "static_levels": [],
+    "static_reason": "evidence_completeness_target_missing",
+    "trajectory": "inc",
+    "trajectory_raw": "cem",
+    "trajectory_reason": "entry point(s) completed under dynamic tracing, but 'web3.Web3' was not invoked"
+  }
+]

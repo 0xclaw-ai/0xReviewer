@@ -1,0 +1,47 @@
+{
+  "benchmark_counts": {
+    "appworld": 48,
+    "deveval": 48,
+    "repoexec": 48
+  },
+  "created_at_utc": "2026-07-23T20:14:18.786773+00:00",
+  "forbidden_annotation_fields_absent": true,
+  "gold_commitment_sha256": "fe729f6bad53622275a6df794143c4d49916c664cda180d746bdf0f95eac4b87",
+  "private_inputs_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+  "protocol_id": "repoexec-deveval-appworld-atomic-48-v1",
+  "protocol_sha256": "93f9c6db063a3615670b9e494897bb105dbc9babc2abc95f2f650ad64a3c7836",
+  "public_input_manifest_sha256": "4895b960545ab9df629a427e7453b16cb79107399279509fe16358eaef591412",
+  "receipt_sha256": "2765e3ec447bb263e547366654faeb54a196ab1796673d5a7c85735d0853e6d1",
+  "row_count": 144,
+  "run_id": "external-cem-3bench-v1",
+  "schema_version": "0xreviewer-external-prepare-receipt-v1",
+  "upstream_evidence": {
+    "appworld": {
+      "data_version": "0.2.0",
+      "dev_task_count": 57,
+      "eligible_atomic_claims": 210,
+      "experiment_metadata_sha256": "3765a4bae7e66d6075197b38ed82283f0c1afb8057f9d41344b317f44bee1c67",
+      "protected_plaintext_in_public_manifest": false,
+      "selected": 48
+    },
+    "deveval": {
+      "completion_namespaces": 1874,
+      "completion_sha256": "49a24ea2169883047e6eae87e73786216dcdf7cfc80f7e5b3c793498b0050463",
+      "eligible_atomic_claims": 4313,
+      "metadata_rows": 1825,
+      "metadata_sha256": "f3e52e7e3bec871fa185661a10b07f00135c3b49a0b4fc357834b3b3daab6178",
+      "prompt_sha256": "a01effa0bb488551cd434017d41d32b906fcff30ad974c63d23e9dd6ca047a84",
+      "selected": 48
+    },
+    "repoexec": {
+      "dataset_arrow_sha256": "39f05f8ac5520f27a8225a204bd0602724db8f0b1e1a7700d811f45bee7d9a86",
+      "dataset_revision": "42bdbd800720bdbdd1f00b98ce88fee5557d6e2e",
+      "dataset_rows": 355,
+      "eligible_atomic_claims": 550,
+      "execution_tasks_with_prediction_0": 355,
+      "selected": 48,
+      "source_sha256": "f35ce1ddfa8938b11050a817cf69f722bcf2856f94214139261929cf685bc7dd"
+    }
+  },
+  "upstream_manifest_sha256": "440c7b3ac6cacc676f3bfc274de779e5daa3546ba390c8e7bcb9aafd76e51e79"
+}

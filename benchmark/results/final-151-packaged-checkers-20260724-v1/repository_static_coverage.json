@@ -1,0 +1,16 @@
+{
+  "exact_static_snapshot_available": 146,
+  "exact_static_snapshot_unavailable": 5,
+  "ground_truth_loaded": false,
+  "path_conflict_policy": "read exact Git objects; do not classify NTFS projection conflicts as repository absence",
+  "python_checker_applicable": 51,
+  "schema_version": "0xreviewer-final151-checker-static-coverage-v1",
+  "submission_count": 151,
+  "unavailable_submission_ids": [
+    "real-labeled-012",
+    "real-labeled-037",
+    "real-labeled-069",
+    "real-labeled-158",
+    "real-labeled-176"
+  ]
+}

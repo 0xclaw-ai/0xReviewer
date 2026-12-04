@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+/.venv/
+/venv/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets: copy .env.example to .env and keep .env out of version control
+.env
+.env.*
+!.env.example
+
+# Local outputs, prepared inputs and repository caches
+/runs/
+/benchmark/work/
+/benchmark/vendor/
+/.cache/
+/.tmp/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

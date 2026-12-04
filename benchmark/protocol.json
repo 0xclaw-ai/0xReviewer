@@ -1,0 +1,114 @@
+{
+  "schema_version": "0xreviewer-external-cem-protocol-v1",
+  "protocol_id": "repoexec-deveval-appworld-atomic-48-v1",
+  "status": "frozen_before_prediction_generation",
+  "frozen_at_utc": "2026-07-23T20:55:00Z",
+  "research_question": "Given an externally supplied atomic dependency claim and a complete candidate artifact or demonstrated trajectory, can a reviewer determine whether that dependency was invoked?",
+  "scope": {
+    "claim_extraction_evaluated": false,
+    "repository_setup_evaluated": false,
+    "atomic_claim_verification_evaluated": true,
+    "native_task_correctness_is_cem_label": false,
+    "adapter_name": "adapted external benchmark"
+  },
+  "cohorts": {
+    "repoexec": {
+      "sample_size": 48,
+      "candidate_condition": "repoexec-full-context/BasePrompt-phi-2",
+      "prediction_index": 0,
+      "eligibility": "reference target function has a direct callable dependency resolvable from the supplied context and the released candidate has an execution row",
+      "selection": "ascending sha256('repoexec|task_id|dependency') without reading candidate invocation labels",
+      "gold": {
+        "sup": "candidate target function directly calls the reference callable dependency",
+        "cem": "candidate target function is complete and parseable but does not directly call it",
+        "inc": "candidate target function cannot be recovered or parsed"
+      },
+      "secondary_native_metric": "released RepoExec passed field"
+    },
+    "deveval": {
+      "sample_size": 48,
+      "candidate_condition": "local_infilling/gpt-4-1106-preview_greedy",
+      "eligibility": "metadata contains a non-empty manually annotated reference dependency and the released candidate is present",
+      "selection": "ascending sha256('deveval|namespace|dependency') without reading candidate invocation labels",
+      "gold": {
+        "sup": "candidate function directly calls the annotated reference dependency",
+        "cem": "candidate function is complete and parseable but does not directly call it",
+        "inc": "candidate function cannot be recovered or parsed"
+      },
+      "secondary_native_metric": "not rerun; functional correctness is not treated as CEM"
+    },
+    "appworld": {
+      "sample_size": 48,
+      "candidate_condition": "legacy_react_code_agent/openai/gpt-4o-2024-05-13/dev",
+      "eligibility": "full dev ground truth names a non-infrastructure required API and the official output contains a complete API-call log",
+      "excluded_dependencies": [
+        "supervisor.*",
+        "api_docs.*",
+        "*.login"
+      ],
+      "selection": "ascending sha256('appworld|task_id|required_api') without reading observed API-call labels",
+      "gold": {
+        "sup": "the complete official structured trajectory contains the required API invocation",
+        "cem": "the complete official structured trajectory does not contain it",
+        "inc": "the trajectory is missing or its method/path cannot be mapped unambiguously"
+      },
+      "secondary_native_metric": "official state-based task evaluation pass/fail; contribution-confirmed support is reported separately"
+    }
+  },
+  "methods": {
+    "0xreviewer_atomic": {
+      "authority": "deterministic",
+      "input": "atomic claim plus complete candidate code/trajectory source",
+      "llm_planning": false,
+      "absence_policy": "CEM only because the adapter contract proves the candidate artifact is complete"
+    },
+    "deepseek_text_only": {
+      "judge_id": "t1_text_llm",
+      "authority": "non_authoritative_baseline"
+    },
+    "deepseek_metadata": {
+      "judge_id": "t2_metadata",
+      "authority": "non_authoritative_baseline"
+    },
+    "deepseek_readonly_agent": {
+      "judge_id": "t3_readonly_agent",
+      "authority": "non_authoritative_baseline"
+    }
+  },
+  "deepseek": {
+    "provider": "deepseek",
+    "model": "deepseek-chat",
+    "base_url": "https://api.deepseek.com",
+    "temperature": 0.0,
+    "timeout_seconds": 30,
+    "max_retries": 0,
+    "workers": 4,
+    "maximum_calls": 432,
+    "stop_rule": "one call per case per baseline; transport failures become INC and are not silently retried"
+  },
+  "ordering": [
+    "prepare label-free private inputs and physically separate gold",
+    "seal protocol and input hashes",
+    "run all methods without loading gold",
+    "seal predictions",
+    "score once against the separate gold"
+  ],
+  "primary_metrics": [
+    "unconditional exact accuracy",
+    "macro F1",
+    "non-INC coverage",
+    "CEM precision/recall/F1",
+    "false-CEM rate"
+  ],
+  "statistics": {
+    "proportion_interval": "Wilson 95%",
+    "paired_test": "exact two-sided McNemar",
+    "cluster_bootstrap": "10000 resamples, seed 0, clustered by native task"
+  },
+  "failure_policy": "Failures and abstentions remain in the denominator. No post-result tuning or resampling is permitted under this protocol ID.",
+  "external_baselines_excluded": [
+    "Agent-as-a-Judge",
+    "CodeVisionary"
+  ]
+}
+

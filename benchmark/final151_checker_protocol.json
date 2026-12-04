@@ -1,0 +1,36 @@
+{
+  "schema_version": "0xreviewer-final151-checker-protocol-v1",
+  "protocol_id": "final151-packaged-checkers-20260724-v1",
+  "status": "frozen_before_internal_checker_prediction",
+  "frozen_at_utc": "2026-07-24T02:25:00Z",
+  "input": {
+    "row_count": 151,
+    "source": "label-free prediction_records.jsonl from the sealed materialization-fixed run",
+    "ground_truth_access_during_prediction": false,
+    "repository_policy": "exact submission-time Git commit; Git-object reading is allowed when NTFS cannot represent the tree",
+    "known_frozen_unavailable_count": 4
+  },
+  "methods": {
+    "official_native_control": {
+      "applicable": false,
+      "reason": "Final-151 does not define a benchmark-native checker"
+    },
+    "scalpel_callgraph": {
+      "applicable": "Python repositories only",
+      "max_python_files_per_repository": 64,
+      "max_source_bytes_per_repository": 4194304,
+      "selection": "production-looking .py paths ordered by dependency-token path relevance then lexical path; tests, vendor, generated, virtualenv and cache directories excluded",
+      "mapping": "PART when Scalpel reports a repository call-graph edge matching the dependency but no demonstrated anchor is available; otherwise INC. Never infer CEM from repository-wide absence"
+    },
+    "dynapyt_callgraph": {
+      "applicable": "only with a reproducible demonstrated Python entry path",
+      "mapping": "No Final-151 label-free row supplies a demonstration anchor, therefore N/A; a DynaPyt installation canary is still sealed"
+    },
+    "r2e_equivalence": {
+      "applicable": false,
+      "reason": "no per-item reference implementation; functional non-equivalence is not CEM"
+    }
+  },
+  "failure_policy": "Path conflicts and tool failures are not negative predictions. Static Git-object inspection is used for exact commits that cannot be projected losslessly on NTFS.",
+  "score_status": "single-human code-audited cutoff-corrected diagnostic only; not formal gold or publication-eligible"
+}

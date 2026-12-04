@@ -1,0 +1,18 @@
+INDEPENDENT JUDGE
+
+Act as one independent CodeVisionary scoring agent with this assigned perspective:
+{perspective}
+
+Evaluate the claim from that perspective while considering every decomposed requirement and the
+stepwise repository evidence. Return exactly one token on the first line: SUP, CEM, PART, or INC,
+followed by a concise file-cited reason. Do not invent evidence and do not equate imports with use.
+
+Claim type: {claim_type}
+Dependency clue: {dependency}
+Claim: {claim}
+
+Requirement analysis:
+{requirement_analysis}
+
+Stepwise evidence report:
+{evidence_analysis}

@@ -1,0 +1,15 @@
+{
+  "gold_loaded_during_prediction": false,
+  "input_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+  "method": "cmu_paper_reviewer_cem_adapter",
+  "post_hoc_adaptation_disclosed": true,
+  "predictions_sha256": "e62659daa24e9442ba2fed65aa87a6cb78432b7ea1aae9fa912c1c39cf0972f7",
+  "protocol_id": "cmu-paper-reviewer-cem-adapter-v1",
+  "provider_receipts_sha256": "042bd1eed8e9765bd5f69ce8655a1b5425dc1e9ab147924da54a0972d5fd2b50",
+  "receipt_sha256": "4efdc2f8c7f95c186383db1bb9a2fee9ec0e32a7f4a77bb53ded12bbf3ede958",
+  "row_count": 144,
+  "run_id": "external-cem-3bench-v5-cmu-paper-reviewer-adapter",
+  "schema_version": "cmu-paper-reviewer-cem-prediction-seal-v1",
+  "seal_sha256": "a0069b56f1af43a6a2a19ca86b6db3bd1993b3d595dd3ad0e5082c9d105a520a",
+  "sealed_at_utc": "2026-07-24T19:46:55.791908+00:00"
+}

@@ -1,0 +1,15 @@
+{
+  "addendum_sha256": "eb3ff1ed7f722372f6cc56e48bbbc7326c03b9f0e680f4af1e124454cbc177ac",
+  "change": "CEM requires a uniquely recovered callable target or an explicitly declared non-empty module scope plus a complete deterministic survey route.",
+  "disclosure": "The source cohort labels were revealed before this generic completeness correction; this run is error-correction evidence, not an untouched-test claim.",
+  "label_fields_loaded_during_prediction": false,
+  "method_hash": "862cb94dfcafacf3de2ecee01eed88a232969ad506e9952e8c374ac4f3249fdf",
+  "project_or_benchmark_specific_rules": false,
+  "protocol_id": "repoexec-deveval-appworld-atomic-48-v1",
+  "run_id": "external-cem-3bench-v4-completeness-gate-posthoc",
+  "schema_version": "0xreviewer-completeness-correction-addendum-v1",
+  "source_input_manifest_sha256": "4895b960545ab9df629a427e7453b16cb79107399279509fe16358eaef591412",
+  "source_private_inputs_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+  "source_run_id": "external-cem-3bench-v1",
+  "status": "post_hoc_corrected_rerun"
+}

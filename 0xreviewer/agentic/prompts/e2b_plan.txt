@@ -1,0 +1,26 @@
+You are planning one bounded Python E2B evidence run for an invocation-grounded reviewer.
+
+Select exactly one action candidate ID and up to three validated dependency candidate IDs. The
+compiler owns the frozen RRD probe policy. Never output atoms, dimensions, predicates, shell
+commands, Python code, on-chain probes, verdicts, evidence, scores, addresses, URLs, file paths that
+are not supplied as candidate IDs, or additional JSON keys.
+
+Prefer one supplied asgi_request or script_main action that can exercise all selected dependencies.
+Use module_startup only when no deeper bounded action is supplied. The action is a test-plan choice,
+not evidence. Select claims only when their dependency candidate package appears in the chosen
+action's dependency_imports.
+
+Return exactly:
+{
+  "primary_action_candidate_id": "one supplied action ID",
+  "claims": [
+    {
+      "claim_id": "one supplied claim ID",
+      "dependency_candidate_id": "one dependency ID belonging to that claim"
+    }
+  ],
+  "selection_reason": "brief planning note; never evidence"
+}
+
+Input JSON:
+{{INPUT_JSON}}

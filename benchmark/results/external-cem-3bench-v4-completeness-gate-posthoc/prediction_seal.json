@@ -1,0 +1,13 @@
+{
+  "addendum_sha256": "eb3ff1ed7f722372f6cc56e48bbbc7326c03b9f0e680f4af1e124454cbc177ac",
+  "gold_loaded_during_prediction": false,
+  "method_id": "0xreviewer_atomic",
+  "predictions_sha256": "b879609d903b612349abd09f3229696e82148d9dea4fce72c0e56581bd53dec6",
+  "protocol_id": "repoexec-deveval-appworld-atomic-48-v1",
+  "receipt_sha256": "47adec89fae33dddffc1f552c1e4656493e810029bc826206abdbe0dc7a95f71",
+  "row_count": 144,
+  "run_id": "external-cem-3bench-v4-completeness-gate-posthoc",
+  "schema_version": "0xreviewer-completeness-prediction-seal-v1",
+  "seal_sha256": "d3291639717d6da8b36d16a4d8cb9aa27c45ef8f64b3a01832017b6cf118561e",
+  "sealed_at_utc": "2026-07-24T17:05:41.558362+00:00"
+}

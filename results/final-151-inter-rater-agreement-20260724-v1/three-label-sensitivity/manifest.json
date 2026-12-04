@@ -1,0 +1,42 @@
+{
+  "manifest_sha256": "c6f2ed132860be5cc81b168263f05816da38f115b23c0705321766e5718a2009",
+  "methods": [
+    "0xreviewer_evidence_survey",
+    "agent_as_a_judge_full_repository",
+    "always_sup",
+    "cmu_paper_reviewer_cem_adapter",
+    "codevisionary_full_repository",
+    "deepseek_readonly_agent",
+    "deepseek_text_only",
+    "pure_eg_router"
+  ],
+  "model_calls": 0,
+  "result_type": "annotation_sensitivity_not_independent_rerun",
+  "row_count": 24,
+  "schema_version": "final151-three-label-sensitivity-v1",
+  "slices": [
+    "accuracy",
+    "all",
+    "prevalence"
+  ],
+  "source_scores": {
+    "adjudicated": {
+      "formal_gold": true,
+      "label_status": "two_human_third_human_adjudicated",
+      "path": "results/final-151-inter-rater-agreement-20260724-v1/adjudicated-scores/comparison.json",
+      "sha256": "beefa398317eea502f2ee895e39c7944d9304ff88c9aaa8946198030e78a3344"
+    },
+    "rater_a": {
+      "formal_gold": false,
+      "label_status": "single_human_provisional",
+      "path": "results/final-151-inter-rater-agreement-20260724-v1/rater-a-scores/comparison.json",
+      "sha256": "8a52d07ee6437ec28fe7f1e89dbb5ffac2bd17fa0797fe93b094e09bfce68a25"
+    },
+    "rater_b": {
+      "formal_gold": false,
+      "label_status": "single_human_provisional",
+      "path": "results/final-151-inter-rater-agreement-20260724-v1/rater-b-scores/comparison.json",
+      "sha256": "5315df8bb722d3195d9c45e8f7d20e820ca3f9544ab824e770061dda46e0936b"
+    }
+  }
+}

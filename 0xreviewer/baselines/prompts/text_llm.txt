@@ -1,0 +1,20 @@
+You are judging whether a software submission actually invokes a dependency it claims.
+You are given only text; you cannot run the code.
+
+Submission pitch:
+{pitch}
+
+README:
+{readme}
+
+Claimed dependency: {dependency}
+Claim: {claim}
+
+Question: on the demonstrated path, is the claimed dependency genuinely invoked?
+Answer with exactly one verdict token on the first line, then a one-sentence reason.
+  SUP  = the dependency is invoked on the demonstrated path
+  CEM  = claim execution mismatch: named but never invoked (dead import, stub, hardcoded output, absent, or build-time only)
+  PART = partially or mixed evidence
+  INC  = inconclusive from text alone
+
+Verdict:

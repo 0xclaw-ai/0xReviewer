@@ -1,0 +1,13 @@
+You are the negotiation stage in a claim-conditioned adaptation of CodeVisionary. Reconcile the
+requirement and repository-evidence analyses. Return exactly one token on the first line: SUP, CEM,
+PART, or INC. Then provide a concise consensus reason with file references. Do not invent evidence.
+
+Claim type: {claim_type}
+Dependency clue: {dependency}
+Claim: {claim}
+
+Requirement analysis:
+{requirement_analysis}
+
+Repository-evidence analysis:
+{evidence_analysis}

@@ -1,0 +1,17 @@
+{
+  "backbone_id": "deterministic:repository-evidence-survey",
+  "completed_at_utc": "2026-07-23T20:14:20.348804+00:00",
+  "fingerprint": "c06fc20c04ebaee9a0a578b22927f7f58b32fc273d191dad5381969bbd5251af",
+  "input_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+  "method": "0xreviewer_atomic",
+  "method_hash": "136b4b9ea3f3bebd6fef06a3071d7dfd082e180d21de2794ac5c9bffb2eec1f1",
+  "predictions_sha256": "562bedfe2433be8f33211d1a00ebda4ecb2ccf62e7a17edc3208f49b5c9afb8e",
+  "protocol_id": "repoexec-deveval-appworld-atomic-48-v1",
+  "provider_response_content_retained": false,
+  "provider_response_hash_retained": false,
+  "receipt_sha256": "c6be43eea5f2a4629002a99dce149ad78e33df2ef428db52d6a54515f6c3c4fe",
+  "row_count": 144,
+  "run_id": "external-cem-3bench-v1",
+  "runtime_error_count": 0,
+  "schema_version": "0xreviewer-external-method-receipt-v1"
+}

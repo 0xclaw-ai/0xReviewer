@@ -1,0 +1,62 @@
+{
+  "schema_version": "posthoc-method-config-extension-v1",
+  "configuration_id": "final151-cmu-paper-reviewer-cem-adapter-v1",
+  "label_access_during_inference": "forbidden",
+  "status": "post_hoc_baseline_extension",
+  "llm_backbone": {
+    "provider": "DeepSeek official API",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-v4-flash",
+    "temperature": 0.0,
+    "provider_response_model_must_be_recorded": true
+  },
+  "methods": [
+    {
+      "method_id": "always_sup",
+      "judge_id": "always_sup",
+      "source_access": "none"
+    },
+    {
+      "method_id": "deepseek_text_only",
+      "judge_id": "t1_text_llm",
+      "source_access": "pitch and README"
+    },
+    {
+      "method_id": "deepseek_readonly_agent",
+      "judge_id": "t3_readonly_agent",
+      "source_access": "bounded repository excerpt"
+    },
+    {
+      "method_id": "agent_as_a_judge_full_repository",
+      "judge_id": "agent_as_judge_full_repository",
+      "source_access": "bounded repository excerpt"
+    },
+    {
+      "method_id": "codevisionary_full_repository",
+      "judge_id": "codevisionary_full_repository",
+      "source_access": "bounded repository excerpt"
+    },
+    {
+      "method_id": "cmu_paper_reviewer_cem_adapter",
+      "judge_id": "cmu_paper_reviewer_cem_adapter",
+      "source_access": "bounded repository excerpt",
+      "calls_per_case": 2,
+      "upstream": "https://github.com/prometheus-eval/cmu-paper-reviewer",
+      "adaptation_disclosed": true
+    },
+    {
+      "method_id": "pure_eg_router",
+      "judge_id": "eg_router",
+      "source_access": "deterministic supported routes",
+      "llm_verdict": false
+    },
+    {
+      "method_id": "0xreviewer_evidence_survey",
+      "judge_id": "eg_evidence_survey",
+      "source_access": "supported full repository",
+      "llm_verdict": false
+    }
+  ],
+  "publication_eligible": false,
+  "reason_not_formal": "requested after the single-rater labels and prior results were available"
+}

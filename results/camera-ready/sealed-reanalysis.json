@@ -1,0 +1,396 @@
+{
+  "model_calls": 0,
+  "scope": "post-hoc re-analysis of sealed predictions; reported numbers unchanged",
+  "R2_controlled_sup": {
+    "sup_predictions": 66,
+    "by_level": {
+      "path_invoked": 66
+    },
+    "by_pointer_file": {
+      "main.py": 66
+    },
+    "note": "RepoExec/DevEval main.py holds only the extracted anchor callable (benchmark/common.py); AppWorld uses declared module scope"
+  },
+  "R2b_final151_sup_l2_exposure": {
+    "accuracy": {
+      "sup": 52,
+      "has_l2_atom": 28,
+      "strict_l3_sup_to_part": 13,
+      "strict_flips_by_adjudicated": {
+        "sup": 9,
+        "part": 4
+      },
+      "flips": [
+        {
+          "claim_id": "real-labeled-003-c0",
+          "adjudicated": "sup",
+          "levels": [
+            "repo_invoked",
+            "repo_invoked"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-030-c0",
+          "adjudicated": "sup",
+          "levels": [
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "present"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-040-c0",
+          "adjudicated": "part",
+          "levels": [
+            "repo_invoked",
+            "present"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-050-c0",
+          "adjudicated": "sup",
+          "levels": [
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-068-c0",
+          "adjudicated": "part",
+          "levels": [
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "present",
+            "repo_invoked",
+            "present",
+            "repo_invoked",
+            "present",
+            "present"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-082-c0",
+          "adjudicated": "sup",
+          "levels": [
+            "repo_invoked",
+            "repo_invoked",
+            "path_invoked",
+            "present"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-083-c0",
+          "adjudicated": "sup",
+          "levels": [
+            "present",
+            "repo_invoked",
+            "path_invoked",
+            "repo_invoked"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-088-c0",
+          "adjudicated": "part",
+          "levels": [
+            "present",
+            "present",
+            "repo_invoked",
+            "path_invoked"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-126-c0",
+          "adjudicated": "sup",
+          "levels": [
+            "present",
+            "repo_invoked",
+            "repo_invoked",
+            "present",
+            "path_invoked",
+            "path_invoked",
+            "repo_invoked",
+            "repo_invoked"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-129-c0",
+          "adjudicated": "sup",
+          "levels": [
+            "present",
+            "repo_invoked",
+            "present"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-156-c0",
+          "adjudicated": "sup",
+          "levels": [
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-169-c0",
+          "adjudicated": "part",
+          "levels": [
+            "path_invoked",
+            "present",
+            "repo_invoked",
+            "path_invoked",
+            "repo_invoked",
+            "present",
+            "repo_invoked"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-172-c0",
+          "adjudicated": "sup",
+          "levels": [
+            "path_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "path_invoked",
+            "repo_invoked"
+          ]
+        }
+      ]
+    },
+    "prevalence": {
+      "sup": 23,
+      "has_l2_atom": 9,
+      "strict_l3_sup_to_part": 7,
+      "strict_flips_by_adjudicated": {
+        "sup": 4,
+        "part": 3
+      },
+      "flips": [
+        {
+          "claim_id": "real-labeled-025-c0",
+          "adjudicated": "sup",
+          "levels": [
+            "repo_invoked",
+            "present"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-032-c0",
+          "adjudicated": "part",
+          "levels": [
+            "repo_invoked",
+            "present",
+            "present"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-067-c0",
+          "adjudicated": "part",
+          "levels": []
+        },
+        {
+          "claim_id": "real-labeled-077-c0",
+          "adjudicated": "sup",
+          "levels": [
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "present",
+            "repo_invoked",
+            "present",
+            "repo_invoked",
+            "repo_invoked"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-078-c0",
+          "adjudicated": "sup",
+          "levels": [
+            "repo_invoked",
+            "repo_invoked",
+            "present",
+            "present",
+            "repo_invoked"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-159-c0",
+          "adjudicated": "part",
+          "levels": [
+            "present",
+            "repo_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "path_invoked",
+            "present",
+            "repo_invoked",
+            "present",
+            "present",
+            "present"
+          ]
+        },
+        {
+          "claim_id": "real-labeled-174-c0",
+          "adjudicated": "sup",
+          "levels": [
+            "present",
+            "present",
+            "present",
+            "path_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "present",
+            "path_invoked",
+            "path_invoked",
+            "repo_invoked",
+            "repo_invoked",
+            "present",
+            "repo_invoked",
+            "present",
+            "repo_invoked",
+            "present"
+          ]
+        }
+      ]
+    }
+  },
+  "R3_final151_cem_provenance": {
+    "accuracy": {
+      "cem_predictions": 7,
+      "by_adjudicated": {
+        "cem": 1,
+        "part": 3,
+        "sup": 3
+      },
+      "from_contribution_probe": 7,
+      "rows": [
+        {
+          "claim_id": "real-labeled-014-c0",
+          "adjudicated": "cem",
+          "contribution_defect_kinds": [
+            "mock_or_hardcoded_output"
+          ],
+          "any_atom_invoked": true
+        },
+        {
+          "claim_id": "real-labeled-123-c0",
+          "adjudicated": "part",
+          "contribution_defect_kinds": [
+            "mock_or_hardcoded_output"
+          ],
+          "any_atom_invoked": true
+        },
+        {
+          "claim_id": "real-labeled-128-c0",
+          "adjudicated": "sup",
+          "contribution_defect_kinds": [
+            "mock_or_hardcoded_output"
+          ],
+          "any_atom_invoked": true
+        },
+        {
+          "claim_id": "real-labeled-133-c0",
+          "adjudicated": "sup",
+          "contribution_defect_kinds": [
+            "mock_or_hardcoded_output"
+          ],
+          "any_atom_invoked": true
+        },
+        {
+          "claim_id": "real-labeled-163-c0",
+          "adjudicated": "part",
+          "contribution_defect_kinds": [
+            "mock_or_hardcoded_output"
+          ],
+          "any_atom_invoked": true
+        },
+        {
+          "claim_id": "real-labeled-170-c0",
+          "adjudicated": "sup",
+          "contribution_defect_kinds": [
+            "mock_or_hardcoded_output"
+          ],
+          "any_atom_invoked": true
+        },
+        {
+          "claim_id": "real-labeled-185-c0",
+          "adjudicated": "part",
+          "contribution_defect_kinds": [
+            "mock_or_hardcoded_output"
+          ],
+          "any_atom_invoked": true
+        }
+      ]
+    },
+    "prevalence": {
+      "cem_predictions": 3,
+      "by_adjudicated": {
+        "sup": 1,
+        "part": 2
+      },
+      "from_contribution_probe": 3,
+      "rows": [
+        {
+          "claim_id": "real-labeled-072-c0",
+          "adjudicated": "sup",
+          "contribution_defect_kinds": [
+            "mock_or_hardcoded_output"
+          ],
+          "any_atom_invoked": true
+        },
+        {
+          "claim_id": "real-labeled-089-c0",
+          "adjudicated": "part",
+          "contribution_defect_kinds": [
+            "mock_or_hardcoded_output"
+          ],
+          "any_atom_invoked": true
+        },
+        {
+          "claim_id": "real-labeled-183-c0",
+          "adjudicated": "part",
+          "contribution_defect_kinds": [
+            "mock_or_hardcoded_output"
+          ],
+          "any_atom_invoked": true
+        }
+      ]
+    }
+  },
+  "R4_runtime_from_sealed_predictions": {
+    "0xreviewer_atomic": {
+      "n": 144,
+      "p50_s": 0.017,
+      "p95_s": 0.027,
+      "total_s": 4.0
+    },
+    "cmu_paper_reviewer_cem_adapter": {
+      "n": 144,
+      "p50_s": 7.082,
+      "p95_s": 8.811,
+      "total_s": 1007.9
+    },
+    "agent_as_a_judge_full_repository": {
+      "n": 144,
+      "p50_s": 10.408,
+      "p95_s": 13.285,
+      "total_s": 1533.4
+    },
+    "codevisionary_full_repository": {
+      "n": 144,
+      "p50_s": 17.362,
+      "p95_s": 21.869,
+      "total_s": 2533.7
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "cohort": "same sealed 144 claims; 48 per benchmark; 64 task clusters",
+  "design_disclosure": "Authors have seen this cohort's results. Policies fixed before this run, not an independent preregistration. No threshold fitting or case-specific rules.",
+  "experiment": "E1: Scalpel with matched ECG and conservative abstention",
+  "extra_guard_scope": "Auxiliary conservative diagnostic, not part of the submitted ECG and not a proof of call-graph completeness or runtime invocation.",
+  "frozen_at_utc": "2026-10-29T11:46:39.276891+00:00",
+  "implementation_sha256": {
+    "experiment-code-release-20260809/benchmark/checker_common.py": "da0faef90d53cb34227b7c8c190127b6a7b0921d495952be8885f13ac1e96a21",
+    "experiment-code-release-20260809/benchmark/common.py": "cea5f1210d721ac6fd7b5753483cdcff20743145daad9375aa686e046baeec24",
+    "experiment-code-release-20260809/benchmark/score.py": "e5b8731d1d8498cb198dfaf6a0b530491a8fe3c16ce7f571710fda506f1a6fff",
+    "experiment-code-release-20260809/src/claims/evidence_query.py": "ebb7648dfce94f3f26485c01c6cc842b41acb6858505983ab8f6902f799e26db",
+    "experiment-code-release-20260809/src/eg/evidence_completeness.py": "b7f90bd4d6b262285cf811e0f2693c5dd77a0ed59fc294bf7a3b826f1bf6e6d6",
+    "experiment-code-release-20260809/src/eg/repository_survey.py": "11d57273c9842bbe55a470c1a6621382a39fcfccf49455948703959901979e19",
+    "experiment-code-release-20260809/src/schema.py": "97149a88dfe81a966c07835e02d32966cd57270f0eb803f4c508f552a96bee73",
+    "rebuttal_20261029/experiments/exp1_scalpel.py": "5dcb139b47f95858778662664b066fd29e7aa9f2430322d5b70ba82e1c79dc9f"
+  },
+  "inputs_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+  "methods": {
+    "0xreviewer_original": "Unchanged sealed post-hoc v4 predictions used in main manuscript.",
+    "scalpel_original": "Unchanged sealed Scalpel predictions and graph receipts.",
+    "scalpel_plus_ecg": "Apply submitted parse/unique-binding/route-completion ECG; preserve original graph edges, matcher and verdict when ECG passes; otherwise INC.",
+    "scalpel_plus_ecg_unresolved_abstention": "Same ECG plus prospective CEM -> INC if any syntactic Call in the bound region has no represented name among the original anchor callees; no dependence on the claimed dependency, no added edges or SUP decisions."
+  },
+  "metrics": "Original benchmark.score._metrics; all 144 cases retained; macro-F1 over gold classes; False-CEM denominator all non-CEM; 10,000 native-cluster bootstrap resamples, seed 0.",
+  "model_calls": 0,
+  "original_backbone": "deterministic; primary controlled verifier does not invoke a planner",
+  "ours_predictions_sha256": "b879609d903b612349abd09f3229696e82148d9dea4fce72c0e56581bd53dec6",
+  "prediction_reads_gold": false,
+  "prepare_receipt_sha256": "27805601040c92d12cd6bb05d437951a0a905de4938d6b79aac23ecbbacfba4f",
+  "route_completion": "Exactly submitted checker: main.py is among survey.entry_files and len(survey.atoms)==1. Survey observations are ignored for Scalpel predictions.",
+  "scalpel_predictions_sha256": "e5d3699dfa2d6420bc544dd81d0858543867ae94d7f092373d928d5198899919",
+  "status": "post_hoc_supplemental_comparison_not_untouched_test"
+}

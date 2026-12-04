@@ -1,0 +1,9 @@
+{
+  "tests_passed": 4,
+  "ruff": "passed",
+  "test_file": "rebuttal_20261029/experiments/test_exp1_scalpel.py",
+  "same_input_artifact_hashes_verified": 144,
+  "same_analysis_source_hashes_verified": 144,
+  "api_calls": 0,
+  "original_files_mutated": false
+}

@@ -1,0 +1,107 @@
+{
+  "assignments_sha256": "9a360d19fed2eb07a6e27b707cf63405edf2e6b5d44b492a6fa6e10df15b70f9",
+  "checkpoint_fingerprint": "8031f9a5c1d0301220f77bda95e616d492ffae3365d69832c6dec44b881e4645",
+  "created_at_utc": "2026-07-24T17:19:58.928308+00:00",
+  "dataset_sha256": null,
+  "evidence_query_mode": "recorded_label_free_atom_alias_replay",
+  "evidence_query_replay_source_sha256": {
+    "results\\final-151-horizontal-comparison-20260723-v1\\predictions\\0xreviewer_evidence_survey__accuracy.jsonl": "8efc8dea4ba4b3b1186338343dcb6ad21209f977eed8f62abc94dac9c11ee6a2",
+    "results\\final-151-horizontal-comparison-20260723-v1\\predictions\\0xreviewer_evidence_survey__prevalence.jsonl": "f5d53234b2d859d6fac9941c56c5c9b9660db103e3f3dc0b80c70fed055c42c2"
+  },
+  "formal_gold": false,
+  "formal_label_accessed_before_prediction": true,
+  "label_artifact_loaded_by_prediction_process": false,
+  "llm_plumbing": {
+    "base_url": "https://api.deepseek.com",
+    "max_retries": 0,
+    "request_timeout_seconds": 30.0,
+    "requested_model": "deepseek-v4-flash",
+    "temperature": 0.0,
+    "thinking": "disabled"
+  },
+  "materialization_status_counts": {
+    "available": 149,
+    "unavailable": 4
+  },
+  "method_config_sha256": "e6bc225b4520f22cde0e0c093a2997af5e76427b661ec59560dd2cdee275164e",
+  "methods": [
+    {
+      "backbone_id": "eg:evidence-survey-v3+policy:evidence-survey-dev35-frozen-v1+planner:recorded-query-plan:offline",
+      "cohort": "prevalence",
+      "evidence_query_mode": "recorded_label_free_atom_alias_replay",
+      "judge_id": "eg_evidence_survey",
+      "llm_plumbing": {
+        "max_retries": 0,
+        "request_timeout_seconds": 30.0,
+        "requested_model": "deepseek-v4-flash",
+        "temperature": 0.0,
+        "thinking": "disabled"
+      },
+      "method_id": "0xreviewer_evidence_survey",
+      "path": "predictions/0xreviewer_evidence_survey__prevalence.jsonl",
+      "prompt_hash": "eea3021b7ecf",
+      "provider_request_receipts": [],
+      "provider_response_models": [],
+      "row_count": 50,
+      "runtime_error_counts": {},
+      "sha256": "6b252c70c51337371624389ee7c8ca926bf44868d78bbcbc5f8b44700b30b9af",
+      "verdict_counts": {
+        "cem": 3,
+        "inc": 12,
+        "part": 12,
+        "sup": 23
+      }
+    },
+    {
+      "backbone_id": "eg:evidence-survey-v3+policy:evidence-survey-dev35-frozen-v1+planner:recorded-query-plan:offline",
+      "cohort": "accuracy",
+      "evidence_query_mode": "recorded_label_free_atom_alias_replay",
+      "judge_id": "eg_evidence_survey",
+      "llm_plumbing": {
+        "max_retries": 0,
+        "request_timeout_seconds": 30.0,
+        "requested_model": "deepseek-v4-flash",
+        "temperature": 0.0,
+        "thinking": "disabled"
+      },
+      "method_id": "0xreviewer_evidence_survey",
+      "path": "predictions/0xreviewer_evidence_survey__accuracy.jsonl",
+      "prompt_hash": "eea3021b7ecf",
+      "provider_request_receipts": [],
+      "provider_response_models": [],
+      "row_count": 101,
+      "runtime_error_counts": {},
+      "sha256": "bb38d1adb412130950fafe3ab0bb947002adc38f6a4d193fcd87209e6623c0b3",
+      "verdict_counts": {
+        "cem": 7,
+        "inc": 9,
+        "part": 33,
+        "sup": 52
+      }
+    }
+  ],
+  "missing_repository_projects_removed": false,
+  "prediction_input_schema": "label-free-prediction-record-v1",
+  "prediction_manifest_sha256": "0b0457a11c5a286293bff263975a0354bbcd5a9ec7f999779b4e86a315a3e0f6",
+  "prediction_protocol": "final-151-single-rater-provisional-v1",
+  "publication_eligible": false,
+  "reason_not_formal": "the completed single-rater table was delivered before this prediction execution; method code and configuration were frozen, but the strict ordering claim is unavailable",
+  "receipt_sha256": "a5ab31f30040308c921f3e6cd108fd3e9228325bf17ba79c4156112a3f1106d8",
+  "repo_pins_sha256": "4afea7b894c30571b42c2b545d92bd6ac5e63ba9ec06410f0f27d2f8819291bd",
+  "repository_availability_manifest_sha256": "6f053fc4c8fedb4892be8efc52bf9ff81c9ec0a7685bf7b0c63eb579d06652dd",
+  "repository_fallback_cache_used": true,
+  "repository_unavailable_submission_ids": [
+    "real-labeled-012",
+    "real-labeled-037",
+    "real-labeled-158",
+    "real-labeled-176"
+  ],
+  "runtime_snapshot_failures": {},
+  "runtime_snapshot_unavailable_submission_ids": [],
+  "schema_version": "final-151-prediction-receipt-v1",
+  "scoring_policy": {
+    "blocker": "await corrected code-audited ground truth from the human annotation owner",
+    "enabled": false,
+    "ground_truth_status": "known_incomplete_code_scan"
+  }
+}

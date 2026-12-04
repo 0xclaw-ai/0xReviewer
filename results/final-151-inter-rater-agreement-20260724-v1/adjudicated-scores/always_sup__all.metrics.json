@@ -1,0 +1,129 @@
+{
+  "confusion": {
+    "cem": {
+      "cem": 0,
+      "inc": 0,
+      "part": 0,
+      "sup": 4
+    },
+    "inc": {
+      "cem": 0,
+      "inc": 0,
+      "part": 0,
+      "sup": 5
+    },
+    "part": {
+      "cem": 0,
+      "inc": 0,
+      "part": 0,
+      "sup": 57
+    },
+    "sup": {
+      "cem": 0,
+      "inc": 0,
+      "part": 0,
+      "sup": 85
+    }
+  },
+  "exact_accuracy": {
+    "denominator": 151,
+    "numerator": 85,
+    "value": 0.5629139072847682,
+    "wilson95": {
+      "high": 0.6394970697467285,
+      "low": 0.4832090849531051
+    }
+  },
+  "exact_correct": 85,
+  "gold_counts": {
+    "cem": 4,
+    "inc": 5,
+    "part": 57,
+    "sup": 85
+  },
+  "inclusive_cem_or_part": {
+    "f1": 0.0,
+    "false_positive_rate": {
+      "denominator": 90,
+      "numerator": 0,
+      "value": 0.0,
+      "wilson95": {
+        "high": 0.04093562556432677,
+        "low": 3.469446951953614e-18
+      }
+    },
+    "fn": 61,
+    "fp": 0,
+    "precision": {
+      "denominator": 0,
+      "numerator": 0,
+      "value": null,
+      "wilson95": null
+    },
+    "recall": {
+      "denominator": 61,
+      "numerator": 0,
+      "value": 0.0,
+      "wilson95": {
+        "high": 0.059243867898112805,
+        "low": 0.0
+      }
+    },
+    "tn": 90,
+    "tp": 0
+  },
+  "macro_f1": 0.18008474576271186,
+  "non_inc_coverage": {
+    "denominator": 151,
+    "numerator": 151,
+    "value": 1.0,
+    "wilson95": {
+      "high": 1.0,
+      "low": 0.9751910189302563
+    }
+  },
+  "prediction_counts": {
+    "sup": 151
+  },
+  "selective_exact_accuracy": {
+    "denominator": 151,
+    "numerator": 85,
+    "value": 0.5629139072847682,
+    "wilson95": {
+      "high": 0.6394970697467285,
+      "low": 0.4832090849531051
+    }
+  },
+  "strict_cem": {
+    "f1": 0.0,
+    "false_positive_rate": {
+      "denominator": 147,
+      "numerator": 0,
+      "value": 0.0,
+      "wilson95": {
+        "high": 0.0254668633592339,
+        "low": 0.0
+      }
+    },
+    "fn": 4,
+    "fp": 0,
+    "precision": {
+      "denominator": 0,
+      "numerator": 0,
+      "value": null,
+      "wilson95": null
+    },
+    "recall": {
+      "denominator": 4,
+      "numerator": 0,
+      "value": 0.0,
+      "wilson95": {
+        "high": 0.4898908364545972,
+        "low": 0.0
+      }
+    },
+    "tn": 147,
+    "tp": 0
+  },
+  "total": 151
+}

@@ -1,0 +1,32 @@
+{
+  "frozen_quorum": "2/3",
+  "gold_commitment_sha256": "fe729f6bad53622275a6df794143c4d49916c664cda180d746bdf0f95eac4b87",
+  "label_free_inputs_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+  "manifest_sha256": "889d55d67b21c2047819c7cca82dd7fa0c306af343895bc36b003d434f868ba8",
+  "model_calls": 0,
+  "quorum_role": "positive evidence support only; complete-route invocation absence remains governed by the deterministic completeness gate",
+  "quorums": [
+    "1/2",
+    "11/20",
+    "3/5",
+    "13/20",
+    "2/3",
+    "7/10",
+    "3/4",
+    "4/5",
+    "17/20",
+    "9/10",
+    "19/20",
+    "1/1"
+  ],
+  "result_type": "post_hoc_offline_mechanism_sensitivity",
+  "row_count": 12,
+  "schema_version": "external-atomic-quorum-sweep-v1",
+  "source_prediction_seal_sha256": "d3291639717d6da8b36d16a4d8cb9aa27c45ef8f64b3a01832017b6cf118561e",
+  "source_run_id": "external-cem-3bench-v4-completeness-gate-posthoc",
+  "weights": {
+    "invocation": 1.0,
+    "literal_presence": 0.5,
+    "missing": 0.0
+  }
+}

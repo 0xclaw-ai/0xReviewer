@@ -1,0 +1,36 @@
+{
+  "artifacts": {
+    "event_deadline_failures": {
+      "path": "event_deadline_failures.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "event_deadlines": {
+      "path": "event_deadlines.jsonl",
+      "sha256": "82559f2ec4223ef5b3d8579e2dd564fd353daa3591513ad1243b06d03525c338"
+    },
+    "repo_pin_failures": {
+      "path": "repo_pin_failures.jsonl",
+      "sha256": "d3300e6007380f24c808ba1ece2d478bf35723d115dbcdb05cd42d4611cb8315"
+    },
+    "repo_pins": {
+      "path": "repo_pins_v1.jsonl",
+      "sha256": "4afea7b894c30571b42c2b545d92bd6ac5e63ba9ec06410f0f27d2f8819291bd"
+    }
+  },
+  "complete": false,
+  "current_head_used_as_submission_pin": false,
+  "event_count": 43,
+  "event_deadline_failure_count": 0,
+  "expected_repository_count": 188,
+  "manifest_sha256": "0cb6c90b16a084c90bb08f42181267389528b846268108e03a5886aa9193b2a6",
+  "project_count": 186,
+  "project_manifest": {
+    "path": "data/frozen/final-eval-v2/project_manifest.jsonl",
+    "sha256": "3824a01b2ceefb3d3fbd52efb144c6017d0494bd6755c0bc9bee48120199f133"
+  },
+  "repo_pin_failure_count": 4,
+  "schema_version": "submission-time-pin-bundle-v1",
+  "selection_rule": "latest commit at or before verified submission deadline",
+  "verified_event_deadline_count": 43,
+  "verified_submission_time_repo_pin_count": 184
+}

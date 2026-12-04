@@ -1,0 +1,26 @@
+{
+  "addendum_id": "repoexec-deveval-appworld-external-baselines-posthoc-v1",
+  "gold_loaded_during_prediction": false,
+  "methods": {
+    "agent_as_a_judge_full_repository": {
+      "predictions_sha256": "a4df708d12560bcc0baf3df002b1a7f188414e621a8a0c6c5b4148929c6a1162",
+      "provider_receipts_sha256": "e8b95ae5636b084dde4a11dcab7533ec59a961498cb7a2b9837d6890b1df2a36",
+      "receipt_sha256": "a47c5e396bab7ca6476b51a1e96a90283689de18af57c9f8752a9bde320773c6",
+      "row_count": 144
+    },
+    "codevisionary_full_repository": {
+      "predictions_sha256": "296dce904805c4b3409e8c68da55e1dcf6d9389677a1aefe4c5a5352c2819dd7",
+      "provider_receipts_sha256": "221f58f7dfb3d9199ed4c4826cc98702154e94fa0682d7e3a4ea8545371884b5",
+      "receipt_sha256": "6552e04072cc72cf13f67df38e588f8d9d7ae3ddc56ddda88225c7473862ea5b",
+      "row_count": 144
+    }
+  },
+  "parent_prediction_seal_sha256": "380d71a0d307ae29351912140e95e396ab569ad799a1b16ffec119e678429367",
+  "parent_run_id": "external-cem-3bench-v1",
+  "post_hoc_extension_disclosed": true,
+  "protocol_id": "repoexec-deveval-appworld-atomic-48-v1",
+  "run_id": "external-cem-3bench-v2-six-methods",
+  "schema_version": "0xreviewer-external-posthoc-prediction-seal-v1",
+  "seal_sha256": "f2aa2a53993b23e5fcfaac48b0dc8bbe6fa4ab988edca6b75c5becc9beeab2fc",
+  "sealed_at_utc": "2026-07-23T20:51:45.033554+00:00"
+}

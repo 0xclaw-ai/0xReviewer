@@ -1,0 +1,7 @@
+benchmark,condition,metric,k,value,official_scored_namespaces,same_candidate_as_cem,note
+repoexec,repoexec-full-context/BasePrompt-phi-2,DIR,,0.47963798384851014,,True,official dir.sh --isContained
+repoexec,repoexec-full-context/BasePrompt-phi-2,DIR,,0.49429402476522893,,True,script default; isContained rows excluded
+deveval,local_infilling/gpt-4-1106-preview_greedy,Recall@k,1,0.708414565893011,1323,True,official standalone exclusion applied
+deveval,local_infilling/gpt-4-1106-preview,Recall@k,3,0.7147815255900504,1323,False,official standalone exclusion applied
+deveval,local_infilling/gpt-4-1106-preview,Recall@k,5,0.7249578369545746,1323,False,official standalone exclusion applied
+deveval,local_infilling/gpt-4-1106-preview,Recall@k,10,0.7370036094966721,1323,False,official standalone exclusion applied

@@ -1,0 +1,35 @@
+{
+  "adaptation_disclosed": true,
+  "backbone_id": "deepseek:deepseek-v4-flash",
+  "calls_per_case_expected": 2,
+  "complete_workflow_count": 144,
+  "completed_at_utc": "2026-07-24T19:46:55.790825+00:00",
+  "fingerprint": "760de6ba00f281cc1631cbc3bbbf090e238bfa8d9234f28f03af877f44a303ea",
+  "gold_loaded_during_prediction": false,
+  "input_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+  "judge_id": "cmu_paper_reviewer_cem_adapter",
+  "method": "cmu_paper_reviewer_cem_adapter",
+  "method_hash": "f4d868332e01dcb87a8628e255d491268698c1dfa9ed23ce189f484c463a8e75",
+  "predictions_sha256": "e62659daa24e9442ba2fed65aa87a6cb78432b7ea1aae9fa912c1c39cf0972f7",
+  "protocol_id": "cmu-paper-reviewer-cem-adapter-v1",
+  "provider_completed_count": 288,
+  "provider_error_count": 0,
+  "provider_receipt_count": 288,
+  "provider_receipts_sha256": "042bd1eed8e9765bd5f69ce8655a1b5425dc1e9ab147924da54a0972d5fd2b50",
+  "provider_response_models": [
+    "deepseek-v4-flash"
+  ],
+  "receipt_sha256": "4efdc2f8c7f95c186383db1bb9a2fee9ec0e32a7f4a77bb53ded12bbf3ede958",
+  "requested_model": "deepseek-v4-flash",
+  "row_count": 144,
+  "run_id": "external-cem-3bench-v5-cmu-paper-reviewer-adapter",
+  "runtime_error_count": 0,
+  "schema_version": "cmu-paper-reviewer-cem-receipt-v1",
+  "source_protocol_id": "repoexec-deveval-appworld-atomic-48-v1",
+  "usage": {
+    "completion_tokens": 90350,
+    "prompt_tokens": 376060,
+    "total_tokens": 466410
+  },
+  "workflow_calls_observed": 288
+}

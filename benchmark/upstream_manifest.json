@@ -1,0 +1,35 @@
+{
+  "schema_version": "0xreviewer-external-upstreams-v1",
+  "created_at_utc": "2026-07-23T20:55:00Z",
+  "upstreams": {
+    "repoexec": {
+      "repository": "https://github.com/FSoft-AI4Code/RepoExec",
+      "git_commit": "3998bb5170a2ee8174eb8e9ca1eebf6f85f07b55",
+      "repository_license": "MIT",
+      "dataset": "https://huggingface.co/datasets/Fsoft-AIC/RepoExec",
+      "dataset_revision": "42bdbd800720bdbdd1f00b98ce88fee5557d6e2e",
+      "dataset_license": "MIT",
+      "native_size": 355
+    },
+    "deveval": {
+      "repository": "https://github.com/seketeam/DevEval",
+      "git_commit": "c1653455e0a18480a29aa07ba51636070f113316",
+      "repository_license": "not declared in the GitHub checkout; do not redistribute repository contents",
+      "dataset": "https://huggingface.co/datasets/LJ0815/DevEval",
+      "dataset_revision": "16ff740d87f5fa97567d6dffd4bcbf299231211c",
+      "dataset_license": "CC-BY-4.0",
+      "native_size": 1825
+    },
+    "appworld": {
+      "repository": "https://github.com/StonyBrookNLP/appworld",
+      "git_commit": "a072b7a86e7c1d5b1d7175659d750ebb9b79f10a",
+      "public_repository_license": "Apache-2.0",
+      "protected_data_license": "Apache-2.0 plus encrypted-public-redistribution requirement",
+      "data_version": "0.2.0",
+      "experiment_output_id": "29cd7431",
+      "experiment_output_date": "2024-07-26",
+      "protected_plaintext_policy": "kept only under ignored benchmark/vendor; public artifacts contain hashes and verdicts, not task/API plaintext"
+    }
+  }
+}
+

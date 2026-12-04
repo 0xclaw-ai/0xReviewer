@@ -1,0 +1,33 @@
+{
+  "schema_version": "0xreviewer-reviewer-baseline-protocol-v1",
+  "protocol_id": "cmu-paper-reviewer-cem-adapter-v1",
+  "method_id": "cmu_paper_reviewer_cem_adapter",
+  "display_name": "CMU Paper Reviewer-style",
+  "upstream_project": "https://github.com/prometheus-eval/cmu-paper-reviewer",
+  "upstream_paper": "https://arxiv.org/abs/2605.20668",
+  "upstream_license": "Apache-2.0",
+  "adaptation": {
+    "native_task": "paper PDF and optional code to atomic peer-review criticisms",
+    "target_task": "one label-free claimed-dependency invocation question",
+    "preserved_workflow": [
+      "focused feedback request",
+      "bounded manuscript-and-code review",
+      "atomic review items",
+      "quoted artifact evidence",
+      "concrete action item",
+      "decision editing"
+    ],
+    "changed_output": "SUP/CEM/PART/INC"
+  },
+  "prediction_policy": {
+    "gold_loaded_during_prediction": false,
+    "provider": "DeepSeek official API",
+    "requested_model": "deepseek-v4-flash",
+    "temperature": 0.0,
+    "calls_per_case": 2,
+    "source_access": "same bounded label-free candidate artifact or repository used by code-aware baselines",
+    "runtime_error_verdict": "INC"
+  },
+  "inference_status": "exploratory post-hoc task adaptation",
+  "native_result_claimed": false
+}

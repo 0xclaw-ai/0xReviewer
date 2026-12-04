@@ -1,0 +1,107 @@
+{
+  "by_shape": {
+    "dead_branch": {
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "static": {
+        "sup": 3
+      },
+      "trajectory": {
+        "cem": 3
+      }
+    },
+    "discarded_output": {
+      "label": "sup",
+      "requested_by": "review-requested shape (invoke-but-no-op, Table S9)",
+      "static": {
+        "sup": 3
+      },
+      "trajectory": {
+        "inc": 3
+      }
+    },
+    "import_without_call": {
+      "label": "cem",
+      "requested_by": "control (dead import)",
+      "static": {
+        "cem": 3
+      },
+      "trajectory": {
+        "cem": 3
+      }
+    },
+    "missing_anchor": {
+      "label": "inc",
+      "requested_by": "control (ECG)",
+      "static": {
+        "inc": 3
+      },
+      "trajectory": {
+        "inc": 3
+      }
+    },
+    "mock_client_build_time": {
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "static": {
+        "sup": 3
+      },
+      "trajectory": {
+        "cem": 3
+      }
+    },
+    "reachable_call": {
+      "label": "sup",
+      "requested_by": "control",
+      "static": {
+        "sup": 3
+      },
+      "trajectory": {
+        "inc": 3
+      }
+    },
+    "unused_function_same_file": {
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "static": {
+        "sup": 3
+      },
+      "trajectory": {
+        "cem": 3
+      }
+    },
+    "unused_other_module": {
+      "label": "cem",
+      "requested_by": "review-requested shape",
+      "static": {
+        "sup": 3
+      },
+      "trajectory": {
+        "cem": 3
+      }
+    }
+  },
+  "core_unchanged": true,
+  "elapsed_seconds": 3.029,
+  "experiment": "r5_inert_family",
+  "model_calls": 0,
+  "predictions_sha256": "d52d959a9747a03ae00a5ae10f8a2cf8c4ceeca53f46092e385722e421b6e4a2",
+  "protocol_sha256": "aa910862d4031a016d1f720475633f4d6fbe897c6bdaa46be65e6fd520f020c1",
+  "static": {
+    "cem_found": 3,
+    "cem_total": 15,
+    "correct": 12,
+    "false_cem": 0,
+    "n": 24,
+    "non_cem": 9
+  },
+  "status": "completed",
+  "trajectory": {
+    "cem_found": 15,
+    "cem_total": 15,
+    "correct": 18,
+    "false_cem": 0,
+    "n": 24,
+    "non_cem": 9
+  }
+}

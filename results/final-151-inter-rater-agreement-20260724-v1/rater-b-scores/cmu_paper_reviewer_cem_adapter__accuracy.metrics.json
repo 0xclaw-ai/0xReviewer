@@ -1,0 +1,138 @@
+{
+  "confusion": {
+    "cem": {
+      "cem": 1,
+      "inc": 2,
+      "part": 0,
+      "sup": 0
+    },
+    "inc": {
+      "cem": 0,
+      "inc": 2,
+      "part": 0,
+      "sup": 0
+    },
+    "part": {
+      "cem": 8,
+      "inc": 30,
+      "part": 5,
+      "sup": 3
+    },
+    "sup": {
+      "cem": 7,
+      "inc": 24,
+      "part": 9,
+      "sup": 10
+    }
+  },
+  "exact_accuracy": {
+    "denominator": 101,
+    "numerator": 18,
+    "value": 0.1782178217821782,
+    "wilson95": {
+      "high": 0.2642055833835669,
+      "low": 0.11581067420049884
+    }
+  },
+  "exact_correct": 18,
+  "gold_counts": {
+    "cem": 3,
+    "inc": 2,
+    "part": 46,
+    "sup": 50
+  },
+  "inclusive_cem_or_part": {
+    "f1": 0.35443037974683544,
+    "false_positive_rate": {
+      "denominator": 52,
+      "numerator": 16,
+      "value": 0.3076923076923077,
+      "wilson95": {
+        "high": 0.4426958882470566,
+        "low": 0.1991472794928904
+      }
+    },
+    "fn": 35,
+    "fp": 16,
+    "precision": {
+      "denominator": 30,
+      "numerator": 14,
+      "value": 0.4666666666666667,
+      "wilson95": {
+        "high": 0.638577003801267,
+        "low": 0.3023238890769976
+      }
+    },
+    "recall": {
+      "denominator": 49,
+      "numerator": 14,
+      "value": 0.2857142857142857,
+      "wilson95": {
+        "high": 0.424088835077801,
+        "low": 0.17849594458812607
+      }
+    },
+    "tn": 36,
+    "tp": 14
+  },
+  "macro_f1": 0.1640142021720969,
+  "non_inc_coverage": {
+    "denominator": 101,
+    "numerator": 43,
+    "value": 0.42574257425742573,
+    "wilson95": {
+      "high": 0.5231498547099002,
+      "low": 0.3337769739633458
+    }
+  },
+  "prediction_counts": {
+    "cem": 16,
+    "inc": 58,
+    "part": 14,
+    "sup": 13
+  },
+  "selective_exact_accuracy": {
+    "denominator": 43,
+    "numerator": 16,
+    "value": 0.37209302325581395,
+    "wilson95": {
+      "high": 0.5214019084031152,
+      "low": 0.2437633900965057
+    }
+  },
+  "strict_cem": {
+    "f1": 0.10526315789473684,
+    "false_positive_rate": {
+      "denominator": 98,
+      "numerator": 15,
+      "value": 0.15306122448979592,
+      "wilson95": {
+        "high": 0.23728867524854486,
+        "low": 0.0950068281011927
+      }
+    },
+    "fn": 2,
+    "fp": 15,
+    "precision": {
+      "denominator": 16,
+      "numerator": 1,
+      "value": 0.0625,
+      "wilson95": {
+        "high": 0.28328737570298934,
+        "low": 0.011119344764642547
+      }
+    },
+    "recall": {
+      "denominator": 3,
+      "numerator": 1,
+      "value": 0.3333333333333333,
+      "wilson95": {
+        "high": 0.7923403991979523,
+        "low": 0.06149194472039632
+      }
+    },
+    "tn": 83,
+    "tp": 1
+  },
+  "total": 101
+}

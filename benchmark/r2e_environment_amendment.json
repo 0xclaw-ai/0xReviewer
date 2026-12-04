@@ -1,0 +1,17 @@
+{
+  "schema_version": "0xreviewer-r2e-environment-amendment-v1",
+  "amendment_id": "r2e-repoexec-full-source-environment-20260724-v1",
+  "frozen_before_corrected_execution": true,
+  "reason": "The first isolated execution used a bare Python image, while official R2E assumes the source repository and its dependencies are installed. The resulting import failures are setup failures, not functional outcomes.",
+  "correction": {
+    "reuse_generated_tests_byte_for_byte": true,
+    "new_model_calls": 0,
+    "copy_released_repoexec_test_apps_zip_into_image": true,
+    "install_declared_dependencies_for_the_14_selected_projects": true,
+    "load_original_module_globals_before_defining reference and candidate functions": true,
+    "network_during_test_execution": "none",
+    "outcome_conditioned_prompt_retry": false
+  },
+  "image": "0xreviewer-r2e-repoexec@sha256:d35e5d68bd0362dd50ce4fbfab3060f1896d10b1294571451bd0a8276cc3cffa",
+  "remaining_failures": "Any test parse, Python-version, package-version, import, timeout or runtime error remains functional INC."
+}

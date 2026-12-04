@@ -1,0 +1,206 @@
+{
+  "cem_label_provenance": {
+    "common_sha256": "cea5f1210d721ac6fd7b5753483cdcff20743145daad9375aa686e046baeec24",
+    "counts": [
+      {
+        "benchmark": "appworld",
+        "count": 22,
+        "label": "cem",
+        "reason_code": "complete_structured_trajectory_missing_required_api"
+      },
+      {
+        "benchmark": "appworld",
+        "count": 26,
+        "label": "sup",
+        "reason_code": "structured_trajectory_contains_required_api"
+      },
+      {
+        "benchmark": "deveval",
+        "count": 25,
+        "label": "cem",
+        "reason_code": "complete_candidate_missing_direct_call"
+      },
+      {
+        "benchmark": "deveval",
+        "count": 10,
+        "label": "inc",
+        "reason_code": "candidate_function_unrecoverable"
+      },
+      {
+        "benchmark": "deveval",
+        "count": 13,
+        "label": "sup",
+        "reason_code": "candidate_direct_call"
+      },
+      {
+        "benchmark": "repoexec",
+        "count": 25,
+        "label": "cem",
+        "reason_code": "complete_candidate_missing_direct_call"
+      },
+      {
+        "benchmark": "repoexec",
+        "count": 2,
+        "label": "inc",
+        "reason_code": "candidate_function_unrecoverable"
+      },
+      {
+        "benchmark": "repoexec",
+        "count": 21,
+        "label": "sup",
+        "reason_code": "candidate_direct_call"
+      }
+    ],
+    "gold_sha256": "fe729f6bad53622275a6df794143c4d49916c664cda180d746bdf0f95eac4b87",
+    "native_success_crosscheck": [
+      {
+        "benchmark": "appworld",
+        "count": 16,
+        "label": "cem",
+        "native_success": "false"
+      },
+      {
+        "benchmark": "appworld",
+        "count": 6,
+        "label": "cem",
+        "native_success": "true"
+      },
+      {
+        "benchmark": "appworld",
+        "count": 11,
+        "label": "sup",
+        "native_success": "false"
+      },
+      {
+        "benchmark": "appworld",
+        "count": 15,
+        "label": "sup",
+        "native_success": "true"
+      },
+      {
+        "benchmark": "deveval",
+        "count": 25,
+        "label": "cem",
+        "native_success": "not_available"
+      },
+      {
+        "benchmark": "deveval",
+        "count": 10,
+        "label": "inc",
+        "native_success": "not_available"
+      },
+      {
+        "benchmark": "deveval",
+        "count": 13,
+        "label": "sup",
+        "native_success": "not_available"
+      },
+      {
+        "benchmark": "repoexec",
+        "count": 22,
+        "label": "cem",
+        "native_success": "false"
+      },
+      {
+        "benchmark": "repoexec",
+        "count": 3,
+        "label": "cem",
+        "native_success": "true"
+      },
+      {
+        "benchmark": "repoexec",
+        "count": 2,
+        "label": "inc",
+        "native_success": "false"
+      },
+      {
+        "benchmark": "repoexec",
+        "count": 16,
+        "label": "sup",
+        "native_success": "false"
+      },
+      {
+        "benchmark": "repoexec",
+        "count": 5,
+        "label": "sup",
+        "native_success": "true"
+      }
+    ],
+    "prepare_sha256": "d6157031f0808ecd0797d0916822d86d3f600fcd650ee48209a5cf670c22d8b1",
+    "protocol_sha256": "93f9c6db063a3615670b9e494897bb105dbc9babc2abc95f2f650ad64a3c7836",
+    "row_count": 144
+  },
+  "deveval": {
+    "asset_archives": {
+      "Dependency_Data.tar.gz": {
+        "bytes": 708164793,
+        "sha256": "52a001f03c188d5bf9d6ee15f88962a8d2a1bb81da3f3eb481509a48b1dfb4b0"
+      },
+      "Source_Code.tar.gz": {
+        "bytes": 916746365,
+        "sha256": "c7e501a0a812197d227fee189740bc22a323011d2251e46d53e4bb854af4555f"
+      }
+    },
+    "asset_revision": "16ff740d87f5fa97567d6dffd4bcbf299231211c",
+    "metadata_sha256": "f3e52e7e3bec871fa185661a10b07f00135c3b49a0b4fc357834b3b3daab6178",
+    "multi_sample_secondary_condition": {
+      "completion_sha256": "d88caf93ac0e49de5ecb3eab0ae373210818b85a9edf5929c1e3337b3c877398",
+      "condition": "local_infilling/gpt-4-1106-preview",
+      "generated_dependency_none_rows": 532,
+      "official_excluded_namespaces": 551,
+      "official_log_rows": 7993,
+      "official_log_sha256": "3e841c4a5598576da6ac604a1297a3e9dc69cdfe64b92b293d3b47b8ea96d33c",
+      "official_scored_namespaces": 1323,
+      "recall_at_k": {
+        "10": 0.7370036094966721,
+        "3": 0.7147815255900504,
+        "5": 0.7249578369545746
+      },
+      "released_namespaces": 1874,
+      "released_output_rows": 18740,
+      "same_candidate_as_cem": false
+    },
+    "parallelization_canary": {
+      "actual_sha256": "549755fe61e6cbeac041cb508dbc7fb59c7c4525f2835d077d38af22a14ba40c",
+      "expected_sha256": "549755fe61e6cbeac041cb508dbc7fb59c7c4525f2835d077d38af22a14ba40c",
+      "fields_equal": {
+        "completion": true,
+        "generated_dependency": true,
+        "namespace": true
+      }
+    },
+    "same_candidate_as_cem": {
+      "completion_sha256": "49a24ea2169883047e6eae87e73786216dcdf7cfc80f7e5b3c793498b0050463",
+      "condition": "local_infilling/gpt-4-1106-preview_greedy",
+      "generated_dependency_none_rows": 68,
+      "official_excluded_namespaces": 551,
+      "official_log_rows": 1323,
+      "official_log_sha256": "2dce9fac39061450c06d21e797f3ee3321513b56975249cd71701675c2c414a3",
+      "official_scored_namespaces": 1323,
+      "recall_at_k": {
+        "1": 0.708414565893011
+      },
+      "released_namespaces": 1874,
+      "released_output_rows": 1874
+    }
+  },
+  "protocol_sha256": "707db0f3e0a566087c32a483a1dd36630e39bf504a633fc55d854b81807c8e81",
+  "repoexec": {
+    "aggregate_json": {
+      "all_functions_sha256": "b3bd9707ab9581a65a1f9dc18512c586a77ec7b9674f6b7819f0ff9657a132c3",
+      "non_contained_sha256": "f1e9410e55712d1e83d01929ab0a623ef31d00d82242148ae59dacde1e7a40d9"
+    },
+    "condition": "repoexec-full-context/BasePrompt-phi-2",
+    "dir_all_functions_official_dir_sh": 0.47963798384851014,
+    "dir_non_contained_only": 0.49429402476522893,
+    "released_execution_artifacts": {
+      "bytes": 3910399,
+      "file_count": 355,
+      "manifest_sha256": "432ea60e8fe7faa4f86ec6efde3f2c6edd84fef3ec731647d0a7d7d41a6b5021"
+    }
+  },
+  "result_seal_sha256": "19548cb8ec3fec3204b1693931ba9034f4a6cee96c7caa0a0684e96062e330ba",
+  "run_id": "external-native-metrics-v1",
+  "schema_version": "0xreviewer-external-native-metrics-result-v1",
+  "sealed_cem_artifacts_modified": false
+}

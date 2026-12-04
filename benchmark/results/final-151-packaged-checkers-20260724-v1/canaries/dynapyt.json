@@ -1,0 +1,12 @@
+{
+  "adapter_returncode": 0,
+  "python": "<conda-envs>/hexreviewer\\python.exe",
+  "schema_version": "0xreviewer-dynapyt-canary-v1",
+  "source_sha256": "49450318f7f100a992c7b5255de149764ad7d2ce6dd0dfdbb5a347367457b407",
+  "tool_error": null,
+  "tool_ok": false,
+  "tool_returncode": 0,
+  "trace_complete": true,
+  "upstream_tool": "DynaPyt",
+  "upstream_version": "4.1.0"
+}

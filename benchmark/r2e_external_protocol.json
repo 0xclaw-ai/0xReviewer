@@ -1,0 +1,41 @@
+{
+  "schema_version": "0xreviewer-r2e-external-protocol-v1",
+  "protocol_id": "r2e-repoexec-secondary-axis-20260724-v1",
+  "status": "frozen_before_r2e_generation",
+  "frozen_at_utc": "2026-07-24T03:05:00Z",
+  "scope": {
+    "repoexec": "applicable because a reference implementation is released",
+    "deveval": "N/A because the official Source_Code and Dependency_Data bundles are not materialized",
+    "appworld": "N/A because R2E function equivalence is not a stateful trajectory checker",
+    "cem_mapping": null
+  },
+  "upstream": {
+    "repository": "https://github.com/r2e-project/r2e",
+    "commit": "bcbed156711bb939de14aa46b27eee15073f5272",
+    "license": "MIT",
+    "prompt_source": "src/r2e/generators/testgen/prompt.py",
+    "test_parser_source": "src/r2e/generators/testgen/utils.py"
+  },
+  "generation": {
+    "provider": "DeepSeek official API",
+    "model": "deepseek-chat",
+    "temperature": 0.0,
+    "max_tokens": 2048,
+    "maximum_calls": 48,
+    "max_retries": 0,
+    "workers": 4,
+    "context_character_cap": 24000,
+    "ground_truth_sent": false
+  },
+  "execution": {
+    "image": "python:3.11-slim@sha256:db3ff2e1800a8581e2c48a27c3995339d47bdf046da21c7627accd3d51053a93",
+    "network": "none",
+    "root_filesystem": "read-only",
+    "mount": "read-only per-case generated module and test",
+    "memory": "512m",
+    "cpus": 1,
+    "pids_limit": 128,
+    "timeout_seconds": 30
+  },
+  "failure_policy": "One generation call and one isolated execution per applicable case. Provider, parse, import, dependency, timeout and runtime failures remain functional INC; no outcome-conditioned retry."
+}

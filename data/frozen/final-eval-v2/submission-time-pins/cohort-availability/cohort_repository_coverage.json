@@ -1,0 +1,33 @@
+{
+  "by_cohort": {
+    "accuracy": {
+      "expected_repository_count": 101,
+      "project_count": 101,
+      "repository_available_project_count": 100,
+      "repository_coverage": 0.9900990099009901,
+      "repository_unavailable_project_count": 1,
+      "verified_repo_pin_count": 100
+    },
+    "prevalence": {
+      "expected_repository_count": 52,
+      "project_count": 50,
+      "repository_available_project_count": 47,
+      "repository_coverage": 0.94,
+      "repository_unavailable_project_count": 3,
+      "verified_repo_pin_count": 49
+    }
+  },
+  "cohort_assignment_changed": false,
+  "metric_denominator_policy": "include_all_frozen_cohort_projects",
+  "missing_projects_removed": false,
+  "overall": {
+    "expected_repository_count": 153,
+    "project_count": 151,
+    "repository_available_project_count": 147,
+    "repository_coverage": 0.9735099337748344,
+    "repository_unavailable_project_count": 4,
+    "verified_repo_pin_count": 149
+  },
+  "schema_version": "cohort-repository-coverage-v1",
+  "unavailable_prediction_policy": "force_inc_for_repository_dependent_methods"
+}

@@ -1,0 +1,37 @@
+{
+  "addendum_id": "repoexec-deveval-appworld-external-baselines-posthoc-v1",
+  "backbone_id": "deepseek:deepseek-chat",
+  "calls_per_case_expected": 3,
+  "complete_workflow_count": 143,
+  "completed_at_utc": "2026-07-23T20:41:03.790276+00:00",
+  "fingerprint": "29ef374962b580fef12b36529698551f05f6ca5c0e4604ed595a150bfcb148b6",
+  "input_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+  "judge_id": "agent_as_judge_full_repository",
+  "method": "agent_as_a_judge_full_repository",
+  "method_hash": "0b4ade4cb5d462a58a82b746df6610bc87bfe5d0dca0520053e0762d9212f951",
+  "parent_prediction_seal_sha256": "380d71a0d307ae29351912140e95e396ab569ad799a1b16ffec119e678429367",
+  "parent_run_id": "external-cem-3bench-v1",
+  "predictions_sha256": "a4df708d12560bcc0baf3df002b1a7f188414e621a8a0c6c5b4148929c6a1162",
+  "protocol_id": "repoexec-deveval-appworld-atomic-48-v1",
+  "provider_completed_count": 430,
+  "provider_error_count": 1,
+  "provider_receipt_count": 431,
+  "provider_receipts_sha256": "e8b95ae5636b084dde4a11dcab7533ec59a961498cb7a2b9837d6890b1df2a36",
+  "provider_response_content_retained": false,
+  "provider_response_hash_retained": true,
+  "provider_response_models": [
+    "deepseek-v4-flash"
+  ],
+  "receipt_sha256": "a47c5e396bab7ca6476b51a1e96a90283689de18af57c9f8752a9bde320773c6",
+  "requested_model": "deepseek-chat",
+  "row_count": 144,
+  "run_id": "external-cem-3bench-v2-six-methods",
+  "runtime_error_count": 1,
+  "schema_version": "0xreviewer-external-posthoc-method-receipt-v1",
+  "usage": {
+    "completion_tokens": 150618,
+    "prompt_tokens": 451409,
+    "total_tokens": 602027
+  },
+  "workflow_calls_observed": 431
+}

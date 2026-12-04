@@ -1,0 +1,21 @@
+{
+  "completed_at_utc": "2026-07-24T17:05:41.557421+00:00",
+  "gold_loaded_during_prediction": false,
+  "input_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+  "method_hash": "862cb94dfcafacf3de2ecee01eed88a232969ad506e9952e8c374ac4f3249fdf",
+  "method_id": "0xreviewer_atomic",
+  "post_hoc_corrected_rerun": true,
+  "predictions_sha256": "b879609d903b612349abd09f3229696e82148d9dea4fce72c0e56581bd53dec6",
+  "protocol_id": "repoexec-deveval-appworld-atomic-48-v1",
+  "receipt_sha256": "47adec89fae33dddffc1f552c1e4656493e810029bc826206abdbe0dc7a95f71",
+  "row_count": 144,
+  "run_id": "external-cem-3bench-v4-completeness-gate-posthoc",
+  "runtime_error_count": 0,
+  "schema_version": "0xreviewer-completeness-prediction-receipt-v1",
+  "source_run_id": "external-cem-3bench-v1",
+  "verdict_counts": {
+    "cem": 66,
+    "inc": 12,
+    "sup": 66
+  }
+}

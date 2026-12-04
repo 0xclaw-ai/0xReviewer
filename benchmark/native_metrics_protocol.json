@@ -1,0 +1,66 @@
+{
+  "schema_version": "0xreviewer-external-native-metrics-protocol-v1",
+  "protocol_id": "repoexec-dir-deveval-recall-posthoc-v1",
+  "status": "post_hoc_supplement_requested_after_cem_scoring",
+  "separation": {
+    "native_metrics_are_cem_labels": false,
+    "native_metrics_modify_cem_gold": false,
+    "sealed_cem_run_id": "external-cem-3bench-v1",
+    "sealed_cem_gold_sha256": "fe729f6bad53622275a6df794143c4d49916c664cda180d746bdf0f95eac4b87"
+  },
+  "cem_label_provenance": {
+    "repoexec": "For each selected atomic callable used by the released reference target function, parse the released candidate target function. SUP iff an AST Call resolves to that callable or its deterministic suffix alias; CEM iff the complete candidate parses but contains no such call; INC iff the candidate target function cannot be recovered or parsed.",
+    "deveval": "For each selected manually annotated reference dependency, reconstruct and parse the released candidate function. SUP iff an AST Call resolves to that dependency or its deterministic suffix alias; CEM iff the complete candidate parses but contains no such call; INC iff reconstruction or parsing fails.",
+    "appworld": "For each selected non-infrastructure required API from official task ground truth, resolve its unique documented method/path endpoint and search the complete official structured api_calls trajectory. SUP iff a matching invocation exists; CEM iff the complete trajectory lacks it; INC iff documentation or endpoint mapping is missing or ambiguous."
+  },
+  "repoexec": {
+    "source_revision": "3998bb5170a2ee8174eb8e9ca1eebf6f85f07b55",
+    "dataset_revision": "42bdbd800720bdbdd1f00b98ce88fee5557d6e2e",
+    "candidate_condition": "repoexec-full-context/BasePrompt-phi-2",
+    "official_script": "execution-code-eval/get_dir.py",
+    "official_script_sha256": "d0f9ac34c786cd1c96cc521fbbe253db9c6e8f912074dda8d72f407c2b2f35df",
+    "official_invocation": "python get_dir.py --execution_dir <released-execution-directory> [--isContained]",
+    "reported_variants": [
+      {
+        "name": "all_functions_official_dir_sh",
+        "arguments": "--isContained",
+        "note": "Matches the checked-in execution-code-eval/scripts/dir.sh invocation."
+      },
+      {
+        "name": "non_contained_only",
+        "arguments": "",
+        "note": "The script default excludes dataset rows whose isContained field is true."
+      }
+    ]
+  },
+  "deveval": {
+    "source_revision": "c1653455e0a18480a29aa07ba51636070f113316",
+    "asset_revision": "16ff740d87f5fa97567d6dffd4bcbf299231211c",
+    "official_script": "parser/recall_k.py",
+    "official_script_sha256": "039e8a99489d21b41389116fba1362390edf21919d3257c87eed112ef3d66493",
+    "official_invocation": "python recall_k.py --output_file <released-completions> --log_file <dependency-log> --source_code_root <Source_Code> --dependency_data_root <Dependency_Data> --data_file <data.jsonl> --k <k-values>",
+    "same_candidate_as_cem": {
+      "condition": "local_infilling/gpt-4-1106-preview_greedy",
+      "k": [
+        1
+      ]
+    },
+    "multi_sample_secondary_condition": {
+      "condition": "local_infilling/gpt-4-1106-preview",
+      "k": [
+        3,
+        5,
+        10
+      ],
+      "same_candidate_as_cem": false
+    },
+    "official_exclusion": "recall_k.py excludes metadata rows with no reference dependency (standalone samples)."
+  },
+  "runtime": {
+    "network_during_evaluation": false,
+    "container_image": "0xreviewer-deveval-recall@sha256:01a1e615cbbb889edadd9808635c5bde4df7b55b79a6b8973222512bb94e2f7f",
+    "dockerfile": "docker/DevEvalRecall.Dockerfile",
+    "deveval_parallelization": "Shared-source parser shards were partitioned by project_path. Slow projects were further partitioned only after making independent Linux-volume copies with cp -a from the restored official Source_Code asset; no source copy was touched by more than one process. An isolated-copy canary exactly matched the shared-source generated_dependency. Logs were merged by unique (namespace, completion), and the unmodified official script was rerun with TODO=0 to report the aggregate.",
+    "raw_dependency_logs_policy": "Retain locally under ignored benchmark/work because rows include released candidate source; publish aggregate metrics plus hashes and row counts."
+  }
+}

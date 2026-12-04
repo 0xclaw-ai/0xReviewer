@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-07-23T20:22:39.699060+00:00",
+  "deepseek_total_usage": {
+    "completion_tokens": 23296,
+    "prompt_tokens": 294441,
+    "total_tokens": 317737
+  },
+  "environment": {
+    "packages": {
+      "appworld": "0.2.0.dev0",
+      "datasets": "5.0.0",
+      "openai": "2.44.0",
+      "pydantic": "2.13.4",
+      "scipy": "1.18.0"
+    },
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.14 | packaged by conda-forge | (main, Jun 12 2026, 09:44:26) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "<conda-envs>/hexreviewer\\python.exe"
+  },
+  "method_accounting": {
+    "0xreviewer_atomic": {
+      "calls": 0,
+      "completed_calls": 0,
+      "cost_note": "not applicable",
+      "error_calls": 0,
+      "provider_reported_cost_usd": null,
+      "provider_response_models": [],
+      "requested_model": "deterministic",
+      "usage": null
+    },
+    "deepseek_metadata": {
+      "calls": 144,
+      "completed_calls": 144,
+      "cost_note": "provider response did not include a monetary cost field",
+      "error_calls": 0,
+      "provider_reported_cost_usd": null,
+      "provider_response_models": [
+        "deepseek-v4-flash"
+      ],
+      "requested_model": "deepseek-chat",
+      "usage": {
+        "completion_tokens": 5764,
+        "prompt_tokens": 44207,
+        "total_tokens": 49971
+      }
+    },
+    "deepseek_readonly_agent": {
+      "calls": 144,
+      "completed_calls": 144,
+      "cost_note": "provider response did not include a monetary cost field",
+      "error_calls": 0,
+      "provider_reported_cost_usd": null,
+      "provider_response_models": [
+        "deepseek-v4-flash"
+      ],
+      "requested_model": "deepseek-chat",
+      "usage": {
+        "completion_tokens": 12648,
+        "prompt_tokens": 204262,
+        "total_tokens": 216910
+      }
+    },
+    "deepseek_text_only": {
+      "calls": 144,
+      "completed_calls": 144,
+      "cost_note": "provider response did not include a monetary cost field",
+      "error_calls": 0,
+      "provider_reported_cost_usd": null,
+      "provider_response_models": [
+        "deepseek-v4-flash"
+      ],
+      "requested_model": "deepseek-chat",
+      "usage": {
+        "completion_tokens": 4884,
+        "prompt_tokens": 45972,
+        "total_tokens": 50856
+      }
+    }
+  },
+  "prediction_seal_sha256": "e64a0f8c5e031cc8749c6bd0efc07a5c32160eecce0e202c5d9063ad86bddad3",
+  "protocol_sha256": "93f9c6db063a3615670b9e494897bb105dbc9babc2abc95f2f650ad64a3c7836",
+  "provider_response_content_retained": false,
+  "receipt_sha256": "38b6c3310edef1ef06118d5fcf970558e1654500c54ddd42b9ea538a07c44aac",
+  "repository": {
+    "benchmark_worktree_state": "uncommitted_local_artifacts",
+    "branch": "feat/final-151-provisional-v2",
+    "head": "88d562bebf1f56af770959444a750b2e6281a0c6"
+  },
+  "run_id": "external-cem-3bench-v1",
+  "schema_version": "0xreviewer-external-environment-receipt-v1",
+  "score_report_sha256": "ffacd59c45f641b30250b903947c7c08f4299b5407f6715c79f9e11a14bd3e46",
+  "secrets_retained": false,
+  "upstream_manifest_sha256": "440c7b3ac6cacc676f3bfc274de779e5daa3546ba390c8e7bcb9aafd76e51e79"
+}

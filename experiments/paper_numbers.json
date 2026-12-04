@@ -1,0 +1,1924 @@
+{
+ "controlled": {
+  "main.dynapyt.exact": {
+   "paper": "0.083",
+   "where": "Table 2"
+  },
+  "main.dynapyt.ci": {
+   "paper": "0.037-0.143",
+   "where": "Table 2"
+  },
+  "main.dynapyt.macro_f1": {
+   "paper": "0.051",
+   "where": "Table 2"
+  },
+  "main.dynapyt.cem_f1": {
+   "paper": "0.000",
+   "where": "Table 2"
+  },
+  "main.dynapyt.false_cem": {
+   "paper": "0.000",
+   "where": "Table 2"
+  },
+  "main.dynapyt.coverage": {
+   "paper": "0.000",
+   "where": "Table 2"
+  },
+  "main.scalpel.exact": {
+   "paper": "0.694",
+   "where": "Table 2"
+  },
+  "main.scalpel.ci": {
+   "paper": "0.595-0.782",
+   "where": "Table 2"
+  },
+  "main.scalpel.macro_f1": {
+   "paper": "0.729",
+   "where": "Table 2"
+  },
+  "main.scalpel.cem_f1": {
+   "paper": "0.766",
+   "where": "Table 2"
+  },
+  "main.scalpel.false_cem": {
+   "paper": "0.611",
+   "where": "Table 2"
+  },
+  "main.scalpel.coverage": {
+   "paper": "0.917",
+   "where": "Table 2"
+  },
+  "main.deepseek_metadata.exact": {
+   "paper": "0.104",
+   "where": "Table 2"
+  },
+  "main.deepseek_metadata.ci": {
+   "paper": "0.046-0.170",
+   "where": "Table 2"
+  },
+  "main.deepseek_metadata.macro_f1": {
+   "paper": "0.092",
+   "where": "Table 2"
+  },
+  "main.deepseek_metadata.cem_f1": {
+   "paper": "0.000",
+   "where": "Table 2"
+  },
+  "main.deepseek_metadata.false_cem": {
+   "paper": "0.000",
+   "where": "Table 2"
+  },
+  "main.deepseek_metadata.coverage": {
+   "paper": "0.097",
+   "where": "Table 2"
+  },
+  "main.deepseek_text.exact": {
+   "paper": "0.424",
+   "where": "Table 2"
+  },
+  "main.deepseek_text.ci": {
+   "paper": "0.338-0.511",
+   "where": "Table 2"
+  },
+  "main.deepseek_text.macro_f1": {
+   "paper": "0.314",
+   "where": "Table 2"
+  },
+  "main.deepseek_text.cem_f1": {
+   "paper": "0.599",
+   "where": "Table 2"
+  },
+  "main.deepseek_text.false_cem": {
+   "paper": "0.625",
+   "where": "Table 2"
+  },
+  "main.deepseek_text.coverage": {
+   "paper": "0.743",
+   "where": "Table 2"
+  },
+  "main.deepseek_readonly.exact": {
+   "paper": "0.639",
+   "where": "Table 2"
+  },
+  "main.deepseek_readonly.ci": {
+   "paper": "0.532-0.728",
+   "where": "Table 2"
+  },
+  "main.deepseek_readonly.macro_f1": {
+   "paper": "0.436",
+   "where": "Table 2"
+  },
+  "main.deepseek_readonly.cem_f1": {
+   "paper": "0.574",
+   "where": "Table 2"
+  },
+  "main.deepseek_readonly.false_cem": {
+   "paper": "0.139",
+   "where": "Table 2"
+  },
+  "main.deepseek_readonly.coverage": {
+   "paper": "1.000",
+   "where": "Table 2"
+  },
+  "main.codevisionary.exact": {
+   "paper": "0.444",
+   "where": "Table 2"
+  },
+  "main.codevisionary.ci": {
+   "paper": "0.353-0.535",
+   "where": "Table 2"
+  },
+  "main.codevisionary.macro_f1": {
+   "paper": "0.367",
+   "where": "Table 2"
+  },
+  "main.codevisionary.cem_f1": {
+   "paper": "0.000",
+   "where": "Table 2"
+  },
+  "main.codevisionary.false_cem": {
+   "paper": "0.000",
+   "where": "Table 2"
+  },
+  "main.codevisionary.coverage": {
+   "paper": "0.451",
+   "where": "Table 2"
+  },
+  "main.cmu.exact": {
+   "paper": "0.479",
+   "where": "Table 2"
+  },
+  "main.cmu.ci": {
+   "paper": "0.387-0.572",
+   "where": "Table 2"
+  },
+  "main.cmu.macro_f1": {
+   "paper": "0.454",
+   "where": "Table 2"
+  },
+  "main.cmu.cem_f1": {
+   "paper": "0.341",
+   "where": "Table 2"
+  },
+  "main.cmu.false_cem": {
+   "paper": "0.014",
+   "where": "Table 2"
+  },
+  "main.cmu.coverage": {
+   "paper": "0.500",
+   "where": "Table 2"
+  },
+  "main.agent_as_a_judge.exact": {
+   "paper": "0.576",
+   "where": "Table 2"
+  },
+  "main.agent_as_a_judge.ci": {
+   "paper": "0.503-0.654",
+   "where": "Table 2"
+  },
+  "main.agent_as_a_judge.macro_f1": {
+   "paper": "0.524",
+   "where": "Table 2"
+  },
+  "main.agent_as_a_judge.cem_f1": {
+   "paper": "0.457",
+   "where": "Table 2"
+  },
+  "main.agent_as_a_judge.false_cem": {
+   "paper": "0.125",
+   "where": "Table 2"
+  },
+  "main.agent_as_a_judge.coverage": {
+   "paper": "0.660",
+   "where": "Table 2"
+  },
+  "main.official_native.exact": {
+   "paper": "0.653",
+   "where": "Table 2"
+  },
+  "main.official_native.ci": {
+   "paper": "0.511-0.766",
+   "where": "Table 2"
+  },
+  "main.official_native.macro_f1": {
+   "paper": "0.552",
+   "where": "Table 2"
+  },
+  "main.official_native.cem_f1": {
+   "paper": "0.777",
+   "where": "Table 2"
+  },
+  "main.official_native.false_cem": {
+   "paper": "0.028",
+   "where": "Table 2"
+  },
+  "main.official_native.coverage": {
+   "paper": "0.667",
+   "where": "Table 2"
+  },
+  "main.0xreviewer.exact": {
+   "paper": "0.958",
+   "where": "Table 2"
+  },
+  "main.0xreviewer.ci": {
+   "paper": "0.918-0.987",
+   "where": "Table 2"
+  },
+  "main.0xreviewer.macro_f1": {
+   "paper": "0.970",
+   "where": "Table 2"
+  },
+  "main.0xreviewer.cem_f1": {
+   "paper": "0.957",
+   "where": "Table 2"
+  },
+  "main.0xreviewer.false_cem": {
+   "paper": "0.000",
+   "where": "Table 2"
+  },
+  "main.0xreviewer.coverage": {
+   "paper": "0.917",
+   "where": "Table 2"
+  },
+  "by_benchmark.repoexec.dynapyt.exact": {
+   "paper": "0.042",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.dynapyt.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.dynapyt.coverage": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.dynapyt.exact": {
+   "paper": "0.208",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.dynapyt.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.dynapyt.coverage": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.dynapyt.exact": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.dynapyt.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.dynapyt.coverage": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.scalpel.exact": {
+   "paper": "0.833",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.scalpel.false_cem": {
+   "paper": "0.348",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.scalpel.coverage": {
+   "paper": "0.958",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.scalpel.exact": {
+   "paper": "0.792",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.scalpel.false_cem": {
+   "paper": "0.435",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.scalpel.coverage": {
+   "paper": "0.792",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.scalpel.exact": {
+   "paper": "0.458",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.scalpel.false_cem": {
+   "paper": "1.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.scalpel.coverage": {
+   "paper": "1.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.deepseek_metadata.exact": {
+   "paper": "0.083",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.deepseek_metadata.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.deepseek_metadata.coverage": {
+   "paper": "0.125",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.deepseek_metadata.exact": {
+   "paper": "0.229",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.deepseek_metadata.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.deepseek_metadata.coverage": {
+   "paper": "0.167",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.deepseek_metadata.exact": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.deepseek_metadata.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.deepseek_metadata.coverage": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.deepseek_text.exact": {
+   "paper": "0.500",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.deepseek_text.false_cem": {
+   "paper": "0.391",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.deepseek_text.coverage": {
+   "paper": "0.750",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.deepseek_text.exact": {
+   "paper": "0.479",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.deepseek_text.false_cem": {
+   "paper": "0.739",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.deepseek_text.coverage": {
+   "paper": "0.792",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.deepseek_text.exact": {
+   "paper": "0.292",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.deepseek_text.false_cem": {
+   "paper": "0.731",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.deepseek_text.coverage": {
+   "paper": "0.688",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.deepseek_readonly.exact": {
+   "paper": "0.771",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.deepseek_readonly.false_cem": {
+   "paper": "0.043",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.deepseek_readonly.coverage": {
+   "paper": "1.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.deepseek_readonly.exact": {
+   "paper": "0.375",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.deepseek_readonly.false_cem": {
+   "paper": "0.348",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.deepseek_readonly.coverage": {
+   "paper": "1.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.deepseek_readonly.exact": {
+   "paper": "0.771",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.deepseek_readonly.false_cem": {
+   "paper": "0.038",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.deepseek_readonly.coverage": {
+   "paper": "1.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.codevisionary.exact": {
+   "paper": "0.417",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.codevisionary.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.codevisionary.coverage": {
+   "paper": "0.479",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.codevisionary.exact": {
+   "paper": "0.438",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.codevisionary.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.codevisionary.coverage": {
+   "paper": "0.396",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.codevisionary.exact": {
+   "paper": "0.479",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.codevisionary.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.codevisionary.coverage": {
+   "paper": "0.479",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.cmu.exact": {
+   "paper": "0.333",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.cmu.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.cmu.coverage": {
+   "paper": "0.333",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.cmu.exact": {
+   "paper": "0.354",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.cmu.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.cmu.coverage": {
+   "paper": "0.375",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.cmu.exact": {
+   "paper": "0.750",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.cmu.false_cem": {
+   "paper": "0.038",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.cmu.coverage": {
+   "paper": "0.792",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.agent_as_a_judge.exact": {
+   "paper": "0.542",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.agent_as_a_judge.false_cem": {
+   "paper": "0.174",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.agent_as_a_judge.coverage": {
+   "paper": "0.646",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.agent_as_a_judge.exact": {
+   "paper": "0.562",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.agent_as_a_judge.false_cem": {
+   "paper": "0.130",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.agent_as_a_judge.coverage": {
+   "paper": "0.667",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.agent_as_a_judge.exact": {
+   "paper": "0.625",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.agent_as_a_judge.false_cem": {
+   "paper": "0.077",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.agent_as_a_judge.coverage": {
+   "paper": "0.667",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.official_native.exact": {
+   "paper": "0.958",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.official_native.false_cem": {
+   "paper": "0.087",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.official_native.coverage": {
+   "paper": "1.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.official_native.exact": {
+   "paper": "1.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.official_native.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.official_native.coverage": {
+   "paper": "1.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.0xreviewer.exact": {
+   "paper": "1.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.0xreviewer.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.repoexec.0xreviewer.coverage": {
+   "paper": "0.958",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.0xreviewer.exact": {
+   "paper": "0.875",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.0xreviewer.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.deveval.0xreviewer.coverage": {
+   "paper": "0.792",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.0xreviewer.exact": {
+   "paper": "1.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.0xreviewer.false_cem": {
+   "paper": "0.000",
+   "where": "Table 3"
+  },
+  "by_benchmark.appworld.0xreviewer.coverage": {
+   "paper": "1.000",
+   "where": "Table 3"
+  },
+  "text.correct": {
+   "paper": "138/144",
+   "where": "Section 5.2"
+  },
+  "text.lower_bound_above_baselines": {
+   "paper": "yes",
+   "where": "Section 5.2"
+  },
+  "mcnemar.all_below_1e-7": {
+   "paper": "yes",
+   "where": "Section 5.2"
+  },
+  "text.gap_vs_scalpel": {
+   "paper": "0.264",
+   "where": "Section 5.2; Appendix D, paired tests"
+  },
+  "text.gap_vs_scalpel.ci": {
+   "paper": "0.162-0.371",
+   "where": "Section 5.2; Appendix D, paired tests"
+  },
+  "text.best_baseline.repoexec": {
+   "paper": "0.833",
+   "where": "Section 5.2"
+  },
+  "text.best_baseline.deveval": {
+   "paper": "0.792",
+   "where": "Section 5.2"
+  },
+  "text.best_baseline.appworld": {
+   "paper": "0.771",
+   "where": "Section 5.2"
+  },
+  "text.scalpel_cem_found": {
+   "paper": "72/72",
+   "where": "Section 5.2 (Scalpel detects every CEM)"
+  },
+  "text.scalpel_cem_on_sup": {
+   "paper": "44/60",
+   "where": "Section 5.2"
+  },
+  "text.0xreviewer_sup_on_those": {
+   "paper": "44/44",
+   "where": "Section 5.2"
+  },
+  "text.errors.cem_answered_sup": {
+   "paper": "yes",
+   "where": "Section 5.2"
+  },
+  "text.errors.benchmarks": {
+   "paper": "deveval",
+   "where": "Section 5.2"
+  },
+  "text.static_rung": {
+   "paper": "144/144",
+   "where": "Section 5.2"
+  },
+  "text.dynapyt_traces": {
+   "paper": "13",
+   "where": "Section 5.2"
+  },
+  "text.dynapyt_unfinished": {
+   "paper": "131",
+   "where": "Section 5.2"
+  },
+  "text.dynapyt_traces_all_inc": {
+   "paper": "yes",
+   "where": "Section 5.2"
+  },
+  "text.0xreviewer_on_traces": {
+   "paper": "11/13",
+   "where": "Section 5.2"
+  },
+  "composition.repoexec.claims": {
+   "paper": "48",
+   "where": "Table S2"
+  },
+  "composition.repoexec.clusters": {
+   "paper": "14",
+   "where": "Table S2"
+  },
+  "composition.repoexec.sup": {
+   "paper": "21",
+   "where": "Table S2"
+  },
+  "composition.repoexec.cem": {
+   "paper": "25",
+   "where": "Table S2"
+  },
+  "composition.repoexec.inc": {
+   "paper": "2",
+   "where": "Table S2"
+  },
+  "composition.deveval.claims": {
+   "paper": "48",
+   "where": "Table S2"
+  },
+  "composition.deveval.clusters": {
+   "paper": "32",
+   "where": "Table S2"
+  },
+  "composition.deveval.sup": {
+   "paper": "13",
+   "where": "Table S2"
+  },
+  "composition.deveval.cem": {
+   "paper": "25",
+   "where": "Table S2"
+  },
+  "composition.deveval.inc": {
+   "paper": "10",
+   "where": "Table S2"
+  },
+  "composition.appworld.claims": {
+   "paper": "48",
+   "where": "Table S2"
+  },
+  "composition.appworld.clusters": {
+   "paper": "18",
+   "where": "Table S2"
+  },
+  "composition.appworld.sup": {
+   "paper": "26",
+   "where": "Table S2"
+  },
+  "composition.appworld.cem": {
+   "paper": "22",
+   "where": "Table S2"
+  },
+  "composition.appworld.inc": {
+   "paper": "0",
+   "where": "Table S2"
+  },
+  "composition.total.claims": {
+   "paper": "144",
+   "where": "Table S2"
+  },
+  "composition.total.clusters": {
+   "paper": "64",
+   "where": "Table S2"
+  },
+  "composition.total.sup": {
+   "paper": "60",
+   "where": "Table S2"
+  },
+  "composition.total.cem": {
+   "paper": "72",
+   "where": "Table S2"
+  },
+  "composition.total.inc": {
+   "paper": "12",
+   "where": "Table S2"
+  },
+  "ablation.i.exact": {
+   "paper": "0.875",
+   "where": "Tables 4, S4 and S12 (i)"
+  },
+  "ablation.i.macro_f1": {
+   "paper": "0.611",
+   "where": "Tables 4, S4 and S12 (i)"
+  },
+  "ablation.i.cem_f1": {
+   "paper": "0.880",
+   "where": "Tables 4, S4 and S12 (i)"
+  },
+  "ablation.i.false_cem": {
+   "paper": "0.167",
+   "where": "Tables 4, S4 and S12 (i)"
+  },
+  "ablation.i.coverage": {
+   "paper": "1.000",
+   "where": "Tables 4, S4 and S12 (i)"
+  },
+  "ablation.ii.exact": {
+   "paper": "0.875",
+   "where": "Table S4 (ii)"
+  },
+  "ablation.ii.macro_f1": {
+   "paper": "0.611",
+   "where": "Table S4 (ii)"
+  },
+  "ablation.ii.cem_f1": {
+   "paper": "0.880",
+   "where": "Table S4 (ii)"
+  },
+  "ablation.ii.false_cem": {
+   "paper": "0.167",
+   "where": "Table S4 (ii)"
+  },
+  "ablation.ii.coverage": {
+   "paper": "1.000",
+   "where": "Table S4 (ii)"
+  },
+  "ablation.iii.exact": {
+   "paper": "0.958",
+   "where": "Table S4 (iii)"
+  },
+  "ablation.iii.macro_f1": {
+   "paper": "0.970",
+   "where": "Table S4 (iii)"
+  },
+  "ablation.iii.cem_f1": {
+   "paper": "0.957",
+   "where": "Table S4 (iii)"
+  },
+  "ablation.iii.false_cem": {
+   "paper": "0.000",
+   "where": "Table S4 (iii)"
+  },
+  "ablation.iii.coverage": {
+   "paper": "0.917",
+   "where": "Table S4 (iii)"
+  },
+  "ablation.iv.exact": {
+   "paper": "0.958",
+   "where": "Tables 4 and S4 (iv)"
+  },
+  "ablation.iv.macro_f1": {
+   "paper": "0.970",
+   "where": "Tables 4 and S4 (iv)"
+  },
+  "ablation.iv.cem_f1": {
+   "paper": "0.957",
+   "where": "Tables 4 and S4 (iv)"
+  },
+  "ablation.iv.false_cem": {
+   "paper": "0.000",
+   "where": "Tables 4 and S4 (iv)"
+  },
+  "ablation.iv.coverage": {
+   "paper": "0.917",
+   "where": "Tables 4 and S4 (iv)"
+  },
+  "ablation.v.exact": {
+   "paper": "0.958",
+   "where": "Tables 4 and S4 (v), quorum swept"
+  },
+  "ablation.v.macro_f1": {
+   "paper": "0.970",
+   "where": "Tables 4 and S4 (v), quorum swept"
+  },
+  "ablation.v.cem_f1": {
+   "paper": "0.957",
+   "where": "Tables 4 and S4 (v), quorum swept"
+  },
+  "ablation.v.false_cem": {
+   "paper": "0.000",
+   "where": "Tables 4 and S4 (v), quorum swept"
+  },
+  "ablation.v.coverage": {
+   "paper": "0.917",
+   "where": "Tables 4 and S4 (v), quorum swept"
+  },
+  "ablation.i.repoexec.exact": {
+   "paper": "0.958",
+   "where": "Table S4 (i) RepoExec"
+  },
+  "ablation.i.repoexec.macro_f1": {
+   "paper": "0.654",
+   "where": "Table S4 (i) RepoExec"
+  },
+  "ablation.i.repoexec.cem_f1": {
+   "paper": "0.962",
+   "where": "Table S4 (i) RepoExec"
+  },
+  "ablation.i.repoexec.false_cem": {
+   "paper": "0.087",
+   "where": "Table S4 (i) RepoExec"
+  },
+  "ablation.i.repoexec.coverage": {
+   "paper": "1.000",
+   "where": "Table S4 (i) RepoExec"
+  },
+  "ablation.i.deveval.exact": {
+   "paper": "0.667",
+   "where": "Table S4 (i) DevEval"
+  },
+  "ablation.i.deveval.macro_f1": {
+   "paper": "0.505",
+   "where": "Table S4 (i) DevEval"
+  },
+  "ablation.i.deveval.cem_f1": {
+   "paper": "0.704",
+   "where": "Table S4 (i) DevEval"
+  },
+  "ablation.i.deveval.false_cem": {
+   "paper": "0.435",
+   "where": "Table S4 (i) DevEval"
+  },
+  "ablation.i.deveval.coverage": {
+   "paper": "1.000",
+   "where": "Table S4 (i) DevEval"
+  },
+  "ablation.i.appworld.exact": {
+   "paper": "1.000",
+   "where": "Table S4 (i) AppWorld"
+  },
+  "ablation.i.appworld.macro_f1": {
+   "paper": "1.000",
+   "where": "Table S4 (i) AppWorld"
+  },
+  "ablation.i.appworld.cem_f1": {
+   "paper": "1.000",
+   "where": "Table S4 (i) AppWorld"
+  },
+  "ablation.i.appworld.false_cem": {
+   "paper": "0.000",
+   "where": "Table S4 (i) AppWorld"
+  },
+  "ablation.i.appworld.coverage": {
+   "paper": "1.000",
+   "where": "Table S4 (i) AppWorld"
+  },
+  "ablation.delta.exact": {
+   "paper": "+0.083",
+   "where": "Table S4, (iv) - (i)"
+  },
+  "ablation.delta.macro_f1": {
+   "paper": "+0.359",
+   "where": "Table S4, (iv) - (i)"
+  },
+  "ablation.delta.cem_f1": {
+   "paper": "+0.077",
+   "where": "Table S4, (iv) - (i)"
+  },
+  "ablation.delta.false_cem": {
+   "paper": "-0.167",
+   "where": "Table S4, (iv) - (i)"
+  },
+  "ablation.delta.coverage": {
+   "paper": "-0.083",
+   "where": "Table S4, (iv) - (i)"
+  },
+  "ablation.i.answered": {
+   "paper": "144",
+   "where": "Table S12 (0xReviewer w/o ECG, Ans.)"
+  },
+  "ablation.v.quorums": {
+   "paper": "12",
+   "where": "Section 5.3; Table S4 caption"
+  },
+  "ablation.v.metrics_constant": {
+   "paper": "yes",
+   "where": "Section 5.3; Table S4 caption"
+  },
+  "ablation.gate_declines": {
+   "paper": "12",
+   "where": "Section 5.3"
+  },
+  "ablation.gate_declines_are_gold_inc": {
+   "paper": "yes",
+   "where": "Appendix C, label composition"
+  },
+  "ablation.gate_declines.repoexec": {
+   "paper": "2",
+   "where": "Appendix C, label composition"
+  },
+  "ablation.gate_declines.deveval": {
+   "paper": "10",
+   "where": "Appendix C, label composition"
+  },
+  "ablation.gate_declines.appworld": {
+   "paper": "0",
+   "where": "Appendix C, label composition"
+  },
+  "seeds.exact_low": {
+   "paper": "0.918-0.921",
+   "where": "Appendix D, seed sensitivity"
+  },
+  "seeds.exact_high": {
+   "paper": "0.987",
+   "where": "Appendix D, seed sensitivity"
+  },
+  "seeds.gap_low": {
+   "paper": "0.159-0.163",
+   "where": "Appendix D, seed sensitivity"
+  },
+  "mcnemar.dynapyt.ours_only": {
+   "paper": "126",
+   "where": "Table S5"
+  },
+  "mcnemar.dynapyt.other_only": {
+   "paper": "0",
+   "where": "Table S5"
+  },
+  "mcnemar.dynapyt.p": {
+   "paper": "2.35e-38",
+   "where": "Table S5"
+  },
+  "mcnemar.scalpel.ours_only": {
+   "paper": "44",
+   "where": "Table S5"
+  },
+  "mcnemar.scalpel.other_only": {
+   "paper": "6",
+   "where": "Table S5"
+  },
+  "mcnemar.scalpel.p": {
+   "paper": "3.24e-08",
+   "where": "Table S5"
+  },
+  "mcnemar.deepseek_metadata.ours_only": {
+   "paper": "123",
+   "where": "Table S5"
+  },
+  "mcnemar.deepseek_metadata.other_only": {
+   "paper": "0",
+   "where": "Table S5"
+  },
+  "mcnemar.deepseek_metadata.p": {
+   "paper": "1.88e-37",
+   "where": "Table S5"
+  },
+  "mcnemar.deepseek_text.ours_only": {
+   "paper": "82",
+   "where": "Table S5"
+  },
+  "mcnemar.deepseek_text.other_only": {
+   "paper": "5",
+   "where": "Table S5"
+  },
+  "mcnemar.deepseek_text.p": {
+   "paper": "5.08e-19",
+   "where": "Table S5"
+  },
+  "mcnemar.deepseek_readonly.ours_only": {
+   "paper": "46",
+   "where": "Table S5"
+  },
+  "mcnemar.deepseek_readonly.other_only": {
+   "paper": "0",
+   "where": "Table S5"
+  },
+  "mcnemar.deepseek_readonly.p": {
+   "paper": "2.84e-14",
+   "where": "Table S5"
+  },
+  "mcnemar.codevisionary.ours_only": {
+   "paper": "74",
+   "where": "Table S5"
+  },
+  "mcnemar.codevisionary.other_only": {
+   "paper": "0",
+   "where": "Table S5"
+  },
+  "mcnemar.codevisionary.p": {
+   "paper": "1.06e-22",
+   "where": "Table S5"
+  },
+  "mcnemar.cmu.ours_only": {
+   "paper": "69",
+   "where": "Table S5"
+  },
+  "mcnemar.cmu.other_only": {
+   "paper": "0",
+   "where": "Table S5"
+  },
+  "mcnemar.cmu.p": {
+   "paper": "3.39e-21",
+   "where": "Table S5"
+  },
+  "mcnemar.agent_as_a_judge.ours_only": {
+   "paper": "55",
+   "where": "Table S5"
+  },
+  "mcnemar.agent_as_a_judge.other_only": {
+   "paper": "0",
+   "where": "Table S5"
+  },
+  "mcnemar.agent_as_a_judge.p": {
+   "paper": "5.55e-17",
+   "where": "Table S5"
+  },
+  "mcnemar.official_native.ours_only": {
+   "paper": "44",
+   "where": "Table S5"
+  },
+  "mcnemar.official_native.other_only": {
+   "paper": "0",
+   "where": "Table S5"
+  },
+  "mcnemar.official_native.p": {
+   "paper": "1.14e-13",
+   "where": "Table S5"
+  },
+  "embedding.pca_two_component_variance": {
+   "paper": "49.5%",
+   "where": "Figure S4(a) caption"
+  }
+ },
+ "native": {
+  "native.repoexec.dir_all_functions": {
+   "paper": "0.480",
+   "where": "Table S6, DIR official-contained"
+  },
+  "native.repoexec.dir_non_contained": {
+   "paper": "0.494",
+   "where": "Table S6, DIR default setting"
+  },
+  "native.deveval.recall_at_1": {
+   "paper": "0.708",
+   "where": "Table S6, Recall@1"
+  },
+  "native.deveval.recall_at_3": {
+   "paper": "0.715",
+   "where": "Table S6, Recall@3"
+  },
+  "native.deveval.recall_at_5": {
+   "paper": "0.725",
+   "where": "Table S6, Recall@5"
+  },
+  "native.deveval.recall_at_10": {
+   "paper": "0.737",
+   "where": "Table S6, Recall@10"
+  },
+  "native.appworld.task_success": {
+   "paper": "0.438",
+   "where": "Table S6, native task success"
+  },
+  "native.appworld.required_api_and_success": {
+   "paper": "0.312",
+   "where": "Table S6, required API + native success"
+  },
+  "official_native.repoexec.decided": {
+   "paper": "48/48",
+   "where": "Table S14"
+  },
+  "official_native.repoexec.correct": {
+   "paper": "46",
+   "where": "Table S14; Section 5.1"
+  },
+  "official_native.deveval.decided": {
+   "paper": "0/48",
+   "where": "Table S14"
+  },
+  "official_native.appworld.decided": {
+   "paper": "48/48",
+   "where": "Table S14"
+  },
+  "official_native.appworld.correct": {
+   "paper": "48",
+   "where": "Table S14; Section 5.1"
+  },
+  "official_native.total.decided": {
+   "paper": "96/144",
+   "where": "Table S14"
+  },
+  "official_native.total.correct": {
+   "paper": "94",
+   "where": "Table S14; Section 5.1"
+  },
+  "r2e.repoexec.conclusive": {
+   "paper": "19/48",
+   "where": "Section 5.1"
+  },
+  "r2e.repoexec.agreement": {
+   "paper": "0.842",
+   "where": "Section 5.1"
+  }
+ },
+ "final151": {
+  "final151.table.router.rater_a": {
+   "paper": "0.178",
+   "where": "Table 5"
+  },
+  "final151.table.router.rater_b": {
+   "paper": "0.129",
+   "where": "Table 5"
+  },
+  "final151.table.router.adjudicated": {
+   "paper": "0.139",
+   "where": "Table 5"
+  },
+  "final151.table.router.ci": {
+   "paper": "0.084-0.219",
+   "where": "Table 5"
+  },
+  "final151.table.router.macro_f1": {
+   "paper": "0.102",
+   "where": "Table 5"
+  },
+  "final151.table.router.false_cem": {
+   "paper": "0.000",
+   "where": "Table 5"
+  },
+  "final151.table.router.coverage": {
+   "paper": "0.248",
+   "where": "Table 5"
+  },
+  "final151.table.cmu.rater_a": {
+   "paper": "0.178",
+   "where": "Table 5"
+  },
+  "final151.table.cmu.rater_b": {
+   "paper": "0.178",
+   "where": "Table 5"
+  },
+  "final151.table.cmu.adjudicated": {
+   "paper": "0.178",
+   "where": "Table 5"
+  },
+  "final151.table.cmu.ci": {
+   "paper": "0.116-0.264",
+   "where": "Table 5"
+  },
+  "final151.table.cmu.macro_f1": {
+   "paper": "0.161",
+   "where": "Table 5"
+  },
+  "final151.table.cmu.false_cem": {
+   "paper": "0.153",
+   "where": "Table 5"
+  },
+  "final151.table.cmu.coverage": {
+   "paper": "0.426",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_readonly.rater_a": {
+   "paper": "0.347",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_readonly.rater_b": {
+   "paper": "0.238",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_readonly.adjudicated": {
+   "paper": "0.248",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_readonly.ci": {
+   "paper": "0.174-0.340",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_readonly.macro_f1": {
+   "paper": "0.303",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_readonly.false_cem": {
+   "paper": "0.622",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_readonly.coverage": {
+   "paper": "0.990",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_text.rater_a": {
+   "paper": "0.327",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_text.rater_b": {
+   "paper": "0.238",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_text.adjudicated": {
+   "paper": "0.257",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_text.ci": {
+   "paper": "0.182-0.350",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_text.macro_f1": {
+   "paper": "0.161",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_text.false_cem": {
+   "paper": "0.398",
+   "where": "Table 5"
+  },
+  "final151.table.deepseek_text.coverage": {
+   "paper": "0.782",
+   "where": "Table 5"
+  },
+  "final151.table.codevisionary.rater_a": {
+   "paper": "0.386",
+   "where": "Table 5"
+  },
+  "final151.table.codevisionary.rater_b": {
+   "paper": "0.366",
+   "where": "Table 5"
+  },
+  "final151.table.codevisionary.adjudicated": {
+   "paper": "0.376",
+   "where": "Table 5"
+  },
+  "final151.table.codevisionary.ci": {
+   "paper": "0.288-0.474",
+   "where": "Table 5"
+  },
+  "final151.table.codevisionary.macro_f1": {
+   "paper": "0.231",
+   "where": "Table 5"
+  },
+  "final151.table.codevisionary.false_cem": {
+   "paper": "0.000",
+   "where": "Table 5"
+  },
+  "final151.table.codevisionary.coverage": {
+   "paper": "0.495",
+   "where": "Table 5"
+  },
+  "final151.table.agent_as_a_judge.rater_a": {
+   "paper": "0.376",
+   "where": "Table 5"
+  },
+  "final151.table.agent_as_a_judge.rater_b": {
+   "paper": "0.386",
+   "where": "Table 5"
+  },
+  "final151.table.agent_as_a_judge.adjudicated": {
+   "paper": "0.396",
+   "where": "Table 5"
+  },
+  "final151.table.agent_as_a_judge.ci": {
+   "paper": "0.306-0.494",
+   "where": "Table 5"
+  },
+  "final151.table.agent_as_a_judge.macro_f1": {
+   "paper": "0.310",
+   "where": "Table 5"
+  },
+  "final151.table.agent_as_a_judge.false_cem": {
+   "paper": "0.418",
+   "where": "Table 5"
+  },
+  "final151.table.agent_as_a_judge.coverage": {
+   "paper": "0.822",
+   "where": "Table 5"
+  },
+  "final151.table.always_sup.rater_a": {
+   "paper": "0.772",
+   "where": "Table 5"
+  },
+  "final151.table.always_sup.rater_b": {
+   "paper": "0.495",
+   "where": "Table 5"
+  },
+  "final151.table.always_sup.adjudicated": {
+   "paper": "0.535",
+   "where": "Table 5"
+  },
+  "final151.table.always_sup.ci": {
+   "paper": "0.438-0.629",
+   "where": "Table 5"
+  },
+  "final151.table.always_sup.macro_f1": {
+   "paper": "0.174",
+   "where": "Table 5"
+  },
+  "final151.table.always_sup.false_cem": {
+   "paper": "0.000",
+   "where": "Table 5"
+  },
+  "final151.table.always_sup.coverage": {
+   "paper": "1.000",
+   "where": "Table 5"
+  },
+  "final151.table.0xreviewer.rater_a": {
+   "paper": "0.545",
+   "where": "Table 5"
+  },
+  "final151.table.0xreviewer.rater_b": {
+   "paper": "0.644",
+   "where": "Table 5"
+  },
+  "final151.table.0xreviewer.adjudicated": {
+   "paper": "0.634",
+   "where": "Table 5"
+  },
+  "final151.table.0xreviewer.ci": {
+   "paper": "0.536-0.721",
+   "where": "Table 5"
+  },
+  "final151.table.0xreviewer.macro_f1": {
+   "paper": "0.433",
+   "where": "Table 5"
+  },
+  "final151.table.0xreviewer.false_cem": {
+   "paper": "0.061",
+   "where": "Table 5"
+  },
+  "final151.table.0xreviewer.coverage": {
+   "paper": "0.911",
+   "where": "Table 5"
+  },
+  "final151.labels.rater_a.exact": {
+   "paper": "0.545",
+   "where": "Table S8"
+  },
+  "final151.labels.rater_a.macro_f1": {
+   "paper": "0.350",
+   "where": "Table S8"
+  },
+  "final151.labels.rater_a.coverage": {
+   "paper": "0.911",
+   "where": "Table S8"
+  },
+  "final151.labels.rater_a.cem_f1": {
+   "paper": "0.182",
+   "where": "Table S8"
+  },
+  "final151.labels.rater_a.false_cem": {
+   "paper": "0.062",
+   "where": "Table S8"
+  },
+  "final151.labels.rater_a.highest_macro_f1": {
+   "paper": "0xreviewer",
+   "where": "Section 5.4"
+  },
+  "final151.labels.rater_b.exact": {
+   "paper": "0.644",
+   "where": "Table S8"
+  },
+  "final151.labels.rater_b.macro_f1": {
+   "paper": "0.440",
+   "where": "Table S8"
+  },
+  "final151.labels.rater_b.coverage": {
+   "paper": "0.911",
+   "where": "Table S8"
+  },
+  "final151.labels.rater_b.cem_f1": {
+   "paper": "0.200",
+   "where": "Table S8"
+  },
+  "final151.labels.rater_b.false_cem": {
+   "paper": "0.061",
+   "where": "Table S8"
+  },
+  "final151.labels.rater_b.highest_macro_f1": {
+   "paper": "0xreviewer",
+   "where": "Section 5.4"
+  },
+  "final151.labels.adjudicated.exact": {
+   "paper": "0.634",
+   "where": "Table S8"
+  },
+  "final151.labels.adjudicated.macro_f1": {
+   "paper": "0.433",
+   "where": "Table S8"
+  },
+  "final151.labels.adjudicated.coverage": {
+   "paper": "0.911",
+   "where": "Table S8"
+  },
+  "final151.labels.adjudicated.cem_f1": {
+   "paper": "0.200",
+   "where": "Table S8"
+  },
+  "final151.labels.adjudicated.false_cem": {
+   "paper": "0.061",
+   "where": "Table S8"
+  },
+  "final151.labels.adjudicated.highest_macro_f1": {
+   "paper": "0xreviewer",
+   "where": "Section 5.4"
+  },
+  "final151.checkers.scalpel.resolved": {
+   "paper": "1/151",
+   "where": "Section 5.4"
+  },
+  "final151.checkers.dynapyt.resolved": {
+   "paper": "0/151",
+   "where": "Section 5.4"
+  },
+  "final151.p.constant_vs_0xreviewer.accuracy": {
+   "paper": "0.154",
+   "where": "Section 5.4"
+  },
+  "final151.p.constant_vs_0xreviewer.all": {
+   "paper": "0.795",
+   "where": "Section 5.4"
+  },
+  "final151.constant_beats_others_below_0.03": {
+   "paper": "yes",
+   "where": "Section 5.4"
+  },
+  "final151.mismatch.accuracy.recall_wilson": {
+   "paper": "0.06-0.79",
+   "where": "Section 5.4; Table S8 caption"
+  },
+  "final151.mismatch.missed_only_as_part_or_inc": {
+   "paper": "yes",
+   "where": "Section 5.4"
+  },
+  "final151.referral.non_sup": {
+   "paper": "49/101",
+   "where": "Section 5.4"
+  },
+  "final151.cem_labels_in_accuracy_cohort": {
+   "paper": "3",
+   "where": "Section 5.4"
+  },
+  "final151.mismatch.accuracy.claims": {
+   "paper": "101",
+   "where": "Table S15; Section 5.4"
+  },
+  "final151.mismatch.accuracy.gold_cem": {
+   "paper": "3",
+   "where": "Table S15; Section 5.4"
+  },
+  "final151.mismatch.accuracy.predicted_cem": {
+   "paper": "7",
+   "where": "Table S15; Section 5.4"
+  },
+  "final151.mismatch.accuracy.hit": {
+   "paper": "1",
+   "where": "Table S15; Section 5.4"
+  },
+  "final151.mismatch.accuracy.precision": {
+   "paper": "1/7",
+   "where": "Table S15; Section 5.4"
+  },
+  "final151.mismatch.accuracy.recall": {
+   "paper": "1/3",
+   "where": "Table S15; Section 5.4"
+  },
+  "final151.mismatch.accuracy.false_cem": {
+   "paper": "6/98",
+   "where": "Table S15; Section 5.4"
+  },
+  "final151.mismatch.all.claims": {
+   "paper": "151",
+   "where": "Table S15; Section 5.4"
+  },
+  "final151.mismatch.all.gold_cem": {
+   "paper": "4",
+   "where": "Table S15; Section 5.4"
+  },
+  "final151.mismatch.all.predicted_cem": {
+   "paper": "10",
+   "where": "Table S15; Section 5.4"
+  },
+  "final151.mismatch.all.hit": {
+   "paper": "1",
+   "where": "Table S15; Section 5.4"
+  },
+  "final151.mismatch.all.precision": {
+   "paper": "1/10",
+   "where": "Table S15; Section 5.4"
+  },
+  "final151.mismatch.all.recall": {
+   "paper": "1/4",
+   "where": "Table S15; Section 5.4"
+  },
+  "final151.mismatch.all.false_cem": {
+   "paper": "9/147",
+   "where": "Table S15; Section 5.4"
+  },
+  "agreement.observed": {
+   "paper": "0.728",
+   "where": "Section 5.4; Table S7"
+  },
+  "agreement.kappa": {
+   "paper": "0.489",
+   "where": "Section 5.4; Table S7"
+  },
+  "agreement.disagreements": {
+   "paper": "41",
+   "where": "Appendix E, annotators"
+  },
+  "agreement.consensus_cem": {
+   "paper": "3",
+   "where": "Section 5.4"
+  },
+  "agreement.counts.rater_a.sup": {
+   "paper": "115",
+   "where": "Section 5.4"
+  },
+  "agreement.counts.rater_a.cem": {
+   "paper": "4",
+   "where": "Section 5.4"
+  },
+  "agreement.counts.rater_b.cem": {
+   "paper": "4",
+   "where": "Section 5.4"
+  },
+  "agreement.counts.adjudicated.sup": {
+   "paper": "85",
+   "where": "Table S7; Section 5.1"
+  },
+  "agreement.counts.adjudicated.cem": {
+   "paper": "4",
+   "where": "Table S7; Section 5.1"
+  },
+  "agreement.counts.adjudicated.part": {
+   "paper": "57",
+   "where": "Table S7; Section 5.1"
+  },
+  "agreement.counts.adjudicated.inc": {
+   "paper": "5",
+   "where": "Table S7; Section 5.1"
+  },
+  "agreement.positive.sup": {
+   "paper": "0.798",
+   "where": "Table S7"
+  },
+  "agreement.positive.cem": {
+   "paper": "0.750",
+   "where": "Table S7"
+  },
+  "agreement.positive.part": {
+   "paper": "0.556",
+   "where": "Table S7"
+  },
+  "agreement.positive.inc": {
+   "paper": "0.909",
+   "where": "Table S7"
+  },
+  "agreement.adjudicated_cem_share": {
+   "paper": "2.6%",
+   "where": "Section 5.1"
+  },
+  "agreement.wired_at_least_partly": {
+   "paper": "142/151",
+   "where": "Section 5.4"
+  }
+ },
+ "camera_ready": {
+  "inert.v2.shape.reachable_call.static": {
+   "paper": "3",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.reachable_call.trajectory": {
+   "paper": "3",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.import_without_call.static": {
+   "paper": "3",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.import_without_call.trajectory": {
+   "paper": "3",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.unused_function_same_file.static": {
+   "paper": "0",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.unused_function_same_file.trajectory": {
+   "paper": "3",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.unused_other_module.static": {
+   "paper": "0",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.unused_other_module.trajectory": {
+   "paper": "3",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.dead_branch.static": {
+   "paper": "0",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.dead_branch.trajectory": {
+   "paper": "3",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.mock_client_build_time.static": {
+   "paper": "0",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.mock_client_build_time.trajectory": {
+   "paper": "3",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.discarded_output.static": {
+   "paper": "3",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.discarded_output.trajectory": {
+   "paper": "3",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.missing_anchor.static": {
+   "paper": "3",
+   "where": "Table S11"
+  },
+  "inert.v2.shape.missing_anchor.trajectory": {
+   "paper": "3",
+   "where": "Table S11"
+  },
+  "inert.v2.static.correct": {
+   "paper": "12/24",
+   "where": "Table S11; Section 5.2"
+  },
+  "inert.v2.static.cem_found": {
+   "paper": "3/15",
+   "where": "Table S11"
+  },
+  "inert.v2.static.false_cem": {
+   "paper": "0/9",
+   "where": "Table S11; Section 5.2"
+  },
+  "inert.v2.trajectory.correct": {
+   "paper": "24/24",
+   "where": "Table S11; Section 5.2"
+  },
+  "inert.v2.trajectory.cem_found": {
+   "paper": "15/15",
+   "where": "Table S11"
+  },
+  "inert.v2.trajectory.false_cem": {
+   "paper": "0/9",
+   "where": "Table S11; Section 5.2"
+  },
+  "inert.v2.missing_anchor_cem_without_gate": {
+   "paper": "3/3",
+   "where": "Appendix J, inert dependencies"
+  },
+  "inert.v1.trajectory.correct": {
+   "paper": "18/24",
+   "where": "Appendix J, first protocol"
+  },
+  "inert.v1.calling_cases_inc": {
+   "paper": "6/6",
+   "where": "Appendix J, first protocol"
+  },
+  "inert.v1.static.correct": {
+   "paper": "12/24",
+   "where": "Appendix J, first protocol"
+  },
+  "inert.v1.static.cem_found": {
+   "paper": "3/15",
+   "where": "Appendix J, first protocol"
+  },
+  "inert.v1.static.false_cem": {
+   "paper": "0/9",
+   "where": "Appendix J, first protocol"
+  },
+  "inert.v1.trajectory.false_cem": {
+   "paper": "0/9",
+   "where": "Appendix J, first protocol"
+  },
+  "scalpel_ecg.scalpel_original.exact": {
+   "paper": "0.694",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.scalpel_original.macro_f1": {
+   "paper": "0.729",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.scalpel_original.cem_f1": {
+   "paper": "0.766",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.scalpel_original.false_cem": {
+   "paper": "0.611",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.scalpel_original.answered": {
+   "paper": "132",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.scalpel_plus_ecg_unresolved_abstention.exact": {
+   "paper": "0.271",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.scalpel_plus_ecg_unresolved_abstention.macro_f1": {
+   "paper": "0.291",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.scalpel_plus_ecg_unresolved_abstention.cem_f1": {
+   "paper": "0.265",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.scalpel_plus_ecg_unresolved_abstention.false_cem": {
+   "paper": "0.000",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.scalpel_plus_ecg_unresolved_abstention.answered": {
+   "paper": "27",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.0xreviewer_original.exact": {
+   "paper": "0.958",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.0xreviewer_original.macro_f1": {
+   "paper": "0.970",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.0xreviewer_original.cem_f1": {
+   "paper": "0.957",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.0xreviewer_original.false_cem": {
+   "paper": "0.000",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.0xreviewer_original.answered": {
+   "paper": "132",
+   "where": "Table S12"
+  },
+  "scalpel_ecg.parse_bind_only_unchanged": {
+   "paper": "yes",
+   "where": "Appendix J, Scalpel + ECG"
+  },
+  "scalpel_ecg.false_cem_removed": {
+   "paper": "44",
+   "where": "Section 5.3; Appendix J"
+  },
+  "scalpel_ecg.true_cem_withdrawn": {
+   "paper": "61",
+   "where": "Appendix J, Scalpel + ECG"
+  },
+  "scalpel_ecg.answered_sup": {
+   "paper": "16",
+   "where": "Appendix J, Scalpel + ECG"
+  },
+  "scalpel_ecg.answered_cem": {
+   "paper": "11",
+   "where": "Appendix J, Scalpel + ECG"
+  },
+  "runtime.0xreviewer.p50": {
+   "paper": "0.017",
+   "where": "Table S13"
+  },
+  "runtime.0xreviewer.p95": {
+   "paper": "0.027",
+   "where": "Table S13"
+  },
+  "runtime.0xreviewer.total": {
+   "paper": "4.0",
+   "where": "Table S13"
+  },
+  "runtime.cmu.p50": {
+   "paper": "7.08",
+   "where": "Table S13"
+  },
+  "runtime.cmu.p95": {
+   "paper": "8.81",
+   "where": "Table S13"
+  },
+  "runtime.cmu.total": {
+   "paper": "1008",
+   "where": "Table S13"
+  },
+  "runtime.agent_as_a_judge.p50": {
+   "paper": "10.41",
+   "where": "Table S13"
+  },
+  "runtime.agent_as_a_judge.p95": {
+   "paper": "13.29",
+   "where": "Table S13"
+  },
+  "runtime.agent_as_a_judge.total": {
+   "paper": "1533",
+   "where": "Table S13"
+  },
+  "runtime.codevisionary.p50": {
+   "paper": "17.36",
+   "where": "Table S13"
+  },
+  "runtime.codevisionary.p95": {
+   "paper": "21.87",
+   "where": "Table S13"
+  },
+  "runtime.codevisionary.total": {
+   "paper": "2534",
+   "where": "Table S13"
+  }
+ },
+ "mechanism": {
+  "demo.fixtures": {
+   "paper": "8",
+   "where": "Appendix G, offline demonstration"
+  },
+  "demo.base_correct": {
+   "paper": "6/8",
+   "where": "Appendix G, offline demonstration"
+  },
+  "demo.combined_correct": {
+   "paper": "8/8",
+   "where": "Appendix G, offline demonstration"
+  },
+  "demo.new_false_cem": {
+   "paper": "0",
+   "where": "Appendix G, offline demonstration"
+  },
+  "demo.overbroad_probe_rejected": {
+   "paper": "yes",
+   "where": "Appendix G; Table S9"
+  },
+  "demo.dynamic.hardcoded_output": {
+   "paper": "sup",
+   "where": "Appendix F, adversarial harness"
+  },
+  "gate_swap.arms": {
+   "paper": "3",
+   "where": "Appendix F, acceptance-gate check"
+  },
+  "gate_swap.arms_tie": {
+   "paper": "yes",
+   "where": "Appendices F and I"
+  },
+  "gate_swap.execution.f1": {
+   "paper": "1.000",
+   "where": "Appendix F, acceptance-gate check"
+  },
+  "gate_swap.execution.coverage": {
+   "paper": "1.000",
+   "where": "Appendix F, acceptance-gate check"
+  },
+  "gate_swap.execution.false_cem": {
+   "paper": "0.000",
+   "where": "Appendix F, acceptance-gate check"
+  },
+  "gate_swap.non_execution_deterministic.f1": {
+   "paper": "1.000",
+   "where": "Appendix F, acceptance-gate check"
+  },
+  "gate_swap.non_execution_deterministic.coverage": {
+   "paper": "1.000",
+   "where": "Appendix F, acceptance-gate check"
+  },
+  "gate_swap.non_execution_deterministic.false_cem": {
+   "paper": "0.000",
+   "where": "Appendix F, acceptance-gate check"
+  },
+  "gate_swap.calibrated_llm.f1": {
+   "paper": "1.000",
+   "where": "Appendix F, acceptance-gate check"
+  },
+  "gate_swap.calibrated_llm.coverage": {
+   "paper": "1.000",
+   "where": "Appendix F, acceptance-gate check"
+  },
+  "gate_swap.calibrated_llm.false_cem": {
+   "paper": "0.000",
+   "where": "Appendix F, acceptance-gate check"
+  }
+ }
+}

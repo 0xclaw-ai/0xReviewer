@@ -1,0 +1,44 @@
+{
+  "analysis_hashes_verified": 144,
+  "candidate_hashes_verified": 144,
+  "evidence_audit_sha256": "61e50e86c55257362012524d1c107a90bd008f3680dc97e61f02a3bd380bef10",
+  "experiment": "E1: Scalpel with matched ECG and conservative abstention",
+  "gold_loaded": false,
+  "inputs_sha256": "4b1dba36b923f4b66803341e49a6b2c98cc69932037630be7443c3dbc987404c",
+  "model_calls": 0,
+  "n": 144,
+  "post_hoc": true,
+  "prediction_files": {
+    "0xreviewer_original": "92bd3bba9f5dd7c45d352fe67455e2fef7c29e9c60cc27c2c203c60804697cec",
+    "scalpel_original": "f262581dac26c6a3c9f20c29fc917af89d363d61fc0cb74587c80fd2d3eab2bf",
+    "scalpel_plus_ecg": "8cdbf3801213c8ec89d13177cfebe727351da9ab4e8c7e9834bf4d9cb92d6a0e",
+    "scalpel_plus_ecg_unresolved_abstention": "e88d89953c98bb236001a521a4f5969a5481b1b42b4ba26bbb552a4a684a9f1a"
+  },
+  "prediction_seconds": 1.371834400051739,
+  "protocol_sha256": "02f0aba1360fe9aa589ff03fccd77cd0fc113f7a2d6aa229baa5a2a1c51383ee",
+  "receipt_sha256": "1041c3a80420d0501562248404b889bc857a68fa3ac1c8f1bd063c8ba4d7689b",
+  "sealed_at_utc": "2026-10-29T11:46:40.945033+00:00",
+  "status": "predictions_complete_unscored",
+  "verdict_counts": {
+    "0xreviewer_original": {
+      "cem": 66,
+      "inc": 12,
+      "sup": 66
+    },
+    "scalpel_original": {
+      "cem": 116,
+      "inc": 12,
+      "sup": 16
+    },
+    "scalpel_plus_ecg": {
+      "cem": 116,
+      "inc": 12,
+      "sup": 16
+    },
+    "scalpel_plus_ecg_unresolved_abstention": {
+      "cem": 11,
+      "inc": 117,
+      "sup": 16
+    }
+  }
+}
