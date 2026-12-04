@@ -10,13 +10,12 @@
 <hr>
 
 <p align="center">
-  <a href="#citation"><img src="https://img.shields.io/badge/Paper-AAAI%202027-7c3aed" alt="Paper: AAAI 2027" /></a>
+  <img src="https://img.shields.io/badge/Paper-AAAI%202027-7c3aed" alt="Paper: AAAI 2027" />
   <a href="https://python.org"><img src="https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white" alt="Python: 3.13" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e" alt="License: MIT" /></a>
   <a href="docs/REPRODUCE.md"><img src="https://img.shields.io/badge/Paper%20numbers-478%2F478%20reproduced-0ea5e9" alt="Paper numbers: 478/478 reproduced" /></a>
 </p>
 <p align="center">
-  <a href="#citation">📚 BibTeX</a> ·
   <a href="docs/REPRODUCE.md">🔁 Reproduce</a> ·
   <a href="docs/DATA_CARD.md">🗂️ Data card</a> ·
   <a href="assets/teaser.pdf">🖼️ Overview figure</a>
@@ -122,18 +121,8 @@ their source. See the [data card](docs/DATA_CARD.md).
 
 ## Citation
 
-If you find our work useful, please cite:
-
-```bibtex
-@inproceedings{zhou20270xreviewer,
-  title={0xReviewer: Invocation-Grounded Review of Claim Execution Mismatch},
-  author={Zhou, Yu and Dou, Xinyuan and Pang, Wei and Song, Junhao},
-  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
-  year={2027}
-}
-```
-
-and the work it continues:
+A BibTeX entry for 0xReviewer will be added once the paper is publicly available. 0xReviewer
+continues 0xClaw:
 
 ```bibtex
 @inproceedings{zhou20260xclaw,
