@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#473a60">
+<title>0xReviewer: Invocation-Grounded Review of Claim Execution Mismatch</title>
+<meta name="description" content="0xReviewer checks one claimed dependency at a time, recovers the target code region, and reports a mismatch only once that region is complete. AAAI 2027.">
+<link rel="canonical" href="https://0xclaw-ai.github.io/0xReviewer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0xReviewer">
+<meta property="og:url" content="https://0xclaw-ai.github.io/0xReviewer/">
+<meta property="og:title" content="0xReviewer: Invocation-Grounded Review of Claim Execution Mismatch">
+<meta property="og:description" content="0xReviewer checks one claimed dependency at a time, recovers the target code region, and reports a mismatch only once that region is complete. AAAI 2027.">
+<meta property="og:image" content="https://0xclaw-ai.github.io/0xReviewer/static/img/teaser.png">
+<meta property="og:image:alt" content="Existing review compared with invocation-grounded review by 0xReviewer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="0xReviewer: Invocation-Grounded Review of Claim Execution Mismatch">
+<meta name="twitter:description" content="0xReviewer checks one claimed dependency at a time, recovers the target code region, and reports a mismatch only once that region is complete. AAAI 2027.">
+<meta name="twitter:image" content="https://0xclaw-ai.github.io/0xReviewer/static/img/teaser.png">
+<link rel="icon" href="static/img/0xreviewer_logo.png" type="image/png">
+<link rel="stylesheet" href="static/site.css">
+<script src="static/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header frame">
+  <a class="brand" href="https://github.com/0xclaw-ai/0xReviewer" aria-label="0xReviewer GitHub repository">
+    <img src="static/img/0xreviewer_logo.png" alt="" width="360" height="360">
+    <span class="brand-word lettering"><span class="shade" aria-hidden="true">0xReviewer</span><span class="face">0xReviewer</span></span>
+  </a>
+  <nav aria-label="Main navigation">
+    <a href="#abstract">Abstract</a>
+    <a href="#method">Method</a>
+    <a href="#results">Results</a>
+    <a href="#resources">Resources</a>
+    <a href="https://github.com/0xclaw-ai/0xReviewer"><svg class="social-icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>Code</span></a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero frame" aria-labelledby="hero-title">
+  <canvas class="ascii-backdrop" data-quiet=".hero-copy,.hero-figure" aria-hidden="true"></canvas>
+  <div class="hero-copy">
+    <div class="hero-badges">
+      <span class="publication-badge">
+        <!-- The AAAI-27 logo as AAAI publishes it (white on transparent), loaded from aaai.org.
+             For a local copy, save it to static/img/ and point src there. -->
+        <img class="venue-logo" src="https://aaai.org/wp-content/uploads/2026/03/AAAI-27_Logo_Mark_White-300x280.png" alt="AAAI 2027" width="300" height="280">
+        <span class="publication-badge-copy"><span>To appear at</span><strong>AAAI 2027</strong></span>
+      </span>
+      <a class="publication-badge" href="https://0xclaw-ai.github.io/" aria-label="Continues 0xClaw. Visit the 0xClaw website">
+        <svg class="badge-icon" aria-hidden="true" focusable="false" viewBox="0 0 28 28" fill="currentColor"><path d="M4 9h2v2h2v2h2v-2h2V7h4v4h2v2h2v-2h2V9h2v12H4z"/><path d="M4 23h20v2H4z"/></svg>
+        <span class="publication-badge-copy"><span>Continues</span><strong>0xClaw</strong></span>
+      </a>
+    </div>
+    <h1 id="hero-title" class="hero-title">
+      <span class="title-name"><a class="title-link" href="https://github.com/0xclaw-ai/0xReviewer"><span class="lettering"><span class="shade" aria-hidden="true">0xReviewer</span><span class="face">0xReviewer</span></span></a><span class="sr-only">:</span></span>
+      <span class="title-rest">Invocation-Grounded Review of Claim Execution Mismatch</span>
+    </h1>
+    <p class="lead">A software submission can be credited for a dependency it never runs.</p>
+    <div class="actions">
+      <!-- Paper: a placeholder until the AAAI proceedings or a preprint exist. -->
+      <span class="button is-placeholder" aria-disabled="true">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M6 2.5h8.5l4 4v15H6z"/><path d="M14.5 2.5v4h4M9 11h6.5M9 14.5h6.5M9 18h4"/></svg>
+        <span>Paper</span><small>Coming soon</small>
+      </span>
+      <a class="button" href="https://github.com/0xclaw-ai/0xReviewer">
+        <svg aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        <span>Code</span>
+      </a>
+      <a class="button" href="https://github.com/0xclaw-ai/0xReviewer/blob/main/docs/0xReviewer_appendix.pdf">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4.5 5.5h9l3 3v13h-12z"/><path d="M8 2.5h9l3 3v13"/><path d="M7.5 12.5h6M7.5 16h6"/></svg>
+        <span>Appendix</span>
+      </a>
+    </div>
+  </div>
+  <figure class="hero-figure">
+    <!-- Figure 1 of the paper (figs/teaser.pdf), rendered at 1600 px wide. To swap it, replace
+         static/img/teaser.png and set width, height and alt below to match the new figure. -->
+    <a class="figure-card" href="static/img/teaser.png">
+      <img src="static/img/teaser.png" width="1600" height="1305" fetchpriority="high" alt="Two panels. (a) An existing review reads the claim, the documentation, a code import of the sponsor SDK and a polished demo, marks the dependency as used and gives false credit. (b) 0xReviewer traces the demonstrated execution, finds a hardcoded result producing the output while the sponsor SDK is not invoked on the demonstrated path, and reports CEM.">
+    </a>
+    <figcaption><span class="fig-label">Claim Execution Mismatch.</span> Conceptual pipeline.</figcaption>
+  </figure>
+</section>
+
+<section class="overview frame" id="abstract" aria-labelledby="abstract-title">
+  <div class="section-intro">
+    <h2 id="abstract-title" class="claw-heading"><span class="claw-line"><span class="lettering"><span class="shade" aria-hidden="true">Abstract.</span><span class="face">Abstract.</span></span></span></h2>
+  </div>
+  <!-- The abstract, verbatim from the paper. Add the open attribute to show it unfolded. -->
+  <details class="abstract-toggle">
+    <summary>Read the abstract</summary>
+    <div class="abstract-body">
+      <p>A software submission can be credited for a dependency it never runs. The pitch names machine learning models or software development kits, yet the code holds a dead import, a hardcoded output, or nothing at all. We call this failure claim execution mismatch (CEM). Text and repository judges score quality without checking dependency reachability, while reproducibility checkers assume cooperative authors. We recast this problem as claim-to-invocation verification. 0xReviewer checks one claimed dependency at a time, recovers the target code region, and reports a mismatch only once that region is complete. On 144 claims from three code benchmarks, with labels fixed by deterministic adapters and committed by hash before scoring, it reaches 0.970 macro-averaged F1 and zero false mismatches. A packaged call-graph checker catches every mismatch but flags 61.1% of non-mismatch claims. These 144 controlled decisions use static evidence: a call site, not an observed invocation. On real competitive submissions under adjudicated human labels, 0xReviewer achieves the lowest false-mismatch rate (6.1%) among methods that predict mismatches, recall still is 1/3 and exact accuracy is not separable from a constant predictor (<span class="math">p</span>&#8239;=&#8239;0.154).</p>
+    </div>
+  </details>
+</section>
+
+<section class="process" id="method" aria-labelledby="method-title">
+  <canvas class="ascii-backdrop" data-quiet=".process-heading,.process-steps,.pipeline,.chain-copy,.chain-rail" aria-hidden="true"></canvas>
+  <div class="frame">
+    <div class="process-layout">
+      <div class="process-heading">
+        <h2 id="method-title" class="claw-heading"><span class="claw-line"><span class="lettering"><span class="shade" aria-hidden="true">Method.</span><span class="face">Method.</span></span></span> <span class="claw-line claw-accent"><span class="lettering"><span class="shade" aria-hidden="true">Claim to invocation.</span><span class="face">Claim to invocation.</span></span></span></h2>
+      </div>
+      <ol class="process-steps">
+        <li><h3><span class="step">(a)</span>Claim extraction</h3><p>Turns pitch text into atomic claims.</p></li>
+        <li><h3><span class="step">(b)</span>Claim routing</h3><p>Selects on-chain, dynamic trajectory, or static code evidence.</p></li>
+        <li><h3><span class="step">(c)</span>Execution verification</h3><p>Recovers the target region; <span class="sc">CEM</span> requires a complete survey.</p></li>
+        <li><h3><span class="step">(d)</span>Verdict aggregation</h3><p>Returns claim verdicts; held-out execution checks admit new probes.</p></li>
+      </ol>
+    </div>
+
+    <figure class="pipeline">
+      <!-- Figure 3 of the paper (figs/methodv2.2.pdf), rendered at 2400 px wide. To swap it,
+           replace static/img/pipeline.png and set width, height and alt below to match. -->
+      <a class="figure-card" href="static/img/pipeline.png">
+        <img src="static/img/pipeline.png" width="2400" height="1016" loading="lazy" alt="Pipeline diagram. (a) Claim extraction splits the pitch into claims C1 to Cn. (b) Claim routing sends each claim to an on-chain record, a dynamic trace or static source. (c) Execution verification runs the Evidence Completeness Gate (parse region, resolve demo anchor, survey scope), next to a trace gate and a proof gate. (d) Claim verdict aggregation assigns SUP, CEM, PART or INC to each claim. Grounded Probe Admission moves probes from a mining set through an evaluation set into the probe set.">
+      </a>
+      <figcaption><span class="fig-label">Overview of the 0xReviewer pipeline.</span></figcaption>
+    </figure>
+
+    <div class="chain">
+      <div class="chain-copy">
+        <h3>The claim-to-invocation chain</h3>
+        <p>Verdicts by the deepest confirmed link, <span class="math">δ̂</span>:</p>
+        <dl class="verdicts">
+          <div><dt>SUP</dt><dd><span class="math">δ̂</span> ≥ 5</dd></div>
+          <div><dt>CEM</dt><dd><span class="math">δ̂</span> &lt; 5 under complete evidence</dd></div>
+          <div><dt>PART</dt><dd><span class="math">δ̂</span> ≥ 1 under incomplete evidence</dd></div>
+          <div><dt>INC</dt><dd>incomplete evidence otherwise</dd></div>
+        </dl>
+      </div>
+      <ol class="chain-rail" aria-label="The six predicates of the claim-to-invocation chain">
+        <li><span class="node" aria-hidden="true"></span><span class="k math">κ<sub>1</sub></span><strong>Named</strong><span class="desc">in the pitch</span></li>
+        <li><span class="node" aria-hidden="true"></span><span class="k math">κ<sub>2</sub></span><strong>Resolved</strong><span class="desc">to an artifact or endpoint</span></li>
+        <li><span class="node" aria-hidden="true"></span><span class="k math">κ<sub>3</sub></span><strong>Bound</strong><span class="desc">in executable code</span></li>
+        <li><span class="node" aria-hidden="true"></span><span class="k math">κ<sub>4</sub></span><strong>Reachable</strong><span class="desc">from the anchor</span></li>
+        <li class="is-certified"><span class="node" aria-hidden="true"></span><span class="k math">κ<sub>5</sub></span><strong>Invoked</strong><span class="desc">when the demonstration runs</span><span class="cut">Verdicts certify up to here</span></li>
+        <li class="is-effect"><span class="node" aria-hidden="true"></span><span class="k math">κ<sub>6</sub></span><strong>Contributing</strong><span class="desc">to the claimed behavior</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="results frame" id="results" aria-labelledby="results-title">
+  <div class="section-intro">
+    <h2 id="results-title" class="claw-heading"><span class="claw-line"><span class="lettering"><span class="shade" aria-hidden="true">Key results.</span><span class="face">Key results.</span></span></span></h2>
+  </div>
+
+  <div class="result-group">
+    <div class="group-head">
+      <h3>Controlled suite</h3>
+      <p>144 claims</p>
+    </div>
+    <ul class="stat-row">
+      <li class="stat"><span class="stat-label">Macro-F1</span><span class="stat-value">0.970</span></li>
+      <li class="stat"><span class="stat-label">False-CEM</span><span class="stat-value">0.000</span></li>
+      <li class="stat"><span class="stat-label">Claims classified correctly</span><span class="stat-value">138 of 144</span></li>
+    </ul>
+    <p class="group-note">Static evidence: a call site, not an observed invocation.</p>
+  </div>
+
+  <div class="result-group">
+    <div class="group-head">
+      <h3>Real submissions</h3>
+      <p>Final-151 accuracy cohort (<span class="math">n</span>&#8239;=&#8239;101)</p>
+    </div>
+    <ul class="stat-row">
+      <li class="stat"><span class="stat-label">False-mismatch rate</span><span class="stat-value">6.1%</span></li>
+      <li class="stat"><span class="stat-label">Mismatch recall</span><span class="stat-value">1/3</span></li>
+      <li class="stat"><span class="stat-label">Exact accuracy not separable from Always-<span class="sc">SUP</span></span><span class="stat-value"><span class="math">p</span>&#8239;=&#8239;0.154</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="faq frame" id="resources" aria-labelledby="resources-title">
+  <div class="faq-heading">
+    <h2 id="resources-title" class="claw-heading"><span class="claw-line"><span class="lettering"><span class="shade" aria-hidden="true">Resources.</span><span class="face">Resources.</span></span></span></h2>
+    <figure class="ascii-mascot" role="img" aria-label="The 0xReviewer mascot, drawn in ASCII characters">
+      <img src="static/img/0xreviewer_logo.png" alt="" width="360" height="360" loading="lazy">
+      <canvas aria-hidden="true"></canvas>
+    </figure>
+  </div>
+  <div class="resource-links">
+    <p class="cite-note" id="citation"><strong>Citation.</strong> AAAI 2027; the BibTeX entry will follow once the paper is public.</p>
+    <ul class="link-list">
+      <li><span class="link-row is-placeholder"><span>Paper</span><small>Coming soon</small></span></li>
+      <li><a class="link-row" href="https://github.com/0xclaw-ai/0xReviewer"><span>Code</span><small>GitHub</small></a></li>
+      <li><a class="link-row" href="https://github.com/0xclaw-ai/0xReviewer/blob/main/docs/0xReviewer_appendix.pdf"><span>Appendix</span><small>PDF</small></a></li>
+      <li><a class="link-row" href="https://github.com/0xclaw-ai/0xReviewer/blob/main/docs/REPRODUCE.md"><span>Reproduce the numbers</span></a></li>
+      <li><a class="link-row" href="https://github.com/0xclaw-ai/0xReviewer/blob/main/docs/DATA_CARD.md"><span>Data card</span></a></li>
+      <li><a class="link-row" href="https://github.com/0xclaw-ai/0xReviewer/blob/main/LICENSE"><span>MIT License</span></a></li>
+      <li><a class="link-row" href="https://0xclaw-ai.github.io/"><span>0xClaw</span><small>Predecessor</small></a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="resource-footer" aria-labelledby="footer-title">
+  <div class="frame">
+    <div class="footer-heading">
+      <h2 id="footer-title" class="claw-heading"><span class="claw-line name-line"><span class="lettering"><span class="shade" aria-hidden="true">0xReviewer</span><span class="face">0xReviewer</span></span></span> <span class="claw-line claw-accent"><span class="lettering"><span class="shade" aria-hidden="true">AAAI 2027.</span><span class="face">AAAI 2027.</span></span></span></h2>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-identity">
+        <a class="brand" href="https://github.com/0xclaw-ai/0xReviewer" aria-label="0xReviewer GitHub repository">
+          <img src="static/img/0xreviewer_logo.png" alt="" width="360" height="360" loading="lazy">
+          <span class="brand-word lettering"><span class="shade" aria-hidden="true">0xReviewer</span><span class="face">0xReviewer</span></span>
+        </a>
+      </div>
+      <nav class="resource-column" aria-label="Paper">
+        <h3>Paper</h3>
+        <span class="is-placeholder">Coming soon</span>
+        <a href="https://github.com/0xclaw-ai/0xReviewer/blob/main/docs/0xReviewer_appendix.pdf">Appendix</a>
+        <a href="#citation">Citation</a>
+      </nav>
+      <nav class="resource-column" aria-label="Code">
+        <h3>Code</h3>
+        <a href="https://github.com/0xclaw-ai/0xReviewer">GitHub</a>
+        <a href="https://github.com/0xclaw-ai/0xReviewer/blob/main/docs/REPRODUCE.md">Reproduce</a>
+        <a href="https://github.com/0xclaw-ai/0xReviewer/blob/main/docs/DATA_CARD.md">Data card</a>
+      </nav>
+      <nav class="resource-column" aria-label="0xClaw">
+        <h3>0xClaw</h3>
+        <a href="https://0xclaw-ai.github.io/">Website</a>
+        <a href="https://github.com/0xclaw-ai/0xClaw">Repository</a>
+        <a href="https://aclanthology.org/2026.findings-emnlp.415/">Findings of EMNLP 2026</a>
+      </nav>
+    </div>
+    <div class="footer-base">
+      <nav class="footer-socials" aria-label="Social links">
+        <a href="https://github.com/0xclaw-ai/0xReviewer" aria-label="0xReviewer on GitHub"><svg class="social-icon" aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+      </nav>
+      <p>0xReviewer · 0xClaw Team</p>
+      <a href="https://github.com/0xclaw-ai/0xReviewer/blob/main/LICENSE">MIT License</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
