@@ -2,12 +2,11 @@
    Palette, type and layout follow the 0xClaw site (https://0xclaw-ai.github.io/) in its
    plum theme, so the two pages read as one family. */
 
-/* Fonts: the copies the 0xClaw site already serves (same origin once this page is deployed
-   under 0xclaw-ai.github.io). If they cannot load, the fallbacks in --display and --body
-   keep every heading legible. Silkscreen and Chakra Petch are SIL Open Font License fonts. */
-@font-face{font-family:'Claw Arcade';src:url('https://0xclaw-ai.github.io/assets/fonts/Silkscreen-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
-@font-face{font-family:'Body Chakra';src:url('https://0xclaw-ai.github.io/assets/fonts/ChakraPetch-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
-@font-face{font-family:'Body Chakra';src:url('https://0xclaw-ai.github.io/assets/fonts/ChakraPetch-SemiBold.ttf') format('truetype');font-weight:600 700;font-display:swap}
+/* Fonts: the same files the 0xClaw site ships, kept in static/fonts/ as 0xClaw keeps its own.
+   Silkscreen and Chakra Petch are SIL Open Font License fonts; the licences sit beside them. */
+@font-face{font-family:'Claw Arcade';src:url('fonts/Silkscreen-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Body Chakra';src:url('fonts/ChakraPetch-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Body Chakra';src:url('fonts/ChakraPetch-SemiBold.ttf') format('truetype');font-weight:600 700;font-display:swap}
 
 :root{
   --surface-left:#59465f;
@@ -77,13 +76,13 @@ sup,sub{line-height:0}
 .hero{position:relative;isolation:isolate;overflow:clip;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:56px;align-items:center;padding:44px 16px 84px}
 .ascii-backdrop{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 .hero-copy{min-width:0;container-type:inline-size}
-.hero-badges{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
-.publication-badge{display:inline-flex;align-items:center;gap:11px;max-width:100%;padding:9px 13px;background:#a88fc518;color:#eee4f3;border:1px solid #c9b2e345;border-radius:5px;text-decoration:none;transition:background .2s,border-color .2s}
-a.publication-badge:hover{background:#b59bd329;border-color:#d4beed80}
-.badge-icon{width:28px;height:28px;display:block;flex:none}
-.venue-logo{display:block;flex:none;width:auto;height:30px}
+.hero-badges{display:flex;flex-wrap:wrap;align-items:stretch;gap:12px;margin-bottom:24px}
+.publication-badge{display:inline-flex;align-items:center;gap:11px;max-width:100%;padding:9px 13px;background:#a88fc518;color:#eee4f3;border:1px solid #c9b2e345;border-radius:5px;text-decoration:none;transition:background .2s,border-color .2s,box-shadow .2s}
+a.publication-badge:hover{background:#b59bd329;border-color:#d4beed80;box-shadow:0 0 18px #bea1e112}
+.badge-icon{width:30px;height:30px;display:block;flex:none}
+.venue-logo{display:block;flex:none;width:30px;height:auto}
 .publication-badge-copy{display:flex;flex-direction:column;gap:1px;padding-left:11px;border-left:1px solid #c9b2e333}
-.publication-badge-copy>span{font-size:10px;line-height:1.2;letter-spacing:.13em;text-transform:uppercase;color:#d2c4df}
+.publication-badge-copy>span{font-size:10px;line-height:1.2;letter-spacing:.13em;text-transform:uppercase;color:#c6b6d4}
 .publication-badge-copy strong{font-size:16px;font-weight:600;line-height:1.35}
 .hero-title{font-weight:400}
 /* At -.125em the pixel face keeps one pixel cell between letters, so the name reads as one word. */
@@ -99,7 +98,7 @@ a.publication-badge:hover{background:#b59bd329;border-color:#d4beed80}
 .button.is-placeholder{background:transparent;border:1px dashed #d4c1e88c;color:#eadff2;box-shadow:none;cursor:default}
 .button.is-placeholder:hover{transform:none;box-shadow:none}
 .button small{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d8cae6}
-.hero-figure{min-width:0}
+.hero-figure{min-width:0;width:min(100%,440px);margin-inline:auto}
 
 /* Figures: paper figures sit on a light card so their white margins blend in. */
 .figure-card{display:block;padding:clamp(8px,1.1vw,16px);background:#fbf9fd;border-radius:6px;box-shadow:0 0 0 1px #ffffff26,0 18px 42px #160c2433;transition:transform .3s var(--ease),box-shadow .3s ease}
@@ -275,6 +274,15 @@ a.link-row::after{content:'\2197';flex-shrink:0;font-size:18px;color:#e0c483}
   .footer-base{flex-wrap:wrap;gap:8px 20px}
   .footer-socials{flex-basis:100%;margin:0 0 8px}
   .footer-base>p{margin-right:auto}
+}
+/* Badge sizes on phones, as on the 0xClaw site. */
+@media (max-width:700px){
+  .publication-badge{gap:10px;padding:8px 11px}
+  .venue-logo{width:27px}
+  .badge-icon{width:27px;height:27px}
+  .publication-badge-copy{padding-left:10px}
+  .publication-badge-copy strong{font-size:14px}
+  .publication-badge-copy>span{font-size:9px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

@@ -46,9 +46,9 @@
   <div class="hero-copy">
     <div class="hero-badges">
       <span class="publication-badge">
-        <!-- The AAAI-27 logo as AAAI publishes it (white on transparent), loaded from aaai.org.
-             For a local copy, save it to static/img/ and point src there. -->
-        <img class="venue-logo" src="https://aaai.org/wp-content/uploads/2026/03/AAAI-27_Logo_Mark_White-300x280.png" alt="AAAI 2027" width="300" height="280">
+        <!-- The AAAI-27 logo as AAAI publishes it (white on transparent), saved from
+             aaai.org/wp-content/uploads/2026/03/AAAI-27_Logo_Mark_White-300x280.png. -->
+        <img class="venue-logo" src="static/img/aaai27_logo_white.png" alt="AAAI 2027" width="300" height="280">
         <span class="publication-badge-copy"><span>To appear at</span><strong>AAAI 2027</strong></span>
       </span>
       <a class="publication-badge" href="https://0xclaw-ai.github.io/" aria-label="Continues 0xClaw. Visit the 0xClaw website">
@@ -78,10 +78,10 @@
     </div>
   </div>
   <figure class="hero-figure">
-    <!-- Figure 1 of the paper (figs/teaser.pdf), rendered at 1600 px wide. To swap it, replace
+    <!-- Figure 1 of the paper (figs/teaser.pdf), rendered at 1200 px wide. To swap it, replace
          static/img/teaser.png and set width, height and alt below to match the new figure. -->
     <a class="figure-card" href="static/img/teaser.png">
-      <img src="static/img/teaser.png" width="1600" height="1305" fetchpriority="high" alt="Two panels. (a) An existing review reads the claim, the documentation, a code import of the sponsor SDK and a polished demo, marks the dependency as used and gives false credit. (b) 0xReviewer traces the demonstrated execution, finds a hardcoded result producing the output while the sponsor SDK is not invoked on the demonstrated path, and reports CEM.">
+      <img src="static/img/teaser.png" width="1200" height="1600" fetchpriority="high" alt="Two panels. (a) An existing review reads the claim, the documentation, a code import of the sponsor SDK and a polished demo, marks the dependency as used and gives false credit. (b) 0xReviewer traces the demonstrated execution, finds a hardcoded result producing the output while the sponsor SDK is not invoked on the demonstrated path, and reports CEM.">
     </a>
     <figcaption><span class="fig-label">Claim Execution Mismatch.</span> Conceptual pipeline.</figcaption>
   </figure>
@@ -119,7 +119,7 @@
       <!-- Figure 3 of the paper (figs/methodv2.2.pdf), rendered at 2400 px wide. To swap it,
            replace static/img/pipeline.png and set width, height and alt below to match. -->
       <a class="figure-card" href="static/img/pipeline.png">
-        <img src="static/img/pipeline.png" width="2400" height="1016" loading="lazy" alt="Pipeline diagram. (a) Claim extraction splits the pitch into claims C1 to Cn. (b) Claim routing sends each claim to an on-chain record, a dynamic trace or static source. (c) Execution verification runs the Evidence Completeness Gate (parse region, resolve demo anchor, survey scope), next to a trace gate and a proof gate. (d) Claim verdict aggregation assigns SUP, CEM, PART or INC to each claim. Grounded Probe Admission moves probes from a mining set through an evaluation set into the probe set.">
+        <img src="static/img/pipeline.png" width="2400" height="1272" loading="lazy" alt="Pipeline diagram. (a) Claim extraction splits the pitch into claims C1 to Cn. (b) Claim routing sends each claim to an on-chain record, a dynamic trace or static source. (c) Execution verification runs the Evidence Completeness Gate (parse region, resolve demo anchor, survey scope), next to a trace gate and a proof gate. (d) Claim verdict aggregation assigns SUP, CEM, PART or INC to each claim. Grounded Probe Admission moves probes from a mining set through an evaluation set into the probe set.">
       </a>
       <figcaption><span class="fig-label">Overview of the 0xReviewer pipeline.</span></figcaption>
     </figure>
