@@ -1,6 +1,6 @@
-// 0xReviewer project page: display lettering fit and the decorative ASCII fields of the
-// 0xClaw site family. Everything here is decoration; without JavaScript the page shows the
-// same text and figures, and the mascot stays a plain image.
+// 0xReviewer project page: display lettering fit, the decorative ASCII fields of the 0xClaw
+// site family, the click-to-play video and the case picker. Without JavaScript the page shows
+// the same text: the video poster is a link to YouTube and the four cases are listed in order.
 (() => {
   'use strict';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -42,6 +42,8 @@
     const pointer = { x: -1e4, y: -1e4 };
     let width = 0, height = 0, ink = '201,180,228', masks = [];
     let visible = false, raf = 0, last = 0, time = strong ? 0 : 14;
+    // A field stops for good once its canvas leaves the page (the video poster does on play).
+    const running = () => canvas.isConnected && visible && !document.hidden && !reduced.matches && !forced.matches;
 
     function quiet(x, y) {
       let level = 1;
@@ -54,7 +56,7 @@
     }
     function draw() {
       ctx.clearRect(0, 0, width, height);
-      if (forced.matches) return;
+      if (forced.matches || !canvas.isConnected) return;
       ctx.font = '12px ui-monospace, Consolas, monospace';
       ctx.textAlign = 'center';
       for (let y = 14; y < height; y += 16) {
@@ -92,7 +94,7 @@
     }
     function tick(now) {
       raf = 0;
-      if (!visible || document.hidden || reduced.matches || forced.matches) return;
+      if (!running()) return;
       if (now - last > 65) {
         time += Math.min((now - last) / 1000, 0.12);
         last = now;
@@ -105,7 +107,7 @@
       raf = 0;
       last = performance.now();
       draw();
-      if (visible && !document.hidden && !reduced.matches && !forced.matches) raf = requestAnimationFrame(tick);
+      if (running()) raf = requestAnimationFrame(tick);
     }
     if ('ResizeObserver' in window) {
       const observer = new ResizeObserver(measure);
@@ -241,4 +243,55 @@
     forced.addEventListener('change', sync);
     document.addEventListener('visibilitychange', sync);
   })();
+
+  // Video: nothing loads from YouTube until the poster is pressed; then the poster gives way to
+  // the privacy-enhanced player. A modified click (new tab, new window) keeps the plain link.
+  document.querySelectorAll('.film-poster[data-youtube]').forEach(poster => {
+    poster.addEventListener('click', event => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const frame = document.createElement('div');
+      frame.className = 'film-frame';
+      const player = document.createElement('iframe');
+      player.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(poster.dataset.youtube)}?autoplay=1&rel=0`;
+      player.title = '0xReviewer overview video';
+      player.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      player.referrerPolicy = 'strict-origin-when-cross-origin';
+      player.allowFullscreen = true;
+      frame.append(player);
+      poster.replaceWith(frame);
+      player.focus();
+    });
+  });
+
+  // Case picker: tabs with arrow-key, Home and End support; one case shows at a time.
+  document.querySelectorAll('.case-viewer').forEach(viewer => {
+    const tabs = [...viewer.querySelectorAll('[role="tab"]')];
+    const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+    if (!tabs.length || panels.some(panel => !panel)) return;
+    function select(index, focus) {
+      tabs.forEach((tab, i) => {
+        const on = i === index;
+        tab.setAttribute('aria-selected', String(on));
+        tab.tabIndex = on ? 0 : -1;
+        panels[i].hidden = !on;
+      });
+      if (focus) tabs[index].focus();
+    }
+    panels.forEach((panel, i) => {
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', tabs[i].id);
+    });
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => select(i, false));
+      tab.addEventListener('keydown', event => {
+        const keys = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 };
+        if (!(event.key in keys)) return;
+        event.preventDefault();
+        select((keys[event.key] + tabs.length) % tabs.length, true);
+      });
+    });
+    select(0, false);
+    viewer.classList.add('is-enhanced');
+  });
 })();
