@@ -1,16 +1,17 @@
 # 0xReviewer
 
 <div align="center">
-  <img src="assets/0xreviewer_logo.png" width="200" alt="0xReviewer" />
+  <img src="assets/0xreviewer_combine.png" width="620" alt="0xReviewer" />
 </div>
 
-<h3 align="center">AAAI 2027</h3>
+<h3 align="center">🏆 Accepted at AAAI 2027</h3>
+<p align="center">The 41st Annual AAAI Conference on Artificial Intelligence · Montréal, Canada · February 16–23, 2027</p>
 <p align="center"><strong>Invocation-grounded review of claim execution mismatch</strong></p>
 
 <hr>
 
 <p align="center">
-  <a href="https://0xclaw-ai.github.io/0xReviewer"><img src="https://img.shields.io/badge/Paper-AAAI%202027-7c3aed" alt="Paper: AAAI 2027" /></a>
+  <a href="https://0xclaw-ai.github.io/0xReviewer"><img src="https://img.shields.io/badge/AAAI%202027-Accepted-7c3aed" alt="AAAI 2027: Accepted" /></a>
   <a href="https://python.org"><img src="https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white" alt="Python: 3.13" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e" alt="License: MIT" /></a>
   <a href="https://discord.gg/rdnYEVdRHe"><img src="https://img.shields.io/badge/Discord-Join%20Us-5865F2?logo=discord&logoColor=white" alt="Discord: Join Us" /></a>
@@ -42,7 +43,7 @@ dependency against invocation evidence and returns one verdict per claim.
 
 - **Dec 2026** 🎬 The [demo video](https://youtu.be/alFOaQFQYFA) and [project website](https://0xclaw-ai.github.io/0xReviewer) are online.
 - **Dec 2026** 📦 Code, labels and sealed predictions are released.
-- **Dec 2026** 🎉 0xReviewer was accepted to AAAI 2027!
+- **Dec 2026** 🎉 0xReviewer was accepted to [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/), the 41st Annual AAAI Conference on Artificial Intelligence!
 
 ## 👾 Demo Video
 
