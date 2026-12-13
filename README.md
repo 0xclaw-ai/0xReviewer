@@ -1,10 +1,10 @@
 # 0xReviewer
 
 <div align="center">
-  <img src="assets/0xreviewer_combine.png" width="620" alt="0xReviewer" />
+  <img src="assets/0xreviewer_combine.png" width="720" alt="0xReviewer" />
 </div>
 
-<h3 align="center">🏆 Accepted at AAAI 2027</h3>
+<h3 align="center">Accepted at AAAI 2027</h3>
 <p align="center">The 41st Annual AAAI Conference on Artificial Intelligence · Montréal, Canada · February 16–23, 2027</p>
 <p align="center"><strong>Invocation-grounded review of claim execution mismatch</strong></p>
 
@@ -27,17 +27,20 @@
 ## Introduction
 
 **Does a submission actually run the model, SDK or contract it claims to use?**
-A pitch can name a dependency that the code only imports, never calls, or replaces with a
-hardcoded output. We call this *claim execution mismatch* (CEM). 0xReviewer checks each claimed
-dependency against invocation evidence and returns one verdict per claim.
+A pitch can name a dependency while the repository holds only an unused import, a hardcoded
+output in place of the call, or no corresponding code. We call this failure *claim execution
+mismatch* (CEM).
 
 <div align="center">
   <img src="assets/pipeline.png" width="100%" alt="0xReviewer pipeline: claim extraction, claim routing, execution verification and claim verdict" />
 </div>
 
-- **Evidence Completeness Gate.** No static mismatch verdict without a fully inspected target; otherwise 0xReviewer abstains.
-- **Deterministic verdicts.** A language model proposes claims and search terms, and never assigns a verdict.
-- **Grounded Probe Admission.** New probes must pass execution checks on held-out data with no new false mismatch.
+0xReviewer splits a pitch into atomic dependency claims and checks each one against on-chain
+records, dynamic traces or static code. A static mismatch verdict requires a valid, uniquely
+resolved and fully inspected target code region (the Evidence Completeness Gate); without one
+the reviewer returns inconclusive. A language model proposes claims and search terms but does
+not assign verdicts. Grounded Probe Admission admits a new probe only if it improves accuracy
+on a disjoint validation set without introducing a false mismatch.
 
 ## 📰 News
 
@@ -55,7 +58,8 @@ dependency against invocation evidence and returns one verdict per claim.
 
 ## Results
 
-144 controlled claims from RepoExec, DevEval and AppWorld:
+Controlled evaluation on 144 claims sampled evenly from RepoExec, DevEval and AppWorld
+(selected rows of Table 2):
 
 | Method | Exact ↑ | Macro-F1 ↑ | CEM-F1 ↑ | False-CEM ↓ | Coverage ↑ |
 | --- | :---: | :---: | :---: | :---: | :---: |
@@ -64,10 +68,11 @@ dependency against invocation evidence and returns one verdict per claim.
 | Agent-as-a-Judge (adapted) | 0.576 | 0.524 | 0.457 | 0.125 | 0.660 |
 | **0xReviewer** | **0.958** | **0.970** | **0.957** | **0.000** | 0.917 |
 
-The 0xReviewer row is the post-hoc corrected rerun on the same sealed inputs. On real
-submissions (Final-151), it has the lowest false-mismatch rate among methods that predict
-mismatches (6.1%) and recovers one of three mismatches, so a mismatch verdict still warrants
-human review.
+The 0xReviewer row reports a post-hoc corrected rerun on the same sealed inputs, not an
+untouched test. On Final-151, 151 claims from real competitive submissions, 0xReviewer has the
+lowest observed false-mismatch rate among methods that predict mismatches (6.1% on the
+101-claim accuracy cohort) and detects one of the three adjudicated mismatches. Its mismatch
+precision there is 1/7, and a mismatch verdict should go to a human reviewer.
 
 ## Quick Start
 
