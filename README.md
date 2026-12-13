@@ -1,13 +1,17 @@
 # 0xReviewer
 
 <div align="center">
-  <img src="assets/0xreviewer_combine.png" width="720" alt="0xReviewer" />
+  <img src="assets/0xreviewer_combine.png" width="760" alt="0xReviewer" />
 </div>
 
-<div align="center">
-  <a href="https://aaai.org/conference/aaai/aaai-27/"><img src="assets/aaai27_badge.png" width="480" alt="Accepted at AAAI 2027, the 41st Annual AAAI Conference on Artificial Intelligence, Montréal, Canada, February 16–23, 2027" /></a>
-</div>
-
+<h3 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/aaai27_dark.png" />
+    <img src="assets/aaai27_light.png" height="28" align="absmiddle" alt="AAAI-27 logo" />
+  </picture>
+  &nbsp;AAAI 2027
+</h3>
+<p align="center">The 41st Annual AAAI Conference on Artificial Intelligence</p>
 <p align="center"><strong>Invocation-grounded review of claim execution mismatch</strong></p>
 
 <hr>
