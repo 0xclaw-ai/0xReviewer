@@ -5,6 +5,7 @@ from __future__ import annotations
 import ast
 from importlib import import_module
 import json
+import math
 from pathlib import Path
 
 import pytest
@@ -117,3 +118,34 @@ def test_quick_reproduction_matches_the_paper(tmp_path, monkeypatch, capsys):
     report = json.loads((tmp_path / "report.json").read_text(encoding="utf-8"))
     statuses = {row["status"] for row in report["comparison"]}
     assert statuses <= {"ok", "skipped"}
+
+
+def test_sealed_score_check_ignores_only_float_rounding_noise():
+    sealed = {"n": 151, "sha256": "ab", "ci": {"low": 0.25, "high": [0.5, None]}}
+    noisy = {**sealed, "ci": {"low": math.nextafter(0.25, 1.0), "high": [0.5, None]}}
+    assert reproduce.same_scores(noisy, sealed)
+    assert not reproduce.same_scores({**noisy, "n": 150}, sealed)
+    assert not reproduce.same_scores({**noisy, "sha256": "ac"}, sealed)
+    shifted = {**noisy, "ci": {"low": 0.25 + 1e-9, "high": [0.5, None]}}
+    assert not reproduce.same_scores(shifted, sealed)
+    assert not reproduce.same_scores({**noisy, "ci": {"low": 0.25, "high": [0.5, 0.0]}}, sealed)
+    assert not reproduce.same_scores({**noisy, "extra": 1}, sealed)
+
+
+def test_final151_sealed_checks_survive_a_last_bit_change_in_the_normal_quantile(
+    tmp_path, monkeypatch
+):
+    # NormalDist().inv_cdf(0.975) is not bit-identical across platforms and builds.
+    credible_metrics = import_module("0xreviewer.harness.credible_metrics")
+    before = credible_metrics.wilson_interval(1, 151)
+
+    class LastBitOff(credible_metrics.NormalDist):
+        def inv_cdf(self, p):
+            return math.nextafter(super().inv_cdf(p), math.inf)
+
+    monkeypatch.setattr(credible_metrics, "NormalDist", LastBitOff)
+    monkeypatch.setattr(reproduce, "SCRATCH", tmp_path)
+    assert credible_metrics.wilson_interval(1, 151) != before
+    computed = reproduce.section_final151(quick=True)
+    checks = {key: value for key, value in computed.items() if key.endswith("matches_sealed")}
+    assert len(checks) == 4 and set(checks.values()) == {"yes"}

@@ -159,6 +159,29 @@ def yes(condition: bool) -> str:
     return "yes" if condition else "no"
 
 
+def same_scores(left: Any, right: Any, abs_tol: float = 1e-12) -> bool:
+    """Equal in structure and in every non-float value; floats may differ by rounding noise.
+
+    The Final-151 Wilson bounds use statistics.NormalDist, whose quantile can differ in the last
+    bit across platforms and builds, so bit-exact equality with the sealed scores is too strict.
+    """
+    if isinstance(left, dict) and isinstance(right, dict):
+        return left.keys() == right.keys() and all(
+            same_scores(left[key], right[key], abs_tol) for key in left
+        )
+    if isinstance(left, list) and isinstance(right, list):
+        return len(left) == len(right) and all(
+            same_scores(a, b, abs_tol) for a, b in zip(left, right)
+        )
+    if isinstance(left, float) or isinstance(right, float):
+        return (
+            isinstance(left, (int, float))
+            and isinstance(right, (int, float))
+            and math.isclose(left, right, rel_tol=0.0, abs_tol=abs_tol)
+        )
+    return left == right
+
+
 def ratio(numerator: int, denominator: int) -> str:
     return f"{numerator}/{denominator}"
 
@@ -552,7 +575,7 @@ def section_final151(quick: bool) -> dict[str, str]:
         )
         sealed = read_json(AGREEMENT / f"{rater.replace('_', '-')}-scores" / "comparison.json")
         out[f"final151.{rater}.matches_sealed"] = yes(
-            all(scores[rater][key] == sealed[key] for key in compared)
+            all(same_scores(scores[rater][key], sealed[key]) for key in compared)
         )
 
     def cohort(rater: str, method: str, name: str = "accuracy") -> dict[str, Any]:
