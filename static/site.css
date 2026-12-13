@@ -55,13 +55,11 @@ img{display:block;max-width:100%;height:auto}
 .claw-accent .lettering{transform:scaleX(var(--fit,1)) skewX(-16deg)}
 .claw-accent .face{background-image:linear-gradient(90deg,transparent calc(100% - 1px),var(--tile-cut) calc(100% - 1px)),linear-gradient(0deg,transparent calc(100% - 1px),var(--tile-cut) calc(100% - 1px)),var(--keyword)}
 
-/* Header. The brand sets the name in the body face, large and in mixed case; the pixel face
-   is kept for the display headings, where its size gives the letters room. */
+/* Header. The brand is the logo banner from the code repository (assets/0xreviewer_combine.png),
+   trimmed and scaled to 1280 px wide. */
 .site-header{min-height:104px;display:flex;align-items:center;justify-content:space-between;gap:32px}
 .brand{display:inline-flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;flex-shrink:0}
-.brand img{width:56px;height:56px}
-.brand-word{font:600 36px/1 var(--body);letter-spacing:-.01em;color:var(--ink)}
-.brand-hex{color:#ecc87e}
+.brand-logo{display:block;width:auto;height:56px;object-fit:contain}
 .site-header nav{display:flex;align-items:center;flex-wrap:wrap;gap:6px 30px;font-size:17px;font-weight:500}
 .site-header nav a{display:inline-flex;align-items:center;gap:9px;min-height:44px;text-decoration:none}
 .site-header nav a:hover{text-decoration:underline;text-underline-offset:6px}
@@ -111,9 +109,9 @@ figcaption{margin-top:14px;max-width:72ch;font-size:15px;line-height:1.6;color:v
 .film{padding-block:64px 100px}
 .film .claw-heading{margin-bottom:40px}
 .film-poster,.film-frame{position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:8px;background:linear-gradient(130deg,#2c1d3f,#251b3c 48%,#172a3e);box-shadow:0 0 0 1px #ffffff1f,0 26px 60px #130a2240}
-.film-poster{display:grid;place-items:center;isolation:isolate;color:var(--ink);text-decoration:none;--tile-cut:#271b3d;--ascii-ink:196,176,226}
+.film-poster{display:grid;place-items:center;isolation:isolate;color:var(--ink);text-decoration:none;--ascii-ink:196,176,226}
 .film-card{display:grid;justify-items:center;gap:clamp(20px,3vw,40px);padding:24px}
-.film-word{font:400 clamp(34px,6.4vw,92px)/1 var(--display);letter-spacing:-.125em}
+.film-logo{display:block;width:min(64vw,720px);height:auto;filter:drop-shadow(0 12px 26px #0d061a73)}
 .film-play{display:grid;place-items:center;width:clamp(62px,7vw,92px);aspect-ratio:1;color:#2b1d3d;background:#f6f0fb;border-radius:50%;box-shadow:0 0 0 8px #f6f0fb1f,0 12px 30px #0d061a66;transition:transform .3s var(--ease),box-shadow .3s ease}
 .film-play svg{width:40%;height:40%;margin-left:7%}
 .film-poster:hover .film-play,.film-poster:focus-visible .film-play{transform:scale(1.07);box-shadow:0 0 0 12px #f6f0fb26,0 14px 34px #0d061a80}
@@ -174,9 +172,8 @@ figcaption{margin-top:14px;max-width:72ch;font-size:15px;line-height:1.6;color:v
 .resource-footer .shade{color:#120b1d;-webkit-text-stroke-color:#120b1d;text-shadow:1px 2px 0 #120b1d}
 .footer-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;padding-bottom:54px;border-bottom:1px solid #c7bfd226}
 .footer-heading .claw-heading{flex:1 1 auto;min-width:0}
-.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:48px;padding:52px 0 58px}
-.footer-identity .brand img{width:48px;height:48px}
-.footer-identity .brand-word{font-size:29px}
+.footer-grid{display:grid;grid-template-columns:minmax(max-content,1.4fr) 1fr 1fr 1fr;gap:48px;padding:52px 0 58px}
+.footer-identity .brand-logo{height:48px}
 .resource-column{display:flex;flex-direction:column;align-items:flex-start;gap:2px;font-size:17px}
 .resource-column h3{margin-bottom:12px;font:600 22px/1.3 var(--body);color:#f2edf6}
 .resource-column a,.resource-column span{display:inline-flex;align-items:center;min-height:42px;color:#c6c7d8;text-decoration:none}
@@ -192,8 +189,7 @@ figcaption{margin-top:14px;max-width:72ch;font-size:15px;line-height:1.6;color:v
 .resource-footer :is(a,button):focus-visible{outline-color:#c7c1ff}
 
 @media (max-width:1050px){
-  .site-header .brand img{width:52px;height:52px}
-  .site-header .brand-word{font-size:33px}
+  .site-header .brand-logo{height:52px}
   .site-header nav{gap:6px 18px;font-size:16px}
   .hero{gap:32px;padding-inline:0}
   .title-rest{font-size:clamp(24px,3vw,30px)}
@@ -207,13 +203,13 @@ figcaption{margin-top:14px;max-width:72ch;font-size:15px;line-height:1.6;color:v
   .examples-intro{display:grid;grid-template-columns:minmax(0,1fr) 180px;column-gap:32px;align-items:center}
   .examples-intro>p{grid-column:1}
   .examples .ascii-mascot{grid-column:2;grid-row:1/span 2;width:180px;margin:0}
-  .footer-grid{grid-template-columns:1.2fr 1fr 1fr 1fr;gap:30px}
+  .footer-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+  .footer-identity{grid-column:1/-1}
 }
 @media (max-width:760px){
   body{font-size:18px}
   .site-header{flex-wrap:wrap;justify-content:center;gap:4px;padding-block:16px;min-height:0}
-  .site-header .brand img{width:46px;height:46px}
-  .site-header .brand-word{font-size:30px}
+  .site-header .brand-logo{height:46px}
   .site-header nav{width:100%;justify-content:center;gap:0 clamp(14px,5vw,28px);font-size:15px}
   .site-header nav a{gap:6px}
   .social-icon{width:17px;height:17px}
@@ -237,7 +233,6 @@ figcaption{margin-top:14px;max-width:72ch;font-size:15px;line-height:1.6;color:v
   .resource-footer{padding:52px 0 24px}
   .footer-heading{display:block;padding-bottom:34px}
   .footer-grid{grid-template-columns:1fr 1fr;gap:30px 20px;padding:34px 0}
-  .footer-identity{grid-column:1/-1}
   .resource-column{font-size:16px}
   .footer-base{flex-wrap:wrap;gap:8px 20px}
   .footer-socials{flex-basis:100%;margin:0 0 8px}
