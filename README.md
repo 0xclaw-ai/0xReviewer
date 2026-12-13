@@ -4,13 +4,12 @@
   <img src="assets/0xreviewer_combine.png" width="760" alt="0xReviewer" />
 </div>
 
-<h3 align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/aaai27_dark.png" />
-    <img src="assets/aaai27_light.png" height="28" align="absmiddle" alt="AAAI-27 logo" />
+    <img src="assets/aaai27_light.png" height="46" alt="AAAI 2027" />
   </picture>
-  &nbsp;AAAI 2027
-</h3>
+</p>
 <p align="center">The 41st Annual AAAI Conference on Artificial Intelligence</p>
 <p align="center"><strong>Invocation-grounded review of claim execution mismatch</strong></p>
 
