@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#473a60">
 <title>0xReviewer: Invocation-Grounded Review of Claim Execution Mismatch</title>
-<meta name="description" content="0xReviewer checks one claimed dependency at a time, recovers the target code region, and reports a mismatch only once that region is complete. AAAI 2027.">
+<meta name="description" content="0xReviewer is an agent for claim-to-invocation verification: static mismatch verdicts require a uniquely resolved, fully inspected target code region. AAAI 2027.">
 <link rel="canonical" href="https://0xclaw-ai.github.io/0xReviewer/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="0xReviewer">
 <meta property="og:url" content="https://0xclaw-ai.github.io/0xReviewer/">
 <meta property="og:title" content="0xReviewer: Invocation-Grounded Review of Claim Execution Mismatch">
-<meta property="og:description" content="0xReviewer checks one claimed dependency at a time, recovers the target code region, and reports a mismatch only once that region is complete. AAAI 2027.">
+<meta property="og:description" content="0xReviewer is an agent for claim-to-invocation verification: static mismatch verdicts require a uniquely resolved, fully inspected target code region. AAAI 2027.">
 <meta property="og:image" content="https://0xclaw-ai.github.io/0xReviewer/static/img/teaser.png">
 <meta property="og:image:alt" content="Existing review compared with invocation-grounded review by 0xReviewer">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="0xReviewer: Invocation-Grounded Review of Claim Execution Mismatch">
-<meta name="twitter:description" content="0xReviewer checks one claimed dependency at a time, recovers the target code region, and reports a mismatch only once that region is complete. AAAI 2027.">
+<meta name="twitter:description" content="0xReviewer is an agent for claim-to-invocation verification: static mismatch verdicts require a uniquely resolved, fully inspected target code region. AAAI 2027.">
 <meta name="twitter:image" content="https://0xclaw-ai.github.io/0xReviewer/static/img/teaser.png">
 <link rel="icon" href="static/img/0xreviewer_logo.png" type="image/png">
 <link rel="stylesheet" href="static/site.css">
@@ -81,7 +81,7 @@
     <!-- Figure 1 of the paper (figs/teaser.pdf), rendered at 1200 px wide. To swap it, replace
          static/img/teaser.png and set width, height and alt below to match the new figure. -->
     <a class="figure-card" href="static/img/teaser.png">
-      <img src="static/img/teaser.png" width="1200" height="1600" fetchpriority="high" alt="Two panels. (a) An existing review reads the claim, the documentation, a code import of the sponsor SDK and a polished demo, marks the dependency as used and gives false credit. (b) 0xReviewer traces the demonstrated execution, finds a hardcoded result producing the output while the sponsor SDK is not invoked on the demonstrated path, and reports CEM.">
+      <img src="static/img/teaser.png" width="1200" height="1604" fetchpriority="high" alt="Two panels. (a) Existing review: a reviewer without invocation checks reads the claim Powered by SDK, the documentation, a code import of the sponsor SDK and a polished demo. Its surface claim check inspects the demo output but neither traces the demonstrated path nor verifies the SDK invocation, and reports the dependency as used. (b) Invocation-grounded review: 0xReviewer traces the demo execution and verifies runtime invocation. The trace shows the app returning a hardcoded output while the sponsor SDK is never called, the claim-to-invocation chain breaks at Invoked, and CEM is detected.">
     </a>
     <figcaption><span class="fig-label">Claim Execution Mismatch.</span> Conceptual pipeline.</figcaption>
   </figure>
@@ -91,11 +91,12 @@
   <div class="section-intro">
     <h2 id="abstract-title" class="claw-heading"><span class="claw-line"><span class="lettering"><span class="shade" aria-hidden="true">Abstract.</span><span class="face">Abstract.</span></span></span></h2>
   </div>
-  <!-- The abstract, verbatim from the paper. Add the open attribute to show it unfolded. -->
+  <!-- The abstract, verbatim from the camera-ready paper without its last sentence (which points to this page).
+       Add the open attribute to show it unfolded. -->
   <details class="abstract-toggle">
     <summary>Read the abstract</summary>
     <div class="abstract-body">
-      <p>A software submission can be credited for a dependency it never runs. The pitch names machine learning models or software development kits, yet the code holds a dead import, a hardcoded output, or nothing at all. We call this failure claim execution mismatch (CEM). Text and repository judges score quality without checking dependency reachability, while reproducibility checkers assume cooperative authors. We recast this problem as claim-to-invocation verification. 0xReviewer checks one claimed dependency at a time, recovers the target code region, and reports a mismatch only once that region is complete. On 144 claims from three code benchmarks, with labels fixed by deterministic adapters and committed by hash before scoring, it reaches 0.970 macro-averaged F1 and zero false mismatches. A packaged call-graph checker catches every mismatch but flags 61.1% of non-mismatch claims. These 144 controlled decisions use static evidence: a call site, not an observed invocation. On real competitive submissions under adjudicated human labels, 0xReviewer achieves the lowest false-mismatch rate (6.1%) among methods that predict mismatches, recall still is 1/3 and exact accuracy is not separable from a constant predictor (<span class="math">p</span>&#8239;=&#8239;0.154).</p>
+      <p>A software submission can be credited for a dependency it never runs. Pitches name machine learning models or software development kits, but repositories may contain dead imports, hardcoded outputs replacing calls or no corresponding code. We call this failure claim execution mismatch (CEM). Text and repository judges score quality rather than invocation, while reproducibility checkers test reported results. We present 0xReviewer, an agent for claim-to-invocation verification. Static mismatch verdicts require a uniquely resolved, fully inspected target code region. On 144 claims from three code benchmarks with supplied dependencies and anchors, 0xReviewer reaches 0.970 macro-F1 with zero false mismatches. These decisions use static evidence, not observed invocations. Deterministic adapters assign reference labels, committed by hash before scoring. A packaged call-graph checker detects every mismatch but flags 61.1% of non-mismatch claims. On 101 claims from real competitive submissions with adjudicated human labels, 0xReviewer has the lowest observed false-mismatch rate (6.1%) among evaluated methods predicting mismatches. Mismatch recall is 1/3 (95% confidence interval: 0.06&ndash;0.79), and exact accuracy does not differ significantly from that of a constant predictor (<span class="math">p</span>&#8239;=&#8239;0.154).</p>
     </div>
   </details>
 </section>
@@ -116,12 +117,12 @@
     </div>
 
     <figure class="pipeline">
-      <!-- Figure 3 of the paper (figs/methodv2.2.pdf), rendered at 2400 px wide. To swap it,
+      <!-- Figure 3 of the paper (figs/method.pdf), rendered at 2400 px wide. To swap it,
            replace static/img/pipeline.png and set width, height and alt below to match. -->
       <a class="figure-card" href="static/img/pipeline.png">
-        <img src="static/img/pipeline.png" width="2400" height="1272" loading="lazy" alt="Pipeline diagram. (a) Claim extraction splits the pitch into claims C1 to Cn. (b) Claim routing sends each claim to an on-chain record, a dynamic trace or static source. (c) Execution verification runs the Evidence Completeness Gate (parse region, resolve demo anchor, survey scope), next to a trace gate and a proof gate. (d) Claim verdict aggregation assigns SUP, CEM, PART or INC to each claim. Grounded Probe Admission moves probes from a mining set through an evaluation set into the probe set.">
+        <img src="static/img/pipeline.png" width="2400" height="1272" loading="lazy" alt="Pipeline diagram. A submission (pitch, repository, deployment) enters (a) claim extraction, which splits the pitch into claims and atomic claims c1 to cn. (b) Claim routing sends each atomic claim to an on-chain record, a dynamic trace or static source. (c) Execution verification: the Evidence Completeness Gate (parse region, resolve demo anchor, survey scope) separates a sponsor SDK claim with no SDK call over the full scope, where a fixed result is returned, from an ambiguous anchor or an incomplete scope; a trace gate checks a sandboxed trace for the call, and a proof gate checks a trusted record, confirmed success and a linked target. (d) Verdict aggregation assigns SUP, CEM, PART or INC to each atomic claim and combines them per claim. Grounded Probe Admission identifies false CEM verdicts on a mining set, ranks and tests probes on an evaluation set, updates the probe set and applies the expanded probes.">
       </a>
-      <figcaption><span class="fig-label">Overview of the 0xReviewer pipeline.</span></figcaption>
+      <figcaption><span class="fig-label">0xReviewer pipeline.</span></figcaption>
     </figure>
 
     <div class="chain">
