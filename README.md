@@ -4,8 +4,10 @@
   <img src="assets/0xreviewer_combine.png" width="720" alt="0xReviewer" />
 </div>
 
-<h3 align="center">Accepted at AAAI 2027</h3>
-<p align="center">The 41st Annual AAAI Conference on Artificial Intelligence · Montréal, Canada · February 16–23, 2027</p>
+<div align="center">
+  <a href="https://aaai.org/conference/aaai/aaai-27/"><img src="assets/aaai27_badge.png" width="480" alt="Accepted at AAAI 2027, the 41st Annual AAAI Conference on Artificial Intelligence, Montréal, Canada, February 16–23, 2027" /></a>
+</div>
+
 <p align="center"><strong>Invocation-grounded review of claim execution mismatch</strong></p>
 
 <hr>
