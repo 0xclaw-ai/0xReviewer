@@ -7,10 +7,9 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/aaai27_dark.png" />
-    <img src="assets/aaai27_light.png" height="46" alt="AAAI 2027" />
+    <img src="assets/aaai27_light.png" height="56" alt="AAAI 2027, the 41st Annual AAAI Conference on Artificial Intelligence" />
   </picture>
 </p>
-<p align="center">The 41st Annual AAAI Conference on Artificial Intelligence</p>
 <p align="center"><strong>Invocation-grounded review of claim execution mismatch</strong></p>
 
 <hr>
