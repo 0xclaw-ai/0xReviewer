@@ -21,7 +21,7 @@
 <link rel="icon" href="static/img/0xreviewer_logo.png" type="image/png">
 <!-- GitHub Pages lets browsers reuse site.css and site.js for 10 minutes, so after an update a
      page could load with the old styles. Change the ?v= value of a file whenever it changes. -->
-<link rel="stylesheet" href="static/site.css?v=20261213b">
+<link rel="stylesheet" href="static/site.css?v=20261214">
 <script src="static/site.js?v=20261213" defer></script>
 </head>
 <body>
@@ -52,7 +52,7 @@
       </span>
     </div>
     <h1 id="hero-title" class="hero-title">
-      <span class="title-name"><a class="title-link" href="https://github.com/0xclaw-ai/0xReviewer"><span class="lettering"><span class="shade" aria-hidden="true">0xReviewer</span><span class="face">0xReviewer</span></span></a><span class="sr-only">:</span></span>
+      <span class="title-name"><a class="title-link" href="https://github.com/0xclaw-ai/0xReviewer"><img class="wordmark" src="static/img/0xreviewer_wordmark.png" alt="0xReviewer" width="1200" height="165"></a><span class="sr-only">:</span></span>
       <span class="title-rest">Invocation-Grounded Review of Claim Execution Mismatch</span>
     </h1>
     <p class="lead">A software submission can be credited for a dependency it never runs.</p>
@@ -67,12 +67,16 @@
     </div>
   </div>
   <figure class="hero-figure">
-    <!-- Figure 1 of the paper (figs/teaser.pdf), rendered at 1200 px wide. To swap it, replace
-         static/img/teaser.png and set width, height and alt below to match the new figure. -->
-    <a class="figure-card" href="static/img/teaser.png">
-      <img src="static/img/teaser.png" width="1200" height="1604" fetchpriority="high" alt="Two panels. (a) Existing review: a reviewer without invocation checks reads the claim Powered by SDK, the documentation, a code import of the sponsor SDK and a polished demo. Its surface claim check inspects the demo output but neither traces the demonstrated path nor verifies the SDK invocation, and reports the dependency as used. (b) Invocation-grounded review: 0xReviewer traces the demo execution and verifies runtime invocation. The trace shows the app returning a hardcoded output while the sponsor SDK is never called, the claim-to-invocation chain breaks at Invoked, and CEM is detected.">
-    </a>
-    <figcaption><span class="fig-label">Claim Execution Mismatch.</span> Conceptual pipeline.</figcaption>
+    <!-- Hero illustration (static/img/hero_art.webp, 1086 x 1448), after Plato's allegory of the
+         cave in the brass style of 0xClaw: the shadow in flight is the claimed feature and the
+         polished demo, the still clockwork bird is what the software actually runs, the missing
+         gear is a dependency that is claimed but never called, and the magnifying glass is
+         0xReviewer's review of execution evidence. To swap it, replace the file and set width,
+         height and alt below to match. -->
+    <div class="figure-card">
+      <img src="static/img/hero_art.webp" width="1086" height="1448" fetchpriority="high" alt="A brass clockwork bird stands still on a wooden box of gears while its shadow on the parchment behind spreads its wings in flight. A magnifying glass shows an empty spindle where a gear is missing, and a loose gear lies on the table.">
+    </div>
+    <figcaption><span class="fig-label">The shadow flies.</span> Did the bird?</figcaption>
   </figure>
 </section>
 
@@ -181,7 +185,7 @@
 <footer class="resource-footer" aria-labelledby="footer-title">
   <div class="frame">
     <div class="footer-heading">
-      <h2 id="footer-title" class="claw-heading"><span class="claw-line name-line"><span class="lettering"><span class="shade" aria-hidden="true">0xReviewer</span><span class="face">0xReviewer</span></span></span> <span class="claw-line claw-accent"><span class="lettering"><span class="shade" aria-hidden="true">AAAI 2027.</span><span class="face">AAAI 2027.</span></span></span></h2>
+      <h2 id="footer-title" class="claw-heading"><span class="claw-line"><img class="wordmark" src="static/img/0xreviewer_wordmark.png" alt="0xReviewer" width="1200" height="165" loading="lazy"></span> <span class="claw-line claw-accent"><span class="lettering"><span class="shade" aria-hidden="true">AAAI 2027.</span><span class="face">AAAI 2027.</span></span></span></h2>
     </div>
     <div class="footer-grid">
       <div class="footer-identity">

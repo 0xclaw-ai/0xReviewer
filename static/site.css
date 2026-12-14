@@ -76,10 +76,11 @@ img{display:block;max-width:100%;height:auto}
 .publication-badge-copy>span{font-size:10px;line-height:1.2;letter-spacing:.13em;text-transform:uppercase;color:#c6b6d4}
 .publication-badge-copy strong{font-size:16px;font-weight:600;line-height:1.35}
 .hero-title{font-weight:400}
-/* At -.125em the pixel face keeps one pixel cell between letters, so the name reads as one word. */
-.title-name{display:block;font:400 min(124px,15cqi)/1.08 var(--display);letter-spacing:-.125em}
+/* The name is the logo's wordmark (slashed zero, lowercase x), so it cannot be read as "OX".
+   At 5.875em it is as wide as the pixel lettering it replaced. */
+.title-name{display:block;font-size:min(124px,15cqi);line-height:1}
 .title-link{display:inline-block;color:inherit;text-decoration:none}
-.name-line{letter-spacing:-.125em}
+.wordmark{display:block;width:5.875em;height:auto}
 .title-rest{display:block;margin-top:20px;max-width:24ch;font:600 clamp(26px,2.5vw,38px)/1.22 var(--body);letter-spacing:-.01em;color:var(--display-ink);text-wrap:balance}
 .lead{margin-top:26px;max-width:46ch;font-size:21px;line-height:1.6}
 
@@ -98,12 +99,12 @@ a.pill.is-primary:hover{background:#fff;border-color:#fff}
 .pill.is-soon small{color:#bcadcd}
 .hero-figure{min-width:0;width:min(100%,440px);margin-inline:auto}
 
-/* Figures: paper figures sit on a light card so their white margins blend in. */
-.figure-card{display:block;padding:clamp(8px,1.1vw,16px);background:#fbf9fd;border-radius:6px;box-shadow:0 0 0 1px #ffffff26,0 18px 42px #160c2433;transition:transform .3s var(--ease),box-shadow .3s ease}
-a.figure-card:hover{transform:translateY(-2px);box-shadow:0 0 0 1px #ffffff40,0 22px 48px #160c2440}
-.figure-card img{width:100%;height:auto;border-radius:3px}
+/* Hero illustration: the picture fills its rounded card. */
+.figure-card{display:block;overflow:hidden;border-radius:8px;box-shadow:0 0 0 1px #ffffff26,0 18px 42px #160c2433}
+.figure-card img{width:100%;height:auto}
 figcaption{margin-top:14px;max-width:72ch;font-size:15px;line-height:1.6;color:var(--secondary)}
 .fig-label{font-weight:600;color:var(--ink)}
+.hero-figure figcaption{font-size:17px}
 
 /* Video: a poster drawn by the page; pressing play swaps in the YouTube player. */
 .film{padding-block:64px 100px}
