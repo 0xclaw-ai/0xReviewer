@@ -69,12 +69,9 @@ img{display:block;max-width:100%;height:auto}
 .hero{position:relative;isolation:isolate;overflow:clip;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px;align-items:center;padding:60px 16px 84px}
 .ascii-backdrop{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 .hero-copy{grid-column:1;grid-row:1;min-width:0;container-type:inline-size}
-.hero-badges{display:flex;flex-wrap:wrap;align-items:stretch;gap:12px;margin-bottom:24px}
-.publication-badge{display:inline-flex;align-items:center;gap:11px;max-width:100%;padding:9px 13px;background:#a88fc518;color:#eee4f3;border:1px solid #c9b2e345;border-radius:5px}
-.venue-logo{display:block;flex:none;width:30px;height:auto}
-.publication-badge-copy{display:flex;flex-direction:column;gap:1px;padding-left:11px;border-left:1px solid #c9b2e333}
-.publication-badge-copy>span{font-size:10px;line-height:1.2;letter-spacing:.13em;text-transform:uppercase;color:#c6b6d4}
-.publication-badge-copy strong{font-size:16px;font-weight:600;line-height:1.35}
+/* The venue in one line of text above the title, as most paper pages give it. */
+.venue{display:flex;align-items:center;gap:14px;margin-bottom:22px;font:600 16px/1.2 var(--body);letter-spacing:.22em;color:var(--gold)}
+.venue::before{content:'';flex:none;width:32px;height:2px;background:currentColor}
 .hero-title{font-weight:400}
 /* The name is the logo's wordmark (slashed zero, lowercase x), so it cannot be read as "OX".
    At 5.875em it is as wide as the pixel lettering it replaced. */
@@ -120,9 +117,10 @@ figcaption{margin-top:14px;max-width:72ch;font-size:15px;line-height:1.6;color:v
 .caption-stack{display:grid;margin-top:8px;font-size:16px}
 .stage-caption{grid-area:1/1;opacity:0;transition:opacity .22s}
 .stage-caption.is-active{opacity:1;transition-delay:.22s}
-/* From 1241 px the picture is taller than the copy, which then centres on the picture alone; the
-   stage buttons and the caption take the two grid rows below it. Narrower, the copy is the taller. */
-@media (min-width:1241px){
+/* From 1190 px the picture is taller than the copy, which then centres on the picture alone; the
+   stage buttons and the caption take the two grid rows below it. Narrower, the copy is the taller.
+   The crossover moves when the copy changes height: measure both again after editing the hero. */
+@media (min-width:1190px){
   .hero-art{grid-row:1/span 3;display:grid;grid-template-rows:subgrid}
   .art-window{grid-row:1;align-self:end}
   .stage-controls{grid-row:2}
@@ -143,7 +141,8 @@ figcaption{margin-top:14px;max-width:72ch;font-size:15px;line-height:1.6;color:v
 .film-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .film-player figcaption a{text-underline-offset:4px}
 
-/* Examples: toy repositories in a stepper, as the 0xClaw workflow section steps through phases. */
+/* Verdicts (#verdicts; its classes keep the older name "examples"): toy repositories in a stepper,
+   as the 0xClaw workflow section steps through phases. */
 .examples{position:relative;isolation:isolate;overflow:clip;padding-block:120px;--tile-cut:var(--process)}
 .examples::before{content:'';position:absolute;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(to bottom,transparent,var(--process) 120px,var(--process) calc(100% - 120px),transparent)}
 .examples-layout{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:72px;align-items:start}
@@ -263,14 +262,6 @@ figcaption{margin-top:14px;max-width:72ch;font-size:15px;line-height:1.6;color:v
   .footer-base{flex-wrap:wrap;gap:8px 20px}
   .footer-socials{flex-basis:100%;margin:0 0 8px}
   .footer-base>p{margin-right:auto}
-}
-/* Badge sizes on phones, as on the 0xClaw site. */
-@media (max-width:700px){
-  .publication-badge{gap:10px;padding:8px 11px}
-  .venue-logo{width:27px}
-  .publication-badge-copy{padding-left:10px}
-  .publication-badge-copy strong{font-size:14px}
-  .publication-badge-copy>span{font-size:9px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
