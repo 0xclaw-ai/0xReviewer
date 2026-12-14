@@ -21,8 +21,8 @@
 <link rel="icon" href="static/img/0xreviewer_logo.png" type="image/png">
 <!-- GitHub Pages lets browsers reuse site.css and site.js for 10 minutes, so after an update a
      page could load with the old styles. Change the ?v= value of a file whenever it changes. -->
-<link rel="stylesheet" href="static/site.css?v=20261214">
-<script src="static/site.js?v=20261213" defer></script>
+<link rel="stylesheet" href="static/site.css?v=20261214b">
+<script src="static/site.js?v=20261214" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -41,7 +41,7 @@
 <main id="main">
 
 <section class="hero frame" aria-labelledby="hero-title">
-  <canvas class="ascii-backdrop" data-quiet=".hero-copy,.hero-figure" aria-hidden="true"></canvas>
+  <canvas class="ascii-backdrop" data-quiet=".hero-copy,.hero-art" aria-hidden="true"></canvas>
   <div class="hero-copy">
     <div class="hero-badges">
       <span class="publication-badge">
@@ -66,17 +66,47 @@
       <span class="pill is-soon"><span class="pill-glyph" aria-hidden="true">{ }</span><span class="pill-text"><span>BibTeX</span><small>coming soon</small></span></span>
     </div>
   </div>
-  <figure class="hero-figure">
-    <!-- Hero illustration (static/img/hero_art.webp, 1086 x 1448), after Plato's allegory of the
-         cave in the brass style of 0xClaw: the shadow in flight is the claimed feature and the
-         polished demo, the still clockwork bird is what the software actually runs, the missing
-         gear is a dependency that is claimed but never called, and the magnifying glass is
-         0xReviewer's review of execution evidence. To swap it, replace the file and set width,
-         height and alt below to match. -->
-    <div class="figure-card">
-      <img src="static/img/hero_art.webp" width="1086" height="1448" fetchpriority="high" alt="A brass clockwork bird stands still on a wooden box of gears while its shadow on the parchment behind spreads its wings in flight. A magnifying glass shows an empty spindle where a gear is missing, and a loose gear lies on the table.">
+  <!-- Four pictures after Plato's allegory of the cave, in the brass style of 0xClaw, tell one
+       review as a story: the demo's shadow flies, the team credits the sponsor's SDK, the light
+       is traced to a hardcoded response, and only the shadow flew. In the first picture the still
+       bird is what the software runs, the missing gear is the dependency it never calls, and the
+       magnifying glass is 0xReviewer. The pictures (static/img/stage-*.webp, 1254 x 1254) carry
+       their own arched top. site.js moves to the next stage every five seconds while the figure
+       is on screen. It holds while the pointer or keyboard focus is on the figure, stops once a
+       visitor picks a stage, and does not move under reduced motion. Without JavaScript the first
+       stage shows alone. A slide and the caption with the same data-stage belong together; to
+       swap a picture, replace its file and update its alt. -->
+  <figure class="hero-art">
+    <div class="art-window">
+      <div class="art-slide is-active" data-stage="0">
+        <img src="static/img/stage-demo.webp" width="1254" height="1254" fetchpriority="high" alt="A brass clockwork bird stands still on a wooden box of gears while its shadow on the parchment behind spreads its wings in flight. A magnifying glass shows an empty spindle between two gears, and a loose gear lies on the table.">
+        <p class="art-label"><span>Demo</span><strong>The shadow flies. Did the bird?</strong></p>
+      </div>
+      <div class="art-slide" data-stage="1" aria-hidden="true">
+        <img src="static/img/stage-claim.webp" width="1254" height="1254" alt="An open notebook on a wooden stand. The left page draws the clockwork bird in flight with geared wings; the right page sketches the gears meant to drive them, and a brass gear rests on that page.">
+        <p class="art-label"><span>Claim</span><strong>What drives the wings?</strong></p>
+      </div>
+      <div class="art-slide" data-stage="2" aria-hidden="true">
+        <img src="static/img/stage-trace.webp" width="1254" height="1254" alt="A brass lantern projector shines on a small bird cut-out mounted on a stand, and the cut-out casts the large flying shadow onto the parchment screen behind it.">
+        <p class="art-label"><span>Trace</span><strong>Follow the light.</strong></p>
+      </div>
+      <div class="art-slide" data-stage="3" aria-hidden="true">
+        <img src="static/img/stage-verdict.webp" width="1254" height="1254" alt="A brass balance scale holds a gear in its left pan and a flat paper bird in flight in its right pan. The pan with the gear hangs lower.">
+        <p class="art-label"><span>Verdict</span><strong>Only the shadow flew.</strong></p>
+      </div>
     </div>
-    <figcaption><span class="fig-label">The shadow flies.</span> Did the bird?</figcaption>
+    <div class="stage-controls" role="group" aria-label="Explore the review">
+      <button type="button" data-stage-button="0" aria-pressed="true">Demo</button>
+      <button type="button" data-stage-button="1" aria-pressed="false">Claim</button>
+      <button type="button" data-stage-button="2" aria-pressed="false">Trace</button>
+      <button type="button" data-stage-button="3" aria-pressed="false">Verdict</button>
+    </div>
+    <figcaption class="caption-stack">
+      <p class="stage-caption is-active" data-stage="0">The demo displays a polished summary.</p>
+      <p class="stage-caption" data-stage="1" aria-hidden="true">The team credits the sponsor&rsquo;s SDK for the summary.</p>
+      <p class="stage-caption" data-stage="2" aria-hidden="true">0xReviewer traces the demo to a hardcoded response.</p>
+      <p class="stage-caption" data-stage="3" aria-hidden="true">The demo never calls the SDK. 0xReviewer flags a mismatch.</p>
+    </figcaption>
   </figure>
 </section>
 

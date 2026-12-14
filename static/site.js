@@ -1,6 +1,7 @@
 // 0xReviewer project page: display lettering fit, the decorative ASCII fields of the 0xClaw
-// site family, the click-to-play video and the case picker. Without JavaScript the page shows
-// the same text: the video poster is a link to YouTube and the four cases are listed in order.
+// site family, the hero stages, the click-to-play video and the case picker. Without JavaScript
+// the hero shows its first stage, the video poster is a link to YouTube and the four cases are
+// listed in order.
 (() => {
   'use strict';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -243,6 +244,52 @@
     forced.addEventListener('change', sync);
     document.addEventListener('visibilitychange', sync);
   })();
+
+  // Hero stages: the picture moves on every five seconds while the figure is on screen. It holds
+  // while the pointer or keyboard focus is on the figure, stays put once a visitor picks a stage,
+  // and does not move under reduced motion.
+  document.querySelectorAll('.hero-art').forEach(art => {
+    const buttons = [...art.querySelectorAll('[data-stage-button]')];
+    const layers = [...art.querySelectorAll('[data-stage]')];
+    if (!buttons.length) return;
+    let current = 0, timer = 0, ready = false, holding = false, picked = false, inView = true;
+    function select(index) {
+      current = index;
+      buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+      layers.forEach(layer => {
+        const on = Number(layer.dataset.stage) === index;
+        layer.classList.toggle('is-active', on);
+        if (on) layer.removeAttribute('aria-hidden');
+        else layer.setAttribute('aria-hidden', 'true');
+      });
+    }
+    function schedule() {
+      clearTimeout(timer);
+      if (ready && !picked && !holding && inView && !document.hidden && !reduced.matches) {
+        timer = setTimeout(() => { select((current + 1) % buttons.length); schedule(); }, 5000);
+      }
+    }
+    buttons.forEach((button, i) => button.addEventListener('click', () => {
+      picked = true;
+      select(i);
+      schedule();
+    }));
+    art.addEventListener('pointerenter', () => { holding = true; schedule(); });
+    art.addEventListener('pointerleave', () => { holding = art.contains(document.activeElement); schedule(); });
+    art.addEventListener('focusin', () => { holding = true; schedule(); });
+    art.addEventListener('focusout', () => requestAnimationFrame(() => {
+      holding = art.matches(':hover') || art.contains(document.activeElement);
+      schedule();
+    }));
+    document.addEventListener('visibilitychange', schedule);
+    reduced.addEventListener('change', schedule);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(entries => { inView = entries[0].isIntersecting; schedule(); }, { threshold: 0.15 }).observe(art);
+    }
+    Promise.all([...art.querySelectorAll('img')].map(img => img.decode().catch(() => {})))
+      .then(() => { ready = true; schedule(); });
+    art.classList.add('is-enhanced');
+  });
 
   // Video: nothing loads from YouTube until the poster is pressed; then the poster gives way to
   // the privacy-enhanced player. A modified click (new tab, new window) keeps the plain link.

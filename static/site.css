@@ -66,9 +66,9 @@ img{display:block;max-width:100%;height:auto}
 .social-icon{width:20px;height:20px;display:block;flex:none}
 
 /* Hero */
-.hero{position:relative;isolation:isolate;overflow:clip;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:56px;align-items:center;padding:44px 16px 84px}
+.hero{position:relative;isolation:isolate;overflow:clip;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px;align-items:center;padding:60px 16px 84px}
 .ascii-backdrop{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.hero-copy{min-width:0;container-type:inline-size}
+.hero-copy{grid-column:1;grid-row:1;min-width:0;container-type:inline-size}
 .hero-badges{display:flex;flex-wrap:wrap;align-items:stretch;gap:12px;margin-bottom:24px}
 .publication-badge{display:inline-flex;align-items:center;gap:11px;max-width:100%;padding:9px 13px;background:#a88fc518;color:#eee4f3;border:1px solid #c9b2e345;border-radius:5px}
 .venue-logo{display:block;flex:none;width:30px;height:auto}
@@ -97,14 +97,37 @@ a.pill:hover{background:#ffffff1f;border-color:#efe3fb80;transform:translateY(-1
 a.pill.is-primary:hover{background:#fff;border-color:#fff}
 .pill.is-soon{color:#ddd1e8;background:transparent;border-style:dashed;border-color:#e6d8f466;cursor:default}
 .pill.is-soon small{color:#bcadcd}
-.hero-figure{min-width:0;width:min(100%,440px);margin-inline:auto}
-
-/* Hero illustration: the picture fills its rounded card. */
-.figure-card{display:block;overflow:hidden;border-radius:8px;box-shadow:0 0 0 1px #ffffff26,0 18px 42px #160c2433}
-.figure-card img{width:100%;height:auto}
 figcaption{margin-top:14px;max-width:72ch;font-size:15px;line-height:1.6;color:var(--secondary)}
-.fig-label{font-weight:600;color:var(--ink)}
-.hero-figure figcaption{font-size:17px}
+
+/* Hero stages: four pictures tell one review as a story, placed as on the 0xClaw site: the
+   picture, the stage buttons and the caption centre on the copy as one block. Each picture carries
+   its own arched top. A new picture fades in over the old one, which stays until it is covered.
+   The label scales with the picture. */
+.hero-art{grid-column:2;grid-row:1;min-width:0}
+.art-window{position:relative;aspect-ratio:1;isolation:isolate;container-type:inline-size}
+.art-slide{position:absolute;inset:0;opacity:0;transition:opacity 0s .9s}
+.art-slide.is-active{z-index:1;opacity:1;transition:opacity .9s var(--ease)}
+.art-slide img{width:100%;height:100%}
+.art-label{position:absolute;left:3.8cqi;right:3.8cqi;bottom:3.6cqi;max-width:none;padding:clamp(9px,2.3cqi,14px) clamp(12px,2.9cqi,18px);color:#302044;background:#eee4d4ed}
+.art-label span{display:block;font-size:clamp(12px,2.3cqi,14px);line-height:1.6}
+.art-label strong{display:block;font:600 clamp(20px,5cqi,31px)/1.2 var(--body);text-wrap:balance}
+.stage-controls{display:flex;flex-wrap:wrap;gap:5px;margin-top:14px}
+.hero-art:not(.is-enhanced) .stage-controls{visibility:hidden}
+.stage-controls button{position:relative;min-height:44px;padding:5px 10px;font:600 15px/1.2 var(--body);color:#c9bbd9;background:none;border:0;cursor:pointer}
+.stage-controls button:hover,.stage-controls button[aria-pressed="true"]{color:#fff}
+.stage-controls button::after{content:'';position:absolute;left:10px;right:10px;bottom:0;height:2px;background:var(--gold);transform:scaleX(0);transition:transform .4s var(--ease)}
+.stage-controls button[aria-pressed="true"]::after{transform:scaleX(1)}
+.caption-stack{display:grid;margin-top:8px;font-size:16px}
+.stage-caption{grid-area:1/1;opacity:0;transition:opacity .22s}
+.stage-caption.is-active{opacity:1;transition-delay:.22s}
+/* From 1241 px the picture is taller than the copy, which then centres on the picture alone; the
+   stage buttons and the caption take the two grid rows below it. Narrower, the copy is the taller. */
+@media (min-width:1241px){
+  .hero-art{grid-row:1/span 3;display:grid;grid-template-rows:subgrid}
+  .art-window{grid-row:1;align-self:end}
+  .stage-controls{grid-row:2}
+  .caption-stack{grid-row:3}
+}
 
 /* Video: a poster drawn by the page; pressing play swaps in the YouTube player. */
 .film{padding-block:64px 100px}
@@ -192,7 +215,9 @@ figcaption{margin-top:14px;max-width:72ch;font-size:15px;line-height:1.6;color:v
 @media (max-width:1050px){
   .site-header .brand-logo{height:52px}
   .site-header nav{gap:6px 18px;font-size:16px}
-  .hero{gap:32px;padding-inline:0}
+  .hero{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);padding:44px 0 84px}
+  .stage-controls button{padding-inline:6px;font-size:14px}
+  .stage-controls button::after{left:6px;right:6px}
   .title-rest{font-size:clamp(24px,3vw,30px)}
   .lead{font-size:19px}
   /* Narrow hero column: the pills sit in two even columns, the state under each label. */
@@ -255,6 +280,6 @@ figcaption{margin-top:14px;max-width:72ch;font-size:15px;line-height:1.6;color:v
   .face{background:none!important;color:CanvasText;-webkit-text-fill-color:CanvasText}
   .shade,.ascii-backdrop,.ascii-mascot canvas{display:none}
   .ascii-mascot.is-ready img{opacity:1}
-  .figure-card,.film-poster,.case-viewer{border:1px solid CanvasText}
-  .case-tab[aria-selected="true"]{text-decoration:underline}
+  .film-poster,.case-viewer,.art-label{border:1px solid CanvasText}
+  .case-tab[aria-selected="true"],.stage-controls button[aria-pressed="true"]{text-decoration:underline}
 }
