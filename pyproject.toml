@@ -109,6 +109,9 @@ include = [
 [tool.ruff]
 line-length = 100
 target-version = "py313"
+# The rules the released code was linted with. Name them, because newer ruff versions enable more
+# rules by default, and the frozen code must keep the bytes its receipts bind.
+lint.select = ["E4", "E7", "E9", "F"]
 extend-exclude = [
     "tests/fixtures",     # intentionally flawed sample repositories for the grounders
     "results",            # sealed fixtures, some with deliberate defects

@@ -308,6 +308,8 @@ def test_snapshot_validator_separates_static_symlink_policy_from_execution(tmp_p
     repo = tmp_path / "repo"
     repo.mkdir()
     _git(repo, "init")
+    # A tracked symlink materialized as a plain file, as Git for Windows checks it out.
+    _git(repo, "config", "core.symlinks", "false")
     _git(repo, "config", "user.email", "test@example.invalid")
     _git(repo, "config", "user.name", "Test User")
     target = repo / "target.txt"
