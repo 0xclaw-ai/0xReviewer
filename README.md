@@ -80,6 +80,21 @@ precision there is 1/7, and a mismatch verdict should go to a human reviewer.
 
 ## Quick Start
 
+Install the command from PyPI to review a repository:
+
+```bash
+pip install 0xreviewer
+0xreviewer review path/to/repo --dep openai --dep torch --entry app.py
+```
+
+For each claimed dependency, `review` reports whether the entry file invokes it: `SUP`
+(invoked), `CEM` (named but never invoked), `PART` (partial or non-production use) or `INC`
+(evidence incomplete, so no verdict). It reads source code only and needs no API key. A git URL
+is cloned first. Add `--anchor NAME` to bind the claims to one function and `--json` for
+machine-readable output.
+
+To reproduce the paper, clone the repository:
+
 ```bash
 git clone https://github.com/0xclaw-ai/0xReviewer.git
 cd 0xReviewer
