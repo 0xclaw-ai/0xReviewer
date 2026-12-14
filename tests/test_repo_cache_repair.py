@@ -201,8 +201,11 @@ def test_materialize_pinned_repo_rewinds_existing_cache_to_exact_commit(tmp_path
     cache = tmp_path / "cache"
     checkout = cache / "real-labeled-001" / "0"
     checkout.parent.mkdir(parents=True)
+    # Clone the cache with the line-ending settings the materializer uses, not the machine's
+    # (Git for Windows defaults to core.autocrlf=true, which would read as a local change).
     subprocess.run(
-        ["git", "clone", str(source), str(checkout)],
+        ["git", "-c", "core.autocrlf=false", "-c", "core.eol=lf", "clone"]
+        + [str(source), str(checkout)],
         check=True,
         capture_output=True,
         text=True,

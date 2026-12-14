@@ -137,7 +137,11 @@ def test_final151_sealed_checks_survive_a_last_bit_change_in_the_normal_quantile
 ):
     # NormalDist().inv_cdf(0.975) is not bit-identical across platforms and builds.
     credible_metrics = import_module("0xreviewer.harness.credible_metrics")
-    before = credible_metrics.wilson_interval(1, 151)
+
+    def intervals():
+        return [credible_metrics.wilson_interval(k, 151) for k in range(152)]
+
+    before = intervals()
 
     class LastBitOff(credible_metrics.NormalDist):
         def inv_cdf(self, p):
@@ -145,7 +149,7 @@ def test_final151_sealed_checks_survive_a_last_bit_change_in_the_normal_quantile
 
     monkeypatch.setattr(credible_metrics, "NormalDist", LastBitOff)
     monkeypatch.setattr(reproduce, "SCRATCH", tmp_path)
-    assert credible_metrics.wilson_interval(1, 151) != before
+    assert intervals() != before  # which bounds move depends on the platform's quantile
     computed = reproduce.section_final151(quick=True)
     checks = {key: value for key, value in computed.items() if key.endswith("matches_sealed")}
     assert len(checks) == 4 and set(checks.values()) == {"yes"}
