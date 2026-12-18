@@ -162,8 +162,8 @@ def _review(args: argparse.Namespace) -> int:
 
 def _demo(args: argparse.Namespace) -> int:
     del args
-    if find_spec("oxreviewer._offline_demo") is not None:  # installed from a wheel
-        return import_module("oxreviewer._offline_demo").main([])
+    if find_spec("hexreviewer._offline_demo") is not None:  # installed from a wheel
+        return import_module("hexreviewer._offline_demo").main([])
     return _from_checkout("demo", [])
 
 

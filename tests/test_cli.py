@@ -10,7 +10,7 @@ import tomllib
 
 import pytest
 
-from oxreviewer import cli
+from hexreviewer import cli
 
 ROOT = Path(__file__).resolve().parents[1]
 APP = """import openai
@@ -99,8 +99,8 @@ def test_version_names_the_command(capsys):
 
 def test_packaging_points_at_the_cli_and_ships_the_demo():
     config = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-    assert config["project"]["scripts"] == {"0xreviewer": "oxreviewer.cli:main"}
+    assert config["project"]["scripts"] == {"0xreviewer": "hexreviewer.cli:main"}
     wheel = config["tool"]["hatch"]["build"]["targets"]["wheel"]
-    assert wheel["packages"] == ["0xreviewer", "oxreviewer"]
+    assert wheel["packages"] == ["0xreviewer", "hexreviewer"]
     for source, target in wheel["force-include"].items():
-        assert (ROOT / source).is_file() and target.startswith("oxreviewer/")
+        assert (ROOT / source).is_file() and target.startswith("hexreviewer/")

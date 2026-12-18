@@ -55,7 +55,7 @@ Issues = "https://github.com/0xclaw-ai/0xReviewer/issues"
 Predecessor = "https://github.com/0xclaw-ai/0xClaw"
 
 [project.scripts]
-0xreviewer = "oxreviewer.cli:main"
+0xreviewer = "hexreviewer.cli:main"
 
 [build-system]
 requires = ["hatchling", "hatch-vcs", "hatch-fancy-pypi-readme"]
@@ -89,17 +89,17 @@ pattern = '(?<!!)\[([^\]]*)\]\((?!https?://|#|mailto:)([^)]+)\)'
 replacement = '[\1](https://github.com/0xclaw-ai/0xReviewer/blob/main/\2)'
 
 [tool.hatch.build.targets.wheel]
-packages = ["0xreviewer", "oxreviewer"]
+packages = ["0xreviewer", "hexreviewer"]
 
 # The offline demo lives in experiments/ with the reproduction scripts; ship it unchanged.
 [tool.hatch.build.targets.wheel.force-include]
-"experiments/offline_demo.py" = "oxreviewer/_offline_demo.py"
+"experiments/offline_demo.py" = "hexreviewer/_offline_demo.py"
 
 # The source distribution carries the code only; data, results and benchmarks stay on GitHub.
 [tool.hatch.build.targets.sdist]
 include = [
     "/0xreviewer",
-    "/oxreviewer",
+    "/hexreviewer",
     "/experiments/offline_demo.py",
     "/README.md",
     "/LICENSE",
